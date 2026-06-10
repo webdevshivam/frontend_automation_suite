@@ -1,0 +1,506 @@
+2026-06-06 23:47:41.334 +05:30 [INF] Starting shared browser session for Manage Expenses test suite.
+2026-06-06 23:47:42.075 +05:30 [INF] Loading saved login session from file.
+2026-06-06 23:47:42.705 +05:30 [INF] Closing shared browser session.
+2026-06-06 23:48:10.873 +05:30 [INF] Starting shared browser session for Manage Expenses test suite.
+2026-06-06 23:48:11.567 +05:30 [INF] Loading saved login session from file.
+2026-06-06 23:48:12.871 +05:30 [INF] Browser started with saved session: D:\Frontend Automation\UITestAutomation\UITestAutomation\TestResults\auth\hsabank-session.json
+2026-06-06 23:48:18.369 +05:30 [INF] Closing shared browser session.
+2026-06-06 23:48:54.998 +05:30 [INF] Starting shared browser session for Manage Expenses test suite.
+2026-06-06 23:48:55.834 +05:30 [INF] Loading saved login session from file.
+2026-06-06 23:48:57.372 +05:30 [INF] Browser started with saved session: D:\Frontend Automation\UITestAutomation\UITestAutomation\TestResults\auth\hsabank-session.json
+2026-06-06 23:49:03.597 +05:30 [ERR] Could not start browser session.
+System.InvalidOperationException: Redirected to login page. Session expired or not saved. Close Chrome and re-run BrowserSessionSetupTest.Manual_LoginOnce_SaveSessionToProfile.
+   at UITestAutomation.Infrastructure.Helpers.PageNavigationHelper.GotoManageExpensesAsync(IPage page, String manageExpensesUrl, Int32 timeoutMs) in D:\Frontend Automation\UITestAutomation\UITestAutomation\Infrastructure\Helpers\PageNavigationHelper.cs:line 23
+   at UITestAutomation.Tests.Fixtures.SharedBrowserSession.OpenBrowserAsync() in D:\Frontend Automation\UITestAutomation\UITestAutomation\Tests\Fixtures\SharedBrowserSession.cs:line 144
+   at UITestAutomation.Tests.Fixtures.SharedBrowserSession.InitializeAsync() in D:\Frontend Automation\UITestAutomation\UITestAutomation\Tests\Fixtures\SharedBrowserSession.cs:line 24
+2026-06-06 23:49:06.490 +05:30 [ERR] Test failed: Pagination_OnSinglePage_AllNavigationDisabled
+System.InvalidOperationException: Redirected to login page. Session expired or not saved. Close Chrome and re-run BrowserSessionSetupTest.Manual_LoginOnce_SaveSessionToProfile.
+   at UITestAutomation.Tests.Fixtures.SharedBrowserSession.PrepareForTestAsync() in D:\Frontend Automation\UITestAutomation\UITestAutomation\Tests\Fixtures\SharedBrowserSession.cs:line 48
+   at UITestAutomation.Tests.Fixtures.ManageExpensesTestBase.RunTestAsync(String testName, Func`1 testBody) in D:\Frontend Automation\UITestAutomation\UITestAutomation\Tests\Fixtures\ManageExpensesTestBase.cs:line 44
+2026-06-06 23:49:11.632 +05:30 [WRN] Filter clear skipped.
+System.TimeoutException: Timeout 5000ms exceeded.
+Call log:
+  - waiting for Locator("[role='main']").GetByRole(AriaRole.Button, new() { Name = "Filters", Exact = true })
+   at Microsoft.Playwright.Transport.Connection.InnerSendMessageToServerAsync[T](ChannelOwner object, String method, Dictionary`2 dictionary, Boolean keepNulls) in /_/src/Playwright/Transport/Connection.cs:line 201
+   at Microsoft.Playwright.Transport.Connection.WrapApiCallAsync[T](Func`1 action, Boolean isInternal, String title) in /_/src/Playwright/Transport/Connection.cs:line 505
+   at UITestAutomation.PageObjects.Components.ExpenseFiltersComponent.EnsureVisibleAsync() in D:\Frontend Automation\UITestAutomation\UITestAutomation\PageObjects\Components\ExpenseFiltersComponent.cs:line 49
+   at UITestAutomation.PageObjects.Components.ExpenseFiltersComponent.ClearAllFiltersAsync() in D:\Frontend Automation\UITestAutomation\UITestAutomation\PageObjects\Components\ExpenseFiltersComponent.cs:line 77
+   at UITestAutomation.Infrastructure.Helpers.ModalCleanupHelper.ClearAllFiltersAsync(IPage page) in D:\Frontend Automation\UITestAutomation\UITestAutomation\Infrastructure\Helpers\ModalCleanupHelper.cs:line 173
+2026-06-06 23:49:11.857 +05:30 [ERR] Test failed: ExpenseEditModal_AmountBelowMinimum_ShowsValidation
+System.InvalidOperationException: Redirected to login page. Session expired or not saved. Close Chrome and re-run BrowserSessionSetupTest.Manual_LoginOnce_SaveSessionToProfile.
+   at UITestAutomation.Tests.Fixtures.SharedBrowserSession.PrepareForTestAsync() in D:\Frontend Automation\UITestAutomation\UITestAutomation\Tests\Fixtures\SharedBrowserSession.cs:line 48
+   at UITestAutomation.Tests.Fixtures.ManageExpensesTestBase.RunTestAsync(String testName, Func`1 testBody) in D:\Frontend Automation\UITestAutomation\UITestAutomation\Tests\Fixtures\ManageExpensesTestBase.cs:line 44
+2026-06-06 23:49:16.904 +05:30 [WRN] Filter clear skipped.
+System.TimeoutException: Timeout 5000ms exceeded.
+Call log:
+  - waiting for Locator("[role='main']").GetByRole(AriaRole.Button, new() { Name = "Filters", Exact = true })
+   at Microsoft.Playwright.Transport.Connection.InnerSendMessageToServerAsync[T](ChannelOwner object, String method, Dictionary`2 dictionary, Boolean keepNulls) in /_/src/Playwright/Transport/Connection.cs:line 201
+   at Microsoft.Playwright.Transport.Connection.WrapApiCallAsync[T](Func`1 action, Boolean isInternal, String title) in /_/src/Playwright/Transport/Connection.cs:line 505
+   at UITestAutomation.PageObjects.Components.ExpenseFiltersComponent.EnsureVisibleAsync() in D:\Frontend Automation\UITestAutomation\UITestAutomation\PageObjects\Components\ExpenseFiltersComponent.cs:line 49
+   at UITestAutomation.PageObjects.Components.ExpenseFiltersComponent.ClearAllFiltersAsync() in D:\Frontend Automation\UITestAutomation\UITestAutomation\PageObjects\Components\ExpenseFiltersComponent.cs:line 77
+   at UITestAutomation.Infrastructure.Helpers.ModalCleanupHelper.ClearAllFiltersAsync(IPage page) in D:\Frontend Automation\UITestAutomation\UITestAutomation\Infrastructure\Helpers\ModalCleanupHelper.cs:line 173
+2026-06-06 23:49:17.080 +05:30 [ERR] Test failed: MoreActionsMenu_ClosesAfterSelection
+System.InvalidOperationException: Redirected to login page. Session expired or not saved. Close Chrome and re-run BrowserSessionSetupTest.Manual_LoginOnce_SaveSessionToProfile.
+   at UITestAutomation.Tests.Fixtures.SharedBrowserSession.PrepareForTestAsync() in D:\Frontend Automation\UITestAutomation\UITestAutomation\Tests\Fixtures\SharedBrowserSession.cs:line 48
+   at UITestAutomation.Tests.Fixtures.ManageExpensesTestBase.RunTestAsync(String testName, Func`1 testBody) in D:\Frontend Automation\UITestAutomation\UITestAutomation\Tests\Fixtures\ManageExpensesTestBase.cs:line 44
+2026-06-06 23:49:22.125 +05:30 [WRN] Filter clear skipped.
+System.TimeoutException: Timeout 5000ms exceeded.
+Call log:
+  - waiting for Locator("[role='main']").GetByRole(AriaRole.Button, new() { Name = "Filters", Exact = true })
+   at Microsoft.Playwright.Transport.Connection.InnerSendMessageToServerAsync[T](ChannelOwner object, String method, Dictionary`2 dictionary, Boolean keepNulls) in /_/src/Playwright/Transport/Connection.cs:line 201
+   at Microsoft.Playwright.Transport.Connection.WrapApiCallAsync[T](Func`1 action, Boolean isInternal, String title) in /_/src/Playwright/Transport/Connection.cs:line 505
+   at UITestAutomation.PageObjects.Components.ExpenseFiltersComponent.EnsureVisibleAsync() in D:\Frontend Automation\UITestAutomation\UITestAutomation\PageObjects\Components\ExpenseFiltersComponent.cs:line 49
+   at UITestAutomation.PageObjects.Components.ExpenseFiltersComponent.ClearAllFiltersAsync() in D:\Frontend Automation\UITestAutomation\UITestAutomation\PageObjects\Components\ExpenseFiltersComponent.cs:line 77
+   at UITestAutomation.Infrastructure.Helpers.ModalCleanupHelper.ClearAllFiltersAsync(IPage page) in D:\Frontend Automation\UITestAutomation\UITestAutomation\Infrastructure\Helpers\ModalCleanupHelper.cs:line 173
+2026-06-06 23:49:22.296 +05:30 [ERR] Test failed: ExpenseEditModal_EmptyMerchant_AllowsSaveAttempt
+System.InvalidOperationException: Redirected to login page. Session expired or not saved. Close Chrome and re-run BrowserSessionSetupTest.Manual_LoginOnce_SaveSessionToProfile.
+   at UITestAutomation.Tests.Fixtures.SharedBrowserSession.PrepareForTestAsync() in D:\Frontend Automation\UITestAutomation\UITestAutomation\Tests\Fixtures\SharedBrowserSession.cs:line 48
+   at UITestAutomation.Tests.Fixtures.ManageExpensesTestBase.RunTestAsync(String testName, Func`1 testBody) in D:\Frontend Automation\UITestAutomation\UITestAutomation\Tests\Fixtures\ManageExpensesTestBase.cs:line 44
+2026-06-06 23:49:27.335 +05:30 [WRN] Filter clear skipped.
+System.TimeoutException: Timeout 5000ms exceeded.
+Call log:
+  - waiting for Locator("[role='main']").GetByRole(AriaRole.Button, new() { Name = "Filters", Exact = true })
+   at Microsoft.Playwright.Transport.Connection.InnerSendMessageToServerAsync[T](ChannelOwner object, String method, Dictionary`2 dictionary, Boolean keepNulls) in /_/src/Playwright/Transport/Connection.cs:line 201
+   at Microsoft.Playwright.Transport.Connection.WrapApiCallAsync[T](Func`1 action, Boolean isInternal, String title) in /_/src/Playwright/Transport/Connection.cs:line 505
+   at UITestAutomation.PageObjects.Components.ExpenseFiltersComponent.EnsureVisibleAsync() in D:\Frontend Automation\UITestAutomation\UITestAutomation\PageObjects\Components\ExpenseFiltersComponent.cs:line 49
+   at UITestAutomation.PageObjects.Components.ExpenseFiltersComponent.ClearAllFiltersAsync() in D:\Frontend Automation\UITestAutomation\UITestAutomation\PageObjects\Components\ExpenseFiltersComponent.cs:line 77
+   at UITestAutomation.Infrastructure.Helpers.ModalCleanupHelper.ClearAllFiltersAsync(IPage page) in D:\Frontend Automation\UITestAutomation\UITestAutomation\Infrastructure\Helpers\ModalCleanupHelper.cs:line 173
+2026-06-06 23:49:27.516 +05:30 [ERR] Test failed: ExpenseEditModal_SelectDentalCategory_UpdatesSelection
+System.InvalidOperationException: Redirected to login page. Session expired or not saved. Close Chrome and re-run BrowserSessionSetupTest.Manual_LoginOnce_SaveSessionToProfile.
+   at UITestAutomation.Tests.Fixtures.SharedBrowserSession.PrepareForTestAsync() in D:\Frontend Automation\UITestAutomation\UITestAutomation\Tests\Fixtures\SharedBrowserSession.cs:line 48
+   at UITestAutomation.Tests.Fixtures.ManageExpensesTestBase.RunTestAsync(String testName, Func`1 testBody) in D:\Frontend Automation\UITestAutomation\UITestAutomation\Tests\Fixtures\ManageExpensesTestBase.cs:line 44
+2026-06-06 23:49:32.565 +05:30 [WRN] Filter clear skipped.
+System.TimeoutException: Timeout 5000ms exceeded.
+Call log:
+  - waiting for Locator("[role='main']").GetByRole(AriaRole.Button, new() { Name = "Filters", Exact = true })
+   at Microsoft.Playwright.Transport.Connection.InnerSendMessageToServerAsync[T](ChannelOwner object, String method, Dictionary`2 dictionary, Boolean keepNulls) in /_/src/Playwright/Transport/Connection.cs:line 201
+   at Microsoft.Playwright.Transport.Connection.WrapApiCallAsync[T](Func`1 action, Boolean isInternal, String title) in /_/src/Playwright/Transport/Connection.cs:line 505
+   at UITestAutomation.PageObjects.Components.ExpenseFiltersComponent.EnsureVisibleAsync() in D:\Frontend Automation\UITestAutomation\UITestAutomation\PageObjects\Components\ExpenseFiltersComponent.cs:line 49
+   at UITestAutomation.PageObjects.Components.ExpenseFiltersComponent.ClearAllFiltersAsync() in D:\Frontend Automation\UITestAutomation\UITestAutomation\PageObjects\Components\ExpenseFiltersComponent.cs:line 77
+   at UITestAutomation.Infrastructure.Helpers.ModalCleanupHelper.ClearAllFiltersAsync(IPage page) in D:\Frontend Automation\UITestAutomation\UITestAutomation\Infrastructure\Helpers\ModalCleanupHelper.cs:line 173
+2026-06-06 23:49:32.742 +05:30 [ERR] Test failed: FullPage_Mobile_AllSectionsAreFunctional
+System.InvalidOperationException: Redirected to login page. Session expired or not saved. Close Chrome and re-run BrowserSessionSetupTest.Manual_LoginOnce_SaveSessionToProfile.
+   at UITestAutomation.Tests.Fixtures.SharedBrowserSession.PrepareForTestAsync() in D:\Frontend Automation\UITestAutomation\UITestAutomation\Tests\Fixtures\SharedBrowserSession.cs:line 48
+   at UITestAutomation.Tests.Fixtures.ManageExpensesTestBase.RunTestAsync(String testName, Func`1 testBody) in D:\Frontend Automation\UITestAutomation\UITestAutomation\Tests\Fixtures\ManageExpensesTestBase.cs:line 44
+2026-06-06 23:49:37.785 +05:30 [WRN] Filter clear skipped.
+System.TimeoutException: Timeout 5000ms exceeded.
+Call log:
+  - waiting for Locator("[role='main']").GetByRole(AriaRole.Button, new() { Name = "Filters", Exact = true })
+   at Microsoft.Playwright.Transport.Connection.InnerSendMessageToServerAsync[T](ChannelOwner object, String method, Dictionary`2 dictionary, Boolean keepNulls) in /_/src/Playwright/Transport/Connection.cs:line 201
+   at Microsoft.Playwright.Transport.Connection.WrapApiCallAsync[T](Func`1 action, Boolean isInternal, String title) in /_/src/Playwright/Transport/Connection.cs:line 505
+   at UITestAutomation.PageObjects.Components.ExpenseFiltersComponent.EnsureVisibleAsync() in D:\Frontend Automation\UITestAutomation\UITestAutomation\PageObjects\Components\ExpenseFiltersComponent.cs:line 49
+   at UITestAutomation.PageObjects.Components.ExpenseFiltersComponent.ClearAllFiltersAsync() in D:\Frontend Automation\UITestAutomation\UITestAutomation\PageObjects\Components\ExpenseFiltersComponent.cs:line 77
+   at UITestAutomation.Infrastructure.Helpers.ModalCleanupHelper.ClearAllFiltersAsync(IPage page) in D:\Frontend Automation\UITestAutomation\UITestAutomation\Infrastructure\Helpers\ModalCleanupHelper.cs:line 173
+2026-06-06 23:49:37.958 +05:30 [ERR] Test failed: FullPage_Desktop_AllSectionsAreFunctional
+System.InvalidOperationException: Redirected to login page. Session expired or not saved. Close Chrome and re-run BrowserSessionSetupTest.Manual_LoginOnce_SaveSessionToProfile.
+   at UITestAutomation.Tests.Fixtures.SharedBrowserSession.PrepareForTestAsync() in D:\Frontend Automation\UITestAutomation\UITestAutomation\Tests\Fixtures\SharedBrowserSession.cs:line 48
+   at UITestAutomation.Tests.Fixtures.ManageExpensesTestBase.RunTestAsync(String testName, Func`1 testBody) in D:\Frontend Automation\UITestAutomation\UITestAutomation\Tests\Fixtures\ManageExpensesTestBase.cs:line 44
+2026-06-06 23:49:43.003 +05:30 [WRN] Filter clear skipped.
+System.TimeoutException: Timeout 5000ms exceeded.
+Call log:
+  - waiting for Locator("[role='main']").GetByRole(AriaRole.Button, new() { Name = "Filters", Exact = true })
+   at Microsoft.Playwright.Transport.Connection.InnerSendMessageToServerAsync[T](ChannelOwner object, String method, Dictionary`2 dictionary, Boolean keepNulls) in /_/src/Playwright/Transport/Connection.cs:line 201
+   at Microsoft.Playwright.Transport.Connection.WrapApiCallAsync[T](Func`1 action, Boolean isInternal, String title) in /_/src/Playwright/Transport/Connection.cs:line 505
+   at UITestAutomation.PageObjects.Components.ExpenseFiltersComponent.EnsureVisibleAsync() in D:\Frontend Automation\UITestAutomation\UITestAutomation\PageObjects\Components\ExpenseFiltersComponent.cs:line 49
+   at UITestAutomation.PageObjects.Components.ExpenseFiltersComponent.ClearAllFiltersAsync() in D:\Frontend Automation\UITestAutomation\UITestAutomation\PageObjects\Components\ExpenseFiltersComponent.cs:line 77
+   at UITestAutomation.Infrastructure.Helpers.ModalCleanupHelper.ClearAllFiltersAsync(IPage page) in D:\Frontend Automation\UITestAutomation\UITestAutomation\Infrastructure\Helpers\ModalCleanupHelper.cs:line 173
+2026-06-06 23:49:43.016 +05:30 [INF] Closing shared browser session.
+2026-06-06 23:49:43.552 +05:30 [INF] HTML test report generated: D:\Frontend Automation\UITestAutomation\UITestAutomation\TestResults\Reports\ManageExpenses-Test-Report.html
+2026-06-06 23:51:51.044 +05:30 [INF] Removed old session file for fresh login.
+2026-06-06 23:51:51.757 +05:30 [INF] Launching Chrome with persistent profile at: D:\Frontend Automation\UITestAutomation\UITestAutomation\TestResults\ChromeAutomationProfile
+2026-06-06 23:51:52.482 +05:30 [INF] Fresh browser initialized for manual login: Manual_LoginOnce_SaveSessionToProfile
+2026-06-06 23:51:52.482 +05:30 [INF] Session will be saved to: D:\Frontend Automation\UITestAutomation\UITestAutomation\TestResults\auth\hsabank-session.json
+2026-06-06 23:51:52.483 +05:30 [INF] Opening login page: https://account.hsabank.com/#/auth/login?partner=15
+2026-06-06 23:51:53.543 +05:30 [INF] >>> ACTION REQUIRED: Enter username, password, and OTP in the browser now.
+2026-06-06 23:51:53.544 +05:30 [INF] >>> Waiting up to 5 minutes for you to complete login...
+2026-06-06 23:52:09.607 +05:30 [INF] Login detected — left auth page.
+2026-06-06 23:52:09.867 +05:30 [INF] Login session saved to: D:\Frontend Automation\UITestAutomation\UITestAutomation\TestResults\auth\hsabank-session.json
+2026-06-06 23:52:09.867 +05:30 [INF] Login session file saved. Current URL: https://account.hsabank.com/#/
+2026-06-06 23:52:10.030 +05:30 [INF] Manage Expenses verified. Setup complete.
+2026-06-06 23:52:10.222 +05:30 [INF] Login session saved to: D:\Frontend Automation\UITestAutomation\UITestAutomation\TestResults\auth\hsabank-session.json
+2026-06-06 23:52:10.222 +05:30 [INF] DONE — Run SavedSession_OpensManageExpensesDirectly to verify, then run all other tests.
+2026-06-06 23:52:10.705 +05:30 [INF] Starting shared browser session for Manage Expenses test suite.
+2026-06-06 23:52:11.316 +05:30 [INF] Loading saved login session from file.
+2026-06-06 23:52:12.464 +05:30 [INF] Browser started with saved session: D:\Frontend Automation\UITestAutomation\UITestAutomation\TestResults\auth\hsabank-session.json
+2026-06-06 23:52:20.190 +05:30 [INF] Shared browser ready on Manage Expenses.
+2026-06-06 23:52:23.277 +05:30 [INF] Running test: FullPage_Mobile_AllSectionsAreFunctional
+2026-06-06 23:52:33.478 +05:30 [ERR] Test failed: FullPage_Mobile_AllSectionsAreFunctional
+System.TimeoutException: Timeout 5000ms exceeded.
+Call log:
+  - waiting for Locator(".dropdown-menu.show").Last to be visible
+   at Microsoft.Playwright.Transport.Connection.InnerSendMessageToServerAsync[T](ChannelOwner object, String method, Dictionary`2 dictionary, Boolean keepNulls) in /_/src/Playwright/Transport/Connection.cs:line 201
+   at Microsoft.Playwright.Transport.Connection.WrapApiCallAsync[T](Func`1 action, Boolean isInternal, String title) in /_/src/Playwright/Transport/Connection.cs:line 505
+   at UITestAutomation.PageObjects.Components.ExpenseFiltersComponent.SelectDropdownOptionAsync(ILocator toggle, String optionName) in D:\Frontend Automation\UITestAutomation\UITestAutomation\PageObjects\Components\ExpenseFiltersComponent.cs:line 151
+   at UITestAutomation.PageObjects.Components.ExpenseFiltersComponent.SelectDateRangeAsync(String dateRange) in D:\Frontend Automation\UITestAutomation\UITestAutomation\PageObjects\Components\ExpenseFiltersComponent.cs:line 98
+   at UITestAutomation.Validation.ManageExpensesPageValidator.ValidateFiltersAsync(PageValidationReport report) in D:\Frontend Automation\UITestAutomation\UITestAutomation\Validation\ManageExpensesPageValidator.cs:line 255
+   at UITestAutomation.Validation.ManageExpensesPageValidator.ValidateFullPageAsync(Boolean includeMobileChecks) in D:\Frontend Automation\UITestAutomation\UITestAutomation\Validation\ManageExpensesPageValidator.cs:line 43
+   at UITestAutomation.Tests.Smoke.ManageExpensesFullPageSmokeTests.<FullPage_Mobile_AllSectionsAreFunctional>b__2_0() in D:\Frontend Automation\UITestAutomation\UITestAutomation\Tests\Smoke\ManageExpensesFullPageSmokeTests.cs:line 41
+   at UITestAutomation.Tests.Fixtures.ManageExpensesTestBase.RunTestAsync(String testName, Func`1 testBody) in D:\Frontend Automation\UITestAutomation\UITestAutomation\Tests\Fixtures\ManageExpensesTestBase.cs:line 48
+2026-06-06 23:52:35.097 +05:30 [INF] Running test: FullPage_Desktop_AllSectionsAreFunctional
+2026-06-06 23:52:40.236 +05:30 [INF] Full page validation completed. Total checks: 72, Passed: 72, Failed: 0
+2026-06-06 23:52:40.237 +05:30 [INF] [PASS] [Navigation] Manage Expenses link visible
+2026-06-06 23:52:40.238 +05:30 [INF] [PASS] [Navigation] Manage Expenses link active
+2026-06-06 23:52:40.238 +05:30 [INF] [PASS] [Navigation] URL contains myExpenses
+2026-06-06 23:52:40.238 +05:30 [INF] [PASS] [Navigation] Not redirected to login
+2026-06-06 23:52:40.238 +05:30 [INF] [PASS] [Header] Page title visible
+2026-06-06 23:52:40.238 +05:30 [INF] [PASS] [Header] Page title text
+2026-06-06 23:52:40.238 +05:30 [INF] [PASS] [Header] Description visible
+2026-06-06 23:52:40.238 +05:30 [INF] [PASS] [Header] Description contains primary text
+2026-06-06 23:52:40.238 +05:30 [INF] [PASS] [Header] Description contains secondary text
+2026-06-06 23:52:40.238 +05:30 [INF] [PASS] [Account Balance] Balance heading visible
+2026-06-06 23:52:40.238 +05:30 [INF] [PASS] [Account Balance] Balance value visible
+2026-06-06 23:52:40.238 +05:30 [INF] [PASS] [Account Balance] Balance format valid
+2026-06-06 23:52:40.238 +05:30 [INF] [PASS] [Action Buttons] Add Expense button visible
+2026-06-06 23:52:40.239 +05:30 [INF] [PASS] [Action Buttons] Add Expense button enabled
+2026-06-06 23:52:40.239 +05:30 [INF] [PASS] [Action Buttons] Upload Receipts button visible
+2026-06-06 23:52:40.239 +05:30 [INF] [PASS] [Action Buttons] Upload Receipts button enabled
+2026-06-06 23:52:40.239 +05:30 [INF] [PASS] [Action Buttons] More Actions button visible
+2026-06-06 23:52:40.239 +05:30 [INF] [PASS] [Action Buttons] More Actions button enabled
+2026-06-06 23:52:40.239 +05:30 [INF] [PASS] [Action Buttons] Filters button visible
+2026-06-06 23:52:40.239 +05:30 [INF] [PASS] [Action Buttons] Filters button enabled
+2026-06-06 23:52:40.239 +05:30 [INF] [PASS] [Add Expense Modal] Modal opens
+2026-06-06 23:52:40.239 +05:30 [INF] [PASS] [Add Expense Modal] Modal title is Create expense
+2026-06-06 23:52:40.239 +05:30 [INF] [PASS] [Add Expense Modal] Merchant search visible
+2026-06-06 23:52:40.239 +05:30 [INF] [PASS] [Add Expense Modal] Amount input visible
+2026-06-06 23:52:40.239 +05:30 [INF] [PASS] [Add Expense Modal] Date input visible
+2026-06-06 23:52:40.239 +05:30 [INF] [PASS] [Add Expense Modal] Comment textarea visible
+2026-06-06 23:52:40.239 +05:30 [INF] [PASS] [Add Expense Modal] Medical category visible
+2026-06-06 23:52:40.239 +05:30 [INF] [PASS] [Add Expense Modal] Dental category visible
+2026-06-06 23:52:40.239 +05:30 [INF] [PASS] [Add Expense Modal] Vision category visible
+2026-06-06 23:52:40.239 +05:30 [INF] [PASS] [Add Expense Modal] Pharmacy category visible
+2026-06-06 23:52:40.239 +05:30 [INF] [PASS] [Add Expense Modal] Expense type dropdown visible
+2026-06-06 23:52:40.240 +05:30 [INF] [PASS] [Add Expense Modal] Reimburse self radio visible
+2026-06-06 23:52:40.240 +05:30 [INF] [PASS] [Add Expense Modal] Pay someone else radio visible
+2026-06-06 23:52:40.240 +05:30 [INF] [PASS] [Add Expense Modal] Cancel button visible
+2026-06-06 23:52:40.240 +05:30 [INF] [PASS] [Add Expense Modal] Save Expense button visible
+2026-06-06 23:52:40.240 +05:30 [INF] [PASS] [Add Expense Modal] Save Expense button enabled
+2026-06-06 23:52:40.240 +05:30 [INF] [PASS] [Add Expense Modal] Amount input accepts text
+2026-06-06 23:52:40.240 +05:30 [INF] [PASS] [Add Expense Modal] Category selection works
+2026-06-06 23:52:40.240 +05:30 [INF] [PASS] [Add Expense Modal] Modal closes
+2026-06-06 23:52:40.240 +05:30 [INF] [PASS] [Upload Receipt Modal] Modal opens
+2026-06-06 23:52:40.240 +05:30 [INF] [PASS] [Upload Receipt Modal] Modal title correct
+2026-06-06 23:52:40.240 +05:30 [INF] [PASS] [Upload Receipt Modal] Drop zone visible
+2026-06-06 23:52:40.240 +05:30 [INF] [PASS] [Upload Receipt Modal] File input attached
+2026-06-06 23:52:40.240 +05:30 [INF] [PASS] [Upload Receipt Modal] Close button visible
+2026-06-06 23:52:40.240 +05:30 [INF] [PASS] [Upload Receipt Modal] Create Expense button visible
+2026-06-06 23:52:40.240 +05:30 [INF] [PASS] [Upload Receipt Modal] Create Expense disabled without file
+2026-06-06 23:52:40.240 +05:30 [INF] [PASS] [Upload Receipt Modal] Modal closes
+2026-06-06 23:52:40.240 +05:30 [INF] [PASS] [Expense Grid] Grid header container visible
+2026-06-06 23:52:40.240 +05:30 [INF] [PASS] [Expense Grid] All expected columns visible
+2026-06-06 23:52:40.241 +05:30 [INF] [PASS] [Expense Grid] Sort by Amount clickable
+2026-06-06 23:52:40.241 +05:30 [INF] [PASS] [Expense Grid] Sort by Date clickable
+2026-06-06 23:52:40.241 +05:30 [INF] [PASS] [Expense Grid] Sort by Merchant clickable
+2026-06-06 23:52:40.241 +05:30 [INF] [PASS] [Expense Cards] At least one expense card present
+2026-06-06 23:52:40.241 +05:30 [INF] [PASS] [Expense Cards] Cards have required fields
+2026-06-06 23:52:40.241 +05:30 [INF] [PASS] [Expense Cards] Card click opens detail or modal
+2026-06-06 23:52:40.241 +05:30 [INF] [PASS] [Expense Cards] Modal title is edit or review
+2026-06-06 23:52:40.241 +05:30 [INF] [PASS] [Expense Cards] Edit modal from card closes
+2026-06-06 23:52:40.241 +05:30 [INF] [PASS] [More Actions Menu] Export all expenses menu item visible
+2026-06-06 23:52:40.241 +05:30 [INF] [PASS] [More Actions Menu] Export all expenses menu item enabled
+2026-06-06 23:52:40.241 +05:30 [INF] [PASS] [Pagination] FIRST button visible
+2026-06-06 23:52:40.241 +05:30 [INF] [PASS] [Pagination] PREV button visible
+2026-06-06 23:52:40.241 +05:30 [INF] [PASS] [Pagination] NEXT button visible
+2026-06-06 23:52:40.241 +05:30 [INF] [PASS] [Pagination] LAST button visible
+2026-06-06 23:52:40.241 +05:30 [INF] [PASS] [Pagination] Page number input visible
+2026-06-06 23:52:40.241 +05:30 [INF] [PASS] [Filters] Hide Filters button visible
+2026-06-06 23:52:40.241 +05:30 [INF] [PASS] [Filters] Category dropdown visible
+2026-06-06 23:52:40.242 +05:30 [INF] [PASS] [Filters] Date range dropdown visible
+2026-06-06 23:52:40.242 +05:30 [INF] [PASS] [Filters] Search input visible
+2026-06-06 23:52:40.242 +05:30 [INF] [PASS] [Filters] Category filter applies
+2026-06-06 23:52:40.242 +05:30 [INF] [PASS] [Filters] Date range filter applies
+2026-06-06 23:52:40.242 +05:30 [INF] [PASS] [Filters] Search input accepts text
+2026-06-06 23:52:40.242 +05:30 [INF] [PASS] [Filters] Filters reset and hide
+2026-06-06 23:52:41.700 +05:30 [INF] Running test: Pagination_OnSinglePage_AllNavigationDisabled
+2026-06-06 23:52:43.068 +05:30 [INF] Running test: ExpenseEditModal_AmountBelowMinimum_ShowsValidation
+2026-06-06 23:52:43.898 +05:30 [INF] Closing expense edit modal.
+2026-06-06 23:52:45.380 +05:30 [INF] Running test: MoreActionsMenu_ClosesAfterSelection
+2026-06-06 23:52:48.776 +05:30 [INF] Running test: ExpenseEditModal_EmptyMerchant_AllowsSaveAttempt
+2026-06-06 23:52:49.556 +05:30 [INF] Closing expense edit modal.
+2026-06-06 23:52:51.058 +05:30 [INF] Running test: ExpenseEditModal_SelectDentalCategory_UpdatesSelection
+2026-06-06 23:52:51.923 +05:30 [INF] Closing expense edit modal.
+2026-06-06 23:52:52.824 +05:30 [INF] Closing shared browser session.
+2026-06-06 23:52:53.385 +05:30 [INF] HTML test report generated: D:\Frontend Automation\UITestAutomation\UITestAutomation\TestResults\Reports\ManageExpenses-Test-Report.html
+2026-06-06 23:56:21.750 +05:30 [INF] Starting shared browser session for Manage Expenses test suite.
+2026-06-06 23:56:22.664 +05:30 [INF] Loading saved login session from file.
+2026-06-06 23:56:24.254 +05:30 [INF] Browser started with saved session: D:\Frontend Automation\UITestAutomation\UITestAutomation\TestResults\auth\hsabank-session.json
+2026-06-06 23:56:30.639 +05:30 [INF] Shared browser ready on Manage Expenses.
+2026-06-06 23:56:33.364 +05:30 [INF] Running test: Pagination_OnSinglePage_AllNavigationDisabled
+2026-06-06 23:56:35.406 +05:30 [INF] Running test: ExpenseEditModal_AmountBelowMinimum_ShowsValidation
+2026-06-06 23:56:36.592 +05:30 [INF] Closing expense edit modal.
+2026-06-06 23:56:38.366 +05:30 [INF] Running test: MoreActionsMenu_ClosesAfterSelection
+2026-06-06 23:56:42.321 +05:30 [INF] Running test: ExpenseEditModal_EmptyMerchant_AllowsSaveAttempt
+2026-06-06 23:56:43.295 +05:30 [INF] Closing expense edit modal.
+2026-06-06 23:56:45.014 +05:30 [INF] Running test: ExpenseEditModal_SelectDentalCategory_UpdatesSelection
+2026-06-06 23:56:46.004 +05:30 [INF] Closing expense edit modal.
+2026-06-06 23:56:47.922 +05:30 [INF] Running test: FullPage_Mobile_AllSectionsAreFunctional
+2026-06-06 23:56:58.236 +05:30 [INF] Full page validation completed. Total checks: 64, Passed: 62, Failed: 2
+2026-06-06 23:56:58.242 +05:30 [WRN] [FAIL] [Navigation] Manage Expenses link visible: null
+2026-06-06 23:56:58.242 +05:30 [INF] [PASS] [Navigation] Manage Expenses link active
+2026-06-06 23:56:58.243 +05:30 [INF] [PASS] [Navigation] URL contains myExpenses
+2026-06-06 23:56:58.243 +05:30 [INF] [PASS] [Navigation] Not redirected to login
+2026-06-06 23:56:58.243 +05:30 [INF] [PASS] [Header] Page title visible
+2026-06-06 23:56:58.243 +05:30 [INF] [PASS] [Header] Page title text
+2026-06-06 23:56:58.243 +05:30 [INF] [PASS] [Header] Description visible
+2026-06-06 23:56:58.243 +05:30 [INF] [PASS] [Header] Description contains primary text
+2026-06-06 23:56:58.243 +05:30 [INF] [PASS] [Header] Description contains secondary text
+2026-06-06 23:56:58.243 +05:30 [INF] [PASS] [Account Balance] Balance heading visible
+2026-06-06 23:56:58.243 +05:30 [INF] [PASS] [Account Balance] Balance value visible
+2026-06-06 23:56:58.243 +05:30 [INF] [PASS] [Account Balance] Balance format valid
+2026-06-06 23:56:58.243 +05:30 [INF] [PASS] [Action Buttons] Add Expense button visible
+2026-06-06 23:56:58.244 +05:30 [INF] [PASS] [Action Buttons] Add Expense button enabled
+2026-06-06 23:56:58.244 +05:30 [INF] [PASS] [Action Buttons] Upload Receipts button visible
+2026-06-06 23:56:58.244 +05:30 [INF] [PASS] [Action Buttons] Upload Receipts button enabled
+2026-06-06 23:56:58.244 +05:30 [INF] [PASS] [Action Buttons] More Actions button visible
+2026-06-06 23:56:58.244 +05:30 [INF] [PASS] [Action Buttons] More Actions button enabled
+2026-06-06 23:56:58.244 +05:30 [INF] [PASS] [Action Buttons] Filters button visible
+2026-06-06 23:56:58.244 +05:30 [INF] [PASS] [Action Buttons] Filters button enabled
+2026-06-06 23:56:58.244 +05:30 [INF] [PASS] [Add Expense Modal] Modal opens
+2026-06-06 23:56:58.244 +05:30 [INF] [PASS] [Add Expense Modal] Modal title is Create expense
+2026-06-06 23:56:58.244 +05:30 [INF] [PASS] [Add Expense Modal] Merchant search visible
+2026-06-06 23:56:58.244 +05:30 [INF] [PASS] [Add Expense Modal] Amount input visible
+2026-06-06 23:56:58.244 +05:30 [INF] [PASS] [Add Expense Modal] Date input visible
+2026-06-06 23:56:58.245 +05:30 [INF] [PASS] [Add Expense Modal] Comment textarea visible
+2026-06-06 23:56:58.245 +05:30 [INF] [PASS] [Add Expense Modal] Medical category visible
+2026-06-06 23:56:58.245 +05:30 [INF] [PASS] [Add Expense Modal] Dental category visible
+2026-06-06 23:56:58.245 +05:30 [INF] [PASS] [Add Expense Modal] Vision category visible
+2026-06-06 23:56:58.245 +05:30 [INF] [PASS] [Add Expense Modal] Pharmacy category visible
+2026-06-06 23:56:58.245 +05:30 [INF] [PASS] [Add Expense Modal] Expense type dropdown visible
+2026-06-06 23:56:58.245 +05:30 [INF] [PASS] [Add Expense Modal] Reimburse self radio visible
+2026-06-06 23:56:58.245 +05:30 [INF] [PASS] [Add Expense Modal] Pay someone else radio visible
+2026-06-06 23:56:58.245 +05:30 [INF] [PASS] [Add Expense Modal] Cancel button visible
+2026-06-06 23:56:58.245 +05:30 [INF] [PASS] [Add Expense Modal] Save Expense button visible
+2026-06-06 23:56:58.246 +05:30 [INF] [PASS] [Add Expense Modal] Save Expense button enabled
+2026-06-06 23:56:58.246 +05:30 [INF] [PASS] [Add Expense Modal] Amount input accepts text
+2026-06-06 23:56:58.246 +05:30 [INF] [PASS] [Add Expense Modal] Category selection works
+2026-06-06 23:56:58.246 +05:30 [INF] [PASS] [Add Expense Modal] Modal closes
+2026-06-06 23:56:58.246 +05:30 [INF] [PASS] [Upload Receipt Modal] Modal opens
+2026-06-06 23:56:58.246 +05:30 [INF] [PASS] [Upload Receipt Modal] Modal title correct
+2026-06-06 23:56:58.246 +05:30 [INF] [PASS] [Upload Receipt Modal] Drop zone visible
+2026-06-06 23:56:58.246 +05:30 [INF] [PASS] [Upload Receipt Modal] File input attached
+2026-06-06 23:56:58.246 +05:30 [INF] [PASS] [Upload Receipt Modal] Close button visible
+2026-06-06 23:56:58.246 +05:30 [INF] [PASS] [Upload Receipt Modal] Create Expense button visible
+2026-06-06 23:56:58.246 +05:30 [INF] [PASS] [Upload Receipt Modal] Create Expense disabled without file
+2026-06-06 23:56:58.246 +05:30 [INF] [PASS] [Upload Receipt Modal] Modal closes
+2026-06-06 23:56:58.246 +05:30 [INF] [PASS] [Expense Grid] Grid hidden on mobile viewport (expected)
+2026-06-06 23:56:58.246 +05:30 [INF] [PASS] [Expense Cards] At least one expense card present
+2026-06-06 23:56:58.247 +05:30 [INF] [PASS] [Expense Cards] Cards have required fields
+2026-06-06 23:56:58.247 +05:30 [WRN] [FAIL] [Expense Cards] Card click opens detail or modal: https://account.hsabank.com/#/expense-management/myExpenses
+2026-06-06 23:56:58.247 +05:30 [INF] [PASS] [More Actions Menu] Export all expenses menu item visible
+2026-06-06 23:56:58.247 +05:30 [INF] [PASS] [More Actions Menu] Export all expenses menu item enabled
+2026-06-06 23:56:58.247 +05:30 [INF] [PASS] [Pagination] Pagination hidden on mobile viewport (expected)
+2026-06-06 23:56:58.247 +05:30 [INF] [PASS] [Filters] Hide Filters button visible
+2026-06-06 23:56:58.247 +05:30 [INF] [PASS] [Filters] Category dropdown visible
+2026-06-06 23:56:58.247 +05:30 [INF] [PASS] [Filters] Date range dropdown visible
+2026-06-06 23:56:58.247 +05:30 [INF] [PASS] [Filters] Search input visible
+2026-06-06 23:56:58.247 +05:30 [INF] [PASS] [Filters] Category filter applies
+2026-06-06 23:56:58.247 +05:30 [INF] [PASS] [Filters] Date range filter applies
+2026-06-06 23:56:58.247 +05:30 [INF] [PASS] [Filters] Search input accepts text
+2026-06-06 23:56:58.247 +05:30 [INF] [PASS] [Filters] Filters reset and hide
+2026-06-06 23:56:58.247 +05:30 [INF] [PASS] [Mobile Filters] Mobile sort dropdown visible
+2026-06-06 23:56:58.248 +05:30 [INF] [PASS] [Mobile Filters] Mobile sort order changes
+2026-06-06 23:56:58.535 +05:30 [ERR] Test failed: FullPage_Mobile_AllSectionsAreFunctional
+Xunit.Sdk.TrueException: [Navigation] Manage Expenses link visible: Failed
+[Expense Cards] Card click opens detail or modal: https://account.hsabank.com/#/expense-management/myExpenses
+   at Xunit.Assert.True(Nullable`1 condition, String userMessage) in /_/src/xunit.assert/Asserts/BooleanAsserts.cs:line 141
+   at Xunit.Assert.True(Boolean condition, String userMessage) in /_/src/xunit.assert/Asserts/BooleanAsserts.cs:line 123
+   at UITestAutomation.Tests.Smoke.ManageExpensesFullPageSmokeTests.<FullPage_Mobile_AllSectionsAreFunctional>b__2_0() in D:\Frontend Automation\UITestAutomation\UITestAutomation\Tests\Smoke\ManageExpensesFullPageSmokeTests.cs:line 45
+   at UITestAutomation.Tests.Fixtures.ManageExpensesTestBase.RunTestAsync(String testName, Func`1 testBody) in D:\Frontend Automation\UITestAutomation\UITestAutomation\Tests\Fixtures\ManageExpensesTestBase.cs:line 48
+2026-06-06 23:57:00.125 +05:30 [INF] Running test: FullPage_Desktop_AllSectionsAreFunctional
+2026-06-06 23:57:10.422 +05:30 [INF] Full page validation completed. Total checks: 70, Passed: 69, Failed: 1
+2026-06-06 23:57:10.422 +05:30 [INF] [PASS] [Navigation] Manage Expenses link visible
+2026-06-06 23:57:10.422 +05:30 [INF] [PASS] [Navigation] Manage Expenses link active
+2026-06-06 23:57:10.422 +05:30 [INF] [PASS] [Navigation] URL contains myExpenses
+2026-06-06 23:57:10.422 +05:30 [INF] [PASS] [Navigation] Not redirected to login
+2026-06-06 23:57:10.423 +05:30 [INF] [PASS] [Header] Page title visible
+2026-06-06 23:57:10.423 +05:30 [INF] [PASS] [Header] Page title text
+2026-06-06 23:57:10.423 +05:30 [INF] [PASS] [Header] Description visible
+2026-06-06 23:57:10.423 +05:30 [INF] [PASS] [Header] Description contains primary text
+2026-06-06 23:57:10.423 +05:30 [INF] [PASS] [Header] Description contains secondary text
+2026-06-06 23:57:10.423 +05:30 [INF] [PASS] [Account Balance] Balance heading visible
+2026-06-06 23:57:10.423 +05:30 [INF] [PASS] [Account Balance] Balance value visible
+2026-06-06 23:57:10.423 +05:30 [INF] [PASS] [Account Balance] Balance format valid
+2026-06-06 23:57:10.423 +05:30 [INF] [PASS] [Action Buttons] Add Expense button visible
+2026-06-06 23:57:10.423 +05:30 [INF] [PASS] [Action Buttons] Add Expense button enabled
+2026-06-06 23:57:10.423 +05:30 [INF] [PASS] [Action Buttons] Upload Receipts button visible
+2026-06-06 23:57:10.424 +05:30 [INF] [PASS] [Action Buttons] Upload Receipts button enabled
+2026-06-06 23:57:10.424 +05:30 [INF] [PASS] [Action Buttons] More Actions button visible
+2026-06-06 23:57:10.424 +05:30 [INF] [PASS] [Action Buttons] More Actions button enabled
+2026-06-06 23:57:10.424 +05:30 [INF] [PASS] [Action Buttons] Filters button visible
+2026-06-06 23:57:10.424 +05:30 [INF] [PASS] [Action Buttons] Filters button enabled
+2026-06-06 23:57:10.424 +05:30 [INF] [PASS] [Add Expense Modal] Modal opens
+2026-06-06 23:57:10.424 +05:30 [INF] [PASS] [Add Expense Modal] Modal title is Create expense
+2026-06-06 23:57:10.424 +05:30 [INF] [PASS] [Add Expense Modal] Merchant search visible
+2026-06-06 23:57:10.424 +05:30 [INF] [PASS] [Add Expense Modal] Amount input visible
+2026-06-06 23:57:10.425 +05:30 [INF] [PASS] [Add Expense Modal] Date input visible
+2026-06-06 23:57:10.425 +05:30 [INF] [PASS] [Add Expense Modal] Comment textarea visible
+2026-06-06 23:57:10.425 +05:30 [INF] [PASS] [Add Expense Modal] Medical category visible
+2026-06-06 23:57:10.425 +05:30 [INF] [PASS] [Add Expense Modal] Dental category visible
+2026-06-06 23:57:10.425 +05:30 [INF] [PASS] [Add Expense Modal] Vision category visible
+2026-06-06 23:57:10.425 +05:30 [INF] [PASS] [Add Expense Modal] Pharmacy category visible
+2026-06-06 23:57:10.425 +05:30 [INF] [PASS] [Add Expense Modal] Expense type dropdown visible
+2026-06-06 23:57:10.425 +05:30 [INF] [PASS] [Add Expense Modal] Reimburse self radio visible
+2026-06-06 23:57:10.425 +05:30 [INF] [PASS] [Add Expense Modal] Pay someone else radio visible
+2026-06-06 23:57:10.425 +05:30 [INF] [PASS] [Add Expense Modal] Cancel button visible
+2026-06-06 23:57:10.425 +05:30 [INF] [PASS] [Add Expense Modal] Save Expense button visible
+2026-06-06 23:57:10.426 +05:30 [INF] [PASS] [Add Expense Modal] Save Expense button enabled
+2026-06-06 23:57:10.426 +05:30 [INF] [PASS] [Add Expense Modal] Amount input accepts text
+2026-06-06 23:57:10.426 +05:30 [INF] [PASS] [Add Expense Modal] Category selection works
+2026-06-06 23:57:10.426 +05:30 [INF] [PASS] [Add Expense Modal] Modal closes
+2026-06-06 23:57:10.426 +05:30 [INF] [PASS] [Upload Receipt Modal] Modal opens
+2026-06-06 23:57:10.426 +05:30 [INF] [PASS] [Upload Receipt Modal] Modal title correct
+2026-06-06 23:57:10.426 +05:30 [INF] [PASS] [Upload Receipt Modal] Drop zone visible
+2026-06-06 23:57:10.426 +05:30 [INF] [PASS] [Upload Receipt Modal] File input attached
+2026-06-06 23:57:10.426 +05:30 [INF] [PASS] [Upload Receipt Modal] Close button visible
+2026-06-06 23:57:10.426 +05:30 [INF] [PASS] [Upload Receipt Modal] Create Expense button visible
+2026-06-06 23:57:10.426 +05:30 [INF] [PASS] [Upload Receipt Modal] Create Expense disabled without file
+2026-06-06 23:57:10.426 +05:30 [INF] [PASS] [Upload Receipt Modal] Modal closes
+2026-06-06 23:57:10.426 +05:30 [INF] [PASS] [Expense Grid] Grid header container visible
+2026-06-06 23:57:10.426 +05:30 [INF] [PASS] [Expense Grid] All expected columns visible
+2026-06-06 23:57:10.427 +05:30 [INF] [PASS] [Expense Grid] Sort by Amount clickable
+2026-06-06 23:57:10.427 +05:30 [INF] [PASS] [Expense Grid] Sort by Date clickable
+2026-06-06 23:57:10.427 +05:30 [INF] [PASS] [Expense Grid] Sort by Merchant clickable
+2026-06-06 23:57:10.427 +05:30 [INF] [PASS] [Expense Cards] At least one expense card present
+2026-06-06 23:57:10.427 +05:30 [INF] [PASS] [Expense Cards] Cards have required fields
+2026-06-06 23:57:10.427 +05:30 [WRN] [FAIL] [Expense Cards] Card click opens detail or modal: https://account.hsabank.com/#/expense-management/myExpenses
+2026-06-06 23:57:10.427 +05:30 [INF] [PASS] [More Actions Menu] Export all expenses menu item visible
+2026-06-06 23:57:10.427 +05:30 [INF] [PASS] [More Actions Menu] Export all expenses menu item enabled
+2026-06-06 23:57:10.427 +05:30 [INF] [PASS] [Pagination] FIRST button visible
+2026-06-06 23:57:10.427 +05:30 [INF] [PASS] [Pagination] PREV button visible
+2026-06-06 23:57:10.427 +05:30 [INF] [PASS] [Pagination] NEXT button visible
+2026-06-06 23:57:10.427 +05:30 [INF] [PASS] [Pagination] LAST button visible
+2026-06-06 23:57:10.427 +05:30 [INF] [PASS] [Pagination] Page number input visible
+2026-06-06 23:57:10.427 +05:30 [INF] [PASS] [Filters] Hide Filters button visible
+2026-06-06 23:57:10.427 +05:30 [INF] [PASS] [Filters] Category dropdown visible
+2026-06-06 23:57:10.428 +05:30 [INF] [PASS] [Filters] Date range dropdown visible
+2026-06-06 23:57:10.428 +05:30 [INF] [PASS] [Filters] Search input visible
+2026-06-06 23:57:10.428 +05:30 [INF] [PASS] [Filters] Category filter applies
+2026-06-06 23:57:10.428 +05:30 [INF] [PASS] [Filters] Date range filter applies
+2026-06-06 23:57:10.428 +05:30 [INF] [PASS] [Filters] Search input accepts text
+2026-06-06 23:57:10.428 +05:30 [INF] [PASS] [Filters] Filters reset and hide
+2026-06-06 23:57:10.628 +05:30 [ERR] Test failed: FullPage_Desktop_AllSectionsAreFunctional
+Xunit.Sdk.TrueException: [Expense Cards] Card click opens detail or modal: https://account.hsabank.com/#/expense-management/myExpenses
+   at Xunit.Assert.True(Nullable`1 condition, String userMessage) in /_/src/xunit.assert/Asserts/BooleanAsserts.cs:line 141
+   at Xunit.Assert.True(Boolean condition, String userMessage) in /_/src/xunit.assert/Asserts/BooleanAsserts.cs:line 123
+   at UITestAutomation.Tests.Smoke.ManageExpensesFullPageSmokeTests.<FullPage_Desktop_AllSectionsAreFunctional>b__1_0() in D:\Frontend Automation\UITestAutomation\UITestAutomation\Tests\Smoke\ManageExpensesFullPageSmokeTests.cs:line 29
+   at UITestAutomation.Tests.Fixtures.ManageExpensesTestBase.RunTestAsync(String testName, Func`1 testBody) in D:\Frontend Automation\UITestAutomation\UITestAutomation\Tests\Fixtures\ManageExpensesTestBase.cs:line 48
+2026-06-06 23:57:11.460 +05:30 [INF] Closing shared browser session.
+2026-06-06 23:57:12.078 +05:30 [INF] HTML test report generated: D:\Frontend Automation\UITestAutomation\UITestAutomation\TestResults\Reports\ManageExpenses-Test-Report.html
+2026-06-06 23:59:07.302 +05:30 [INF] Starting shared browser session for Manage Expenses test suite.
+2026-06-06 23:59:08.147 +05:30 [INF] Loading saved login session from file.
+2026-06-06 23:59:09.582 +05:30 [INF] Browser started with saved session: D:\Frontend Automation\UITestAutomation\UITestAutomation\TestResults\auth\hsabank-session.json
+2026-06-06 23:59:16.695 +05:30 [INF] Shared browser ready on Manage Expenses.
+2026-06-06 23:59:18.196 +05:30 [INF] Running test: FullPage_Mobile_AllSectionsAreFunctional
+2026-06-06 23:59:25.811 +05:30 [INF] Full page validation completed. Total checks: 66, Passed: 61, Failed: 5
+2026-06-06 23:59:25.816 +05:30 [INF] [PASS] [Navigation] Manage Expenses link visible
+2026-06-06 23:59:25.816 +05:30 [INF] [PASS] [Navigation] Manage Expenses link active
+2026-06-06 23:59:25.816 +05:30 [INF] [PASS] [Navigation] URL contains myExpenses
+2026-06-06 23:59:25.816 +05:30 [INF] [PASS] [Navigation] Not redirected to login
+2026-06-06 23:59:25.817 +05:30 [INF] [PASS] [Header] Page title visible
+2026-06-06 23:59:25.817 +05:30 [INF] [PASS] [Header] Page title text
+2026-06-06 23:59:25.817 +05:30 [INF] [PASS] [Header] Description visible
+2026-06-06 23:59:25.817 +05:30 [INF] [PASS] [Header] Description contains primary text
+2026-06-06 23:59:25.817 +05:30 [INF] [PASS] [Header] Description contains secondary text
+2026-06-06 23:59:25.817 +05:30 [INF] [PASS] [Account Balance] Balance heading visible
+2026-06-06 23:59:25.817 +05:30 [INF] [PASS] [Account Balance] Balance value visible
+2026-06-06 23:59:25.817 +05:30 [INF] [PASS] [Account Balance] Balance format valid
+2026-06-06 23:59:25.817 +05:30 [INF] [PASS] [Action Buttons] Add Expense button visible
+2026-06-06 23:59:25.817 +05:30 [INF] [PASS] [Action Buttons] Add Expense button enabled
+2026-06-06 23:59:25.817 +05:30 [INF] [PASS] [Action Buttons] Upload Receipts button visible
+2026-06-06 23:59:25.818 +05:30 [INF] [PASS] [Action Buttons] Upload Receipts button enabled
+2026-06-06 23:59:25.818 +05:30 [INF] [PASS] [Action Buttons] More Actions button visible
+2026-06-06 23:59:25.818 +05:30 [INF] [PASS] [Action Buttons] More Actions button enabled
+2026-06-06 23:59:25.818 +05:30 [INF] [PASS] [Action Buttons] Filters button visible
+2026-06-06 23:59:25.818 +05:30 [INF] [PASS] [Action Buttons] Filters button enabled
+2026-06-06 23:59:25.818 +05:30 [INF] [PASS] [Add Expense Modal] Modal opens
+2026-06-06 23:59:25.818 +05:30 [INF] [PASS] [Add Expense Modal] Modal title is Create expense
+2026-06-06 23:59:25.818 +05:30 [INF] [PASS] [Add Expense Modal] Merchant search visible
+2026-06-06 23:59:25.819 +05:30 [INF] [PASS] [Add Expense Modal] Amount input visible
+2026-06-06 23:59:25.819 +05:30 [INF] [PASS] [Add Expense Modal] Date input visible
+2026-06-06 23:59:25.819 +05:30 [INF] [PASS] [Add Expense Modal] Comment textarea visible
+2026-06-06 23:59:25.820 +05:30 [WRN] [FAIL] [Add Expense Modal] Medical category visible: null
+2026-06-06 23:59:25.820 +05:30 [WRN] [FAIL] [Add Expense Modal] Dental category visible: null
+2026-06-06 23:59:25.820 +05:30 [WRN] [FAIL] [Add Expense Modal] Vision category visible: null
+2026-06-06 23:59:25.820 +05:30 [WRN] [FAIL] [Add Expense Modal] Pharmacy category visible: null
+2026-06-06 23:59:25.821 +05:30 [WRN] [FAIL] [Add Expense Modal] Expense type dropdown visible: null
+2026-06-06 23:59:25.821 +05:30 [INF] [PASS] [Add Expense Modal] Reimburse self radio visible
+2026-06-06 23:59:25.821 +05:30 [INF] [PASS] [Add Expense Modal] Pay someone else radio visible
+2026-06-06 23:59:25.821 +05:30 [INF] [PASS] [Add Expense Modal] Cancel button visible
+2026-06-06 23:59:25.821 +05:30 [INF] [PASS] [Add Expense Modal] Save Expense button visible
+2026-06-06 23:59:25.821 +05:30 [INF] [PASS] [Add Expense Modal] Save Expense button enabled
+2026-06-06 23:59:25.821 +05:30 [INF] [PASS] [Add Expense Modal] Amount input accepts text
+2026-06-06 23:59:25.821 +05:30 [INF] [PASS] [Add Expense Modal] Category selection works
+2026-06-06 23:59:25.821 +05:30 [INF] [PASS] [Add Expense Modal] Modal closes
+2026-06-06 23:59:25.821 +05:30 [INF] [PASS] [Upload Receipt Modal] Modal opens
+2026-06-06 23:59:25.821 +05:30 [INF] [PASS] [Upload Receipt Modal] Modal title correct
+2026-06-06 23:59:25.821 +05:30 [INF] [PASS] [Upload Receipt Modal] Drop zone visible
+2026-06-06 23:59:25.822 +05:30 [INF] [PASS] [Upload Receipt Modal] File input attached
+2026-06-06 23:59:25.822 +05:30 [INF] [PASS] [Upload Receipt Modal] Close button visible
+2026-06-06 23:59:25.822 +05:30 [INF] [PASS] [Upload Receipt Modal] Create Expense button visible
+2026-06-06 23:59:25.822 +05:30 [INF] [PASS] [Upload Receipt Modal] Create Expense disabled without file
+2026-06-06 23:59:25.822 +05:30 [INF] [PASS] [Upload Receipt Modal] Modal closes
+2026-06-06 23:59:25.822 +05:30 [INF] [PASS] [Expense Grid] Grid hidden on mobile viewport (expected)
+2026-06-06 23:59:25.822 +05:30 [INF] [PASS] [Expense Cards] At least one expense card present
+2026-06-06 23:59:25.822 +05:30 [INF] [PASS] [Expense Cards] Cards have required fields
+2026-06-06 23:59:25.822 +05:30 [INF] [PASS] [Expense Cards] Card click opens detail or modal
+2026-06-06 23:59:25.822 +05:30 [INF] [PASS] [Expense Cards] Modal title is edit or review
+2026-06-06 23:59:25.822 +05:30 [INF] [PASS] [Expense Cards] Edit modal from card closes
+2026-06-06 23:59:25.822 +05:30 [INF] [PASS] [More Actions Menu] Export all expenses menu item visible
+2026-06-06 23:59:25.822 +05:30 [INF] [PASS] [More Actions Menu] Export all expenses menu item enabled
+2026-06-06 23:59:25.822 +05:30 [INF] [PASS] [Pagination] Pagination hidden on mobile viewport (expected)
+2026-06-06 23:59:25.823 +05:30 [INF] [PASS] [Filters] Hide Filters button visible
+2026-06-06 23:59:25.823 +05:30 [INF] [PASS] [Filters] Category dropdown visible
+2026-06-06 23:59:25.823 +05:30 [INF] [PASS] [Filters] Date range dropdown visible
+2026-06-06 23:59:25.823 +05:30 [INF] [PASS] [Filters] Search input visible
+2026-06-06 23:59:25.823 +05:30 [INF] [PASS] [Filters] Category filter applies
+2026-06-06 23:59:25.823 +05:30 [INF] [PASS] [Filters] Date range filter applies
+2026-06-06 23:59:25.823 +05:30 [INF] [PASS] [Filters] Search input accepts text
+2026-06-06 23:59:25.823 +05:30 [INF] [PASS] [Filters] Filters reset and hide
+2026-06-06 23:59:25.823 +05:30 [INF] [PASS] [Mobile Filters] Mobile sort dropdown visible
+2026-06-06 23:59:25.823 +05:30 [INF] [PASS] [Mobile Filters] Mobile sort order changes
+2026-06-06 23:59:26.104 +05:30 [ERR] Test failed: FullPage_Mobile_AllSectionsAreFunctional
+Xunit.Sdk.TrueException: [Add Expense Modal] Medical category visible: Failed
+[Add Expense Modal] Dental category visible: Failed
+[Add Expense Modal] Vision category visible: Failed
+[Add Expense Modal] Pharmacy category visible: Failed
+[Add Expense Modal] Expense type dropdown visible: Failed
+   at Xunit.Assert.True(Nullable`1 condition, String userMessage) in /_/src/xunit.assert/Asserts/BooleanAsserts.cs:line 141
+   at Xunit.Assert.True(Boolean condition, String userMessage) in /_/src/xunit.assert/Asserts/BooleanAsserts.cs:line 123
+   at UITestAutomation.Tests.Smoke.ManageExpensesFullPageSmokeTests.<FullPage_Mobile_AllSectionsAreFunctional>b__2_0() in D:\Frontend Automation\UITestAutomation\UITestAutomation\Tests\Smoke\ManageExpensesFullPageSmokeTests.cs:line 45
+   at UITestAutomation.Tests.Fixtures.ManageExpensesTestBase.RunTestAsync(String testName, Func`1 testBody) in D:\Frontend Automation\UITestAutomation\UITestAutomation\Tests\Fixtures\ManageExpensesTestBase.cs:line 48
+2026-06-06 23:59:27.935 +05:30 [INF] Running test: FullPage_Desktop_AllSectionsAreFunctional
+2026-06-06 23:59:56.434 +05:30 [ERR] Test failed: FullPage_Desktop_AllSectionsAreFunctional
+System.TimeoutException: Timeout 20000ms exceeded.
+Call log:
+  - waiting for GetByRole(AriaRole.Button, new() { Name = "More Actions" })
+    - locator resolved to <button type="button" aria-haspopup="true" aria-expanded="false" id="__BVID__83__BV_toggle_" class="btn dropdown-toggle btn-primary theme-primary">More Actions</button>
+  - attempting click action
+    2 × waiting for element to be visible, enabled and stable
+      - element is visible, enabled and stable
+      - scrolling into view if needed
+      - done scrolling
+      - <div>…</div> from <div id="debitCardTransaction-modal___BV_modal_outer_">…</div> subtree intercepts pointer events
+    - retrying click action
+    - waiting 20ms
+    2 × waiting for element to be visible, enabled and stable
+      - element is visible, enabled and stable
+      - scrolling into view if needed
+      - done scrolling
+      - <div>…</div> from <div id="debitCardTransaction-modal___BV_modal_outer_">…</div> subtree intercepts pointer events
+    - retrying click action
+      - waiting 100ms
+    38 × waiting for element to be visible, enabled and stable
+       - element is visible, enabled and stable
+       - scrolling into view if needed
+       - done scrolling
+       - <div>…</div> from <div id="debitCardTransaction-modal___BV_modal_outer_">…</div> subtree intercepts pointer events
+     - retrying click action
+       - waiting 500ms
+   at Microsoft.Playwright.Transport.Connection.InnerSendMessageToServerAsync[T](ChannelOwner object, String method, Dictionary`2 dictionary, Boolean keepNulls) in /_/src/Playwright/Transport/Connection.cs:line 201
+   at Microsoft.Playwright.Transport.Connection.WrapApiCallAsync[T](Func`1 action, Boolean isInternal, String title) in /_/src/Playwright/Transport/Connection.cs:line 505
+   at UITestAutomation.PageObjects.ExpenseManagement.ManageExpensesPage.OpenMoreActionsMenuAsync() in D:\Frontend Automation\UITestAutomation\UITestAutomation\PageObjects\ExpenseManagement\ManageExpensesPage.cs:line 97
+   at UITestAutomation.Validation.ManageExpensesPageValidator.ValidateMoreActionsMenuAsync(PageValidationReport report) in D:\Frontend Automation\UITestAutomation\UITestAutomation\Validation\ManageExpensesPageValidator.cs:line 234
+   at UITestAutomation.Validation.ManageExpensesPageValidator.ValidateFullPageAsync(Boolean includeMobileChecks) in D:\Frontend Automation\UITestAutomation\UITestAutomation\Validation\ManageExpensesPageValidator.cs:line 41
+   at UITestAutomation.Tests.Smoke.ManageExpensesFullPageSmokeTests.<FullPage_Desktop_AllSectionsAreFunctional>b__1_0() in D:\Frontend Automation\UITestAutomation\UITestAutomation\Tests\Smoke\ManageExpensesFullPageSmokeTests.cs:line 25
+   at UITestAutomation.Tests.Fixtures.ManageExpensesTestBase.RunTestAsync(String testName, Func`1 testBody) in D:\Frontend Automation\UITestAutomation\UITestAutomation\Tests\Fixtures\ManageExpensesTestBase.cs:line 48
+2026-06-06 23:59:57.899 +05:30 [INF] Closing shared browser session.
+2026-06-06 23:59:58.506 +05:30 [INF] HTML test report generated: D:\Frontend Automation\UITestAutomation\UITestAutomation\TestResults\Reports\ManageExpenses-Test-Report.html

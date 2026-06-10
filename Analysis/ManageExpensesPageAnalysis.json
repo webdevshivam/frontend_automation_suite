@@ -1,0 +1,568 @@
+{
+  "pageAnalysis": {
+    "pageName": "Manage Expenses",
+    "url": "https://account.hsabank.com/#/expense-management/myExpenses",
+    "analyzedAt": "2026-05-29",
+    "framework": "Vue.js + Bootstrap-Vue",
+    "locatorStrategy": {
+      "preferred": ["data-cy", "stable id", "aria-label", "role", "stable text"],
+      "avoid": ["data-v-*", "__BVID__*", "dynamic UUID tooltip ids", "theme/CSS utility classes"]
+    },
+    "functionalAreas": [
+      "Navigation - Manage Expenses menu",
+      "Header - Page title and description",
+      "Account Balance - Available Account Balance",
+      "Action Buttons - Add Expense, Upload Receipts, More Actions",
+      "Dropdown Actions - Export all expenses",
+      "Filter Section - Filters button",
+      "Expense Grid - Column headers (desktop)",
+      "Expense Cards - List items with amount, date, merchant, plan, status",
+      "Pagination",
+      "Modals - Create/Edit Expense, Upload Receipts"
+    ]
+  },
+  "uiInventory": {
+    "navigation": [
+      {
+        "name": "Manage Expenses",
+        "type": "link",
+        "href": "#/expense-management/myExpenses",
+        "stableLocator": "[data-cy='nav-expense-management']",
+        "reason": "data-cy is explicitly added for test automation"
+      }
+    ],
+    "header": [
+      {
+        "name": "Page Title",
+        "type": "heading",
+        "text": "Manage Expenses",
+        "stableLocator": "role=heading[name='Manage Expenses']",
+        "reason": "Unique h1 text on page"
+      },
+      {
+        "name": "Description",
+        "type": "text",
+        "stableLocator": "[role='main'] span",
+        "reason": "Scoped to main content region"
+      }
+    ],
+    "accountBalance": [
+      {
+        "name": "Available Account Balance Label",
+        "type": "heading",
+        "stableLocator": "role=heading[name='Available Account Balance']",
+        "reason": "Stable business label"
+      },
+      {
+        "name": "Balance Value",
+        "type": "currency",
+        "sampleValue": "$280.93",
+        "stableLocator": "role=heading[name='Available Account Balance'] >> xpath=../h2",
+        "reason": "Structural sibling of labeled heading"
+      }
+    ],
+    "actionButtons": [
+      {
+        "name": "Add Expense/Pay Provider",
+        "stableLocator": "[data-cy='btn-add-expense-manage-expenses-page']",
+        "reason": "Explicit data-cy hook"
+      },
+      {
+        "name": "Upload Receipts",
+        "stableLocator": "[data-cy='btn-upload-receipts-manage-expenses-page']",
+        "reason": "Explicit data-cy hook"
+      },
+      {
+        "name": "More Actions",
+        "stableLocator": "role=button[name='More Actions']",
+        "reason": "Unique visible button text"
+      },
+      {
+        "name": "Filters",
+        "stableLocator": "role=button[name='Filters']",
+        "reason": "Unique pill button text"
+      }
+    ],
+    "expenseGridColumns": [
+      "Source",
+      "Amount",
+      "Date of expense",
+      "Merchant/provider",
+      "Plan name",
+      "Status"
+    ],
+    "expenseCardFields": [
+      "Amount",
+      "Date",
+      "Merchant",
+      "Plan",
+      "Status",
+      "Source icon (receipt or credit-card)"
+    ]
+  },
+  "buttons": [
+    {
+      "section": "Navigation",
+      "text": "Manage Expenses",
+      "tag": "a",
+      "dataCy": "nav-expense-management",
+      "id": null,
+      "ariaLabel": null,
+      "role": null,
+      "recommendedLocator": "[data-cy='nav-expense-management']",
+      "reason": "Primary data-cy navigation hook"
+    },
+    {
+      "section": "Manage Expenses Page",
+      "text": "Add Expense/Pay Provider",
+      "tag": "button",
+      "dataCy": "btn-add-expense-manage-expenses-page",
+      "id": null,
+      "ariaLabel": null,
+      "role": null,
+      "recommendedLocator": "[data-cy='btn-add-expense-manage-expenses-page']",
+      "reason": "Explicit page-scoped data-cy"
+    },
+    {
+      "section": "Manage Expenses Page",
+      "text": "Upload Receipts",
+      "tag": "button",
+      "dataCy": "btn-upload-receipts-manage-expenses-page",
+      "id": null,
+      "ariaLabel": null,
+      "role": null,
+      "recommendedLocator": "[data-cy='btn-upload-receipts-manage-expenses-page']",
+      "reason": "Explicit page-scoped data-cy"
+    },
+    {
+      "section": "Manage Expenses Page",
+      "text": "More Actions",
+      "tag": "button",
+      "dataCy": null,
+      "id": "__BVID__404__BV_toggle_",
+      "ariaLabel": null,
+      "role": null,
+      "ariaHaspopup": "true",
+      "recommendedLocator": "role=button[name='More Actions']",
+      "reason": "Avoid auto-generated BVID id; use stable button text"
+    },
+    {
+      "section": "More Actions Menu",
+      "text": "Export all expenses",
+      "tag": "a",
+      "dataCy": null,
+      "id": null,
+      "ariaLabel": null,
+      "role": "menuitem",
+      "recommendedLocator": "role=menuitem[name='Export all expenses']",
+      "reason": "ARIA menuitem with stable label"
+    },
+    {
+      "section": "Filter Section",
+      "text": "Filters",
+      "tag": "button",
+      "dataCy": null,
+      "id": null,
+      "ariaLabel": null,
+      "role": null,
+      "recommendedLocator": "role=button[name='Filters']",
+      "reason": "Unique action label"
+    },
+    {
+      "section": "Pagination",
+      "text": "FIRST",
+      "tag": "button",
+      "recommendedLocator": "role=button[name='FIRST']",
+      "reason": "Stable pagination label"
+    },
+    {
+      "section": "Pagination",
+      "text": "PREV",
+      "tag": "button",
+      "recommendedLocator": "role=button[name='PREV']",
+      "reason": "Stable pagination label"
+    },
+    {
+      "section": "Pagination",
+      "text": "NEXT",
+      "tag": "button",
+      "recommendedLocator": "role=button[name='NEXT']",
+      "reason": "Stable pagination label"
+    },
+    {
+      "section": "Pagination",
+      "text": "LAST",
+      "tag": "button",
+      "recommendedLocator": "role=button[name='LAST']",
+      "reason": "Stable pagination label"
+    },
+    {
+      "section": "Expense Edit Modal",
+      "text": "Close",
+      "tag": "button",
+      "ariaLabel": "Close",
+      "recommendedLocator": "#expenseEdit-modal >> role=button[name='Close']",
+      "reason": "Standard modal close aria-label scoped to modal id"
+    },
+    {
+      "section": "Expense Edit Modal",
+      "text": "Cancel",
+      "tag": "button",
+      "recommendedLocator": "#expenseEdit-modal >> role=button[name='Cancel']",
+      "reason": "Unique footer action text within modal"
+    },
+    {
+      "section": "Expense Edit Modal",
+      "text": "Save Expense",
+      "tag": "button",
+      "type": "submit",
+      "recommendedLocator": "#expenseEdit-modal >> role=button[name='Save Expense']",
+      "reason": "Primary form save action"
+    },
+    {
+      "section": "Expense Edit Modal",
+      "text": "Submit",
+      "tag": "button",
+      "recommendedLocator": "#expenseEdit-modal >> role=button[name='Submit']",
+      "reason": "Payment submission action"
+    },
+    {
+      "section": "Upload Receipt Modal",
+      "text": "Close",
+      "tag": "button",
+      "recommendedLocator": "#evidence-shoebox-modal >> role=button[name='Close']",
+      "reason": "Footer close scoped to stable modal id"
+    },
+    {
+      "section": "Upload Receipt Modal",
+      "text": "Create Expense",
+      "tag": "button",
+      "type": "submit",
+      "recommendedLocator": "#evidence-shoebox-modal >> role=button[name='Create Expense']",
+      "reason": "Primary modal CTA"
+    }
+  ],
+  "inputs": [
+    {
+      "section": "Pagination",
+      "name": "Page Number",
+      "type": "text",
+      "id": "page-number",
+      "dataCy": null,
+      "ariaLabel": null,
+      "recommendedLocator": "#page-number",
+      "reason": "Stable semantic id for pagination"
+    },
+    {
+      "section": "Expense Edit Modal",
+      "name": "Merchant/provider search",
+      "type": "text",
+      "id": "typeahead-input-14160",
+      "ariaLabel": "Search your providers",
+      "role": "searchbox",
+      "recommendedLocator": "#expenseEdit-modal >> role=searchbox[name='Search your providers']",
+      "reason": "Use aria-label; avoid dynamic typeahead id suffix"
+    },
+    {
+      "section": "Expense Edit Modal",
+      "name": "Amount",
+      "type": "tel",
+      "id": "amount",
+      "nameAttr": "amount",
+      "recommendedLocator": "#amount",
+      "reason": "Stable form field id"
+    },
+    {
+      "section": "Expense Edit Modal",
+      "name": "Date of expense",
+      "type": "text",
+      "id": "dateOfService",
+      "nameAttr": "dateOfService",
+      "ariaLabel": "dateOfService",
+      "recommendedLocator": "#dateOfService",
+      "reason": "Stable form field id"
+    },
+    {
+      "section": "Expense Edit Modal",
+      "name": "Comment",
+      "type": "textarea",
+      "id": "comment",
+      "nameAttr": "comment",
+      "recommendedLocator": "#comment",
+      "reason": "Stable form field id"
+    },
+    {
+      "section": "Expense Edit Modal",
+      "name": "Receipt file upload",
+      "type": "file",
+      "id": "file",
+      "nameAttr": "file",
+      "multiple": true,
+      "recommendedLocator": "#expenseEdit-modal #file",
+      "reason": "Scope file input to modal to avoid duplicate #file in upload modal"
+    },
+    {
+      "section": "Expense Edit Modal",
+      "name": "Reimburse myself",
+      "type": "radio",
+      "id": "payTypeRadios_BV_option_0",
+      "nameAttr": "payTypeRadios",
+      "value": "false",
+      "recommendedLocator": "#payTypeRadios_BV_option_0",
+      "reason": "Stable Bootstrap radio option id pattern"
+    },
+    {
+      "section": "Expense Edit Modal",
+      "name": "Pay someone else",
+      "type": "radio",
+      "id": "payTypeRadios_BV_option_1",
+      "nameAttr": "payTypeRadios",
+      "value": "true",
+      "recommendedLocator": "#payTypeRadios_BV_option_1",
+      "reason": "Stable Bootstrap radio option id pattern"
+    },
+    {
+      "section": "Expense Edit Modal - Confirmation",
+      "name": "Accept terms and conditions",
+      "type": "checkbox",
+      "id": "agreedToTerms",
+      "nameAttr": "agreedToTerms",
+      "recommendedLocator": "#agreedToTerms",
+      "reason": "Stable checkbox id"
+    },
+    {
+      "section": "Upload Receipt Modal",
+      "name": "Receipt file upload",
+      "type": "file",
+      "id": "file",
+      "nameAttr": "file",
+      "multiple": true,
+      "recommendedLocator": "#evidence-shoebox-modal #file",
+      "reason": "Scoped to upload modal container"
+    },
+    {
+      "section": "Expense Edit Modal - Hidden",
+      "name": "Allow HSA plans",
+      "type": "hidden",
+      "dataCy": "hdn-allow-hsa-plans",
+      "recommendedLocator": "[data-cy='hdn-allow-hsa-plans']",
+      "reason": "data-cy on hidden field"
+    }
+  ],
+  "dropdowns": [
+    {
+      "section": "More Actions",
+      "label": "More Actions",
+      "type": "bootstrap-dropdown",
+      "toggleRecommendedLocator": "role=button[name='More Actions']",
+      "options": [
+        {
+          "text": "Export all expenses",
+          "role": "menuitem",
+          "recommendedLocator": "role=menuitem[name='Export all expenses']"
+        }
+      ],
+      "reason": "Use role-based menu interaction; avoid __BVID__404 ids"
+    },
+    {
+      "section": "Expense Edit Modal",
+      "label": "Recipient",
+      "type": "bootstrap-dropdown",
+      "dataVvName": "recipient",
+      "toggleRecommendedLocator": "#expenseEdit-modal [data-vv-name='recipient'] .dropdown-toggle",
+      "options": [
+        "Chhavi Goyal",
+        "Keshav Garg (09/22/2011)",
+        "Nandini Garg (10/11/2010)"
+      ],
+      "reason": "Use data-vv-name validation hook for container"
+    },
+    {
+      "section": "Expense Edit Modal",
+      "label": "Expense type",
+      "dataCy": "ddl-expense-type",
+      "toggleRecommendedLocator": "[data-cy='ddl-expense-type'] .dropdown-toggle",
+      "options": [
+        "Capital Expenses",
+        "Hearing Impairment",
+        "Medical Expenses",
+        "Mental Health, Chemical Dependency & Special Education",
+        "Miscellaneous",
+        "Nursing & Lifetime Care",
+        "Travel for Medical Necessity"
+      ],
+      "reason": "Explicit data-cy on dropdown container"
+    },
+    {
+      "section": "Expense Edit Modal",
+      "label": "Expense subtype",
+      "dataCy": "ddl-expense-sub-type",
+      "toggleRecommendedLocator": "[data-cy='ddl-expense-sub-type'] .dropdown-toggle",
+      "options": ["No valid options"],
+      "reason": "Explicit data-cy; conditionally visible"
+    }
+  ],
+  "tables": [
+    {
+      "section": "Expense Grid",
+      "type": "div-based grid (not HTML table)",
+      "containerClass": "managed-expense-columns",
+      "recommendedLocator": ".managed-expense-columns",
+      "visibility": "Desktop only (d-none d-lg-flex)",
+      "columns": [
+        {
+          "name": "Source",
+          "sortable": false,
+          "recommendedLocator": ".managed-expense-column-header:has-text('Source')"
+        },
+        {
+          "name": "Amount",
+          "sortable": true,
+          "recommendedLocator": ".managed-expense-column-header.sortable:has-text('Amount')"
+        },
+        {
+          "name": "Date of expense",
+          "sortable": true,
+          "recommendedLocator": ".managed-expense-column-header.sortable:has-text('Date of expense')"
+        },
+        {
+          "name": "Merchant/provider",
+          "sortable": true,
+          "recommendedLocator": ".managed-expense-column-header.sortable:has-text('Merchant/provider')"
+        },
+        {
+          "name": "Plan name",
+          "sortable": true,
+          "recommendedLocator": ".managed-expense-column-header.sortable:has-text('Plan name')"
+        },
+        {
+          "name": "Status",
+          "sortable": true,
+          "recommendedLocator": ".managed-expense-column-header.sortable:has-text('Status')"
+        }
+      ],
+      "reason": "Domain-specific class managed-expense-column-header is stable layout hook"
+    }
+  ],
+  "cards": [
+    {
+      "section": "Expense List",
+      "type": "expense card",
+      "containerClass": "expense-item clickable",
+      "recommendedLocator": ".expense-item.clickable",
+      "countInSample": 5,
+      "fields": {
+        "amount": ".expense-item .amount",
+        "date": ".expense-item .col-12.col-sm-6.col-md-6.col-lg-6 .row",
+        "merchant": ".expense-item .expense-card-currency.expense-font-size-class.align-content-center",
+        "plan": ".expense-item .mx-2.my-2",
+        "status": ".expense-item .pill .small",
+        "sourceIcon": ".expense-item svg[data-icon='receipt'], .expense-item svg[data-icon='credit-card']"
+      },
+      "sampleData": [
+        {
+          "amount": "$520.00",
+          "date": "Feb 19, 2026",
+          "merchant": "San Jose Vision Therapy",
+          "plan": "HSA",
+          "status": "Paid",
+          "source": "receipt"
+        },
+        {
+          "amount": "$0.01",
+          "date": "Apr 4, 2024",
+          "merchant": "KAISER PHARM 02791",
+          "plan": "HSA",
+          "status": "Paid",
+          "source": "credit-card"
+        }
+      ],
+      "reason": "expense-item is domain component class for list rows"
+    }
+  ],
+  "links": [
+    {
+      "text": "Manage Expenses",
+      "href": "#/expense-management/myExpenses",
+      "dataCy": "nav-expense-management",
+      "ariaCurrent": "page",
+      "recommendedLocator": "[data-cy='nav-expense-management']"
+    },
+    {
+      "text": "Export all expenses",
+      "href": "#",
+      "role": "menuitem",
+      "recommendedLocator": "role=menuitem[name='Export all expenses']"
+    },
+    {
+      "text": "browse",
+      "context": "Receipt upload drop zone",
+      "recommendedLocator": "#expenseEdit-modal .receipt-link u"
+    },
+    {
+      "text": "(Manage dependents)",
+      "context": "Recipient field helper",
+      "recommendedLocator": "#expenseEdit-modal text=(Manage dependents)"
+    },
+    {
+      "text": "(Update linked bank accounts)",
+      "context": "Payment details",
+      "recommendedLocator": "#expenseEdit-modal text=(Update linked bank accounts)"
+    }
+  ],
+  "dataCySelectors": [
+    { "value": "nav-expense-management", "element": "a", "text": "Manage Expenses", "page": "Navigation" },
+    { "value": "btn-add-expense-manage-expenses-page", "element": "button", "text": "Add Expense/Pay Provider", "page": "Manage Expenses" },
+    { "value": "btn-upload-receipts-manage-expenses-page", "element": "button", "text": "Upload Receipts", "page": "Manage Expenses" },
+    { "value": "expense-category-medical", "element": "div", "text": "Medical", "page": "Expense Edit Modal" },
+    { "value": "expense-category-dental", "element": "div", "text": "Dental", "page": "Expense Edit Modal" },
+    { "value": "expense-category-vision", "element": "div", "text": "Vision", "page": "Expense Edit Modal" },
+    { "value": "expense-category-pharmacy", "element": "div", "text": "Pharmacy", "page": "Expense Edit Modal" },
+    { "value": "ddl-expense-type", "element": "div", "text": "Select a type", "page": "Expense Edit Modal" },
+    { "value": "ddl-expense-sub-type", "element": "div", "text": "Select a subtype", "page": "Expense Edit Modal" },
+    { "value": "hdn-allow-hsa-plans", "element": "input[type=hidden]", "value": "true", "page": "Expense Edit Modal" }
+  ],
+  "ids": [
+    { "id": "expenseEdit-modal", "stable": true, "element": "div[role=dialog]", "reason": "Named modal root id" },
+    { "id": "evidence-shoebox-modal", "stable": true, "element": "div[role=dialog]", "reason": "Named upload modal root id" },
+    { "id": "page-number", "stable": true, "element": "input", "reason": "Semantic pagination id" },
+    { "id": "amount", "stable": true, "element": "input", "reason": "Form field id" },
+    { "id": "dateOfService", "stable": true, "element": "input", "reason": "Form field id" },
+    { "id": "comment", "stable": true, "element": "textarea", "reason": "Form field id" },
+    { "id": "file", "stable": true, "element": "input[type=file]", "reason": "Form field id - scope by modal" },
+    { "id": "payTypeRadios", "stable": true, "element": "div[role=radiogroup]", "reason": "Radio group container" },
+    { "id": "payTypeRadios_BV_option_0", "stable": true, "element": "input[type=radio]", "reason": "Bootstrap radio option pattern" },
+    { "id": "payTypeRadios_BV_option_1", "stable": true, "element": "input[type=radio]", "reason": "Bootstrap radio option pattern" },
+    { "id": "agreedToTerms", "stable": true, "element": "input[type=checkbox]", "reason": "Terms acceptance checkbox" },
+    { "id": "amountTooltip", "stable": true, "element": "svg", "reason": "Named tooltip icon id" },
+    { "id": "dateOfExpenseTooltip", "stable": true, "element": "svg", "reason": "Named tooltip icon id" },
+    { "id": "recipientTooltip", "stable": true, "element": "svg", "reason": "Named tooltip icon id" },
+    { "id": "receiptTooltip", "stable": true, "element": "svg", "reason": "Named tooltip icon id" },
+    { "id": "__BVID__404", "stable": false, "element": "div", "reason": "Bootstrap-Vue auto-generated - DO NOT USE" },
+    { "id": "typeahead-input-14160", "stable": false, "element": "input", "reason": "Dynamic numeric suffix - DO NOT USE" },
+    { "id": "tooltip-paidf4e18494-70c9-4be1-b3d2-3a4923ae178c", "stable": false, "element": "svg", "reason": "UUID suffix - DO NOT USE" }
+  ],
+  "ariaLabels": [
+    { "label": "Close", "element": "button", "context": "Expense Edit Modal header", "recommendedLocator": "#expenseEdit-modal >> role=button[name='Close']" },
+    { "label": "Close", "element": "button", "context": "Upload Receipt Modal header", "recommendedLocator": "#evidence-shoebox-modal >> role=button[name='Close']" },
+    { "label": "Search your providers", "element": "input", "role": "searchbox", "recommendedLocator": "role=searchbox[name='Search your providers']" },
+    { "label": "dateOfService", "element": "div.vdp-datepicker", "recommendedLocator": ".vdp-datepicker[aria-label='dateOfService']" },
+    { "label": "Export all expenses menu", "element": "ul", "attribute": "aria-labelledby", "note": "References unstable BVID toggle - prefer role=menuitem instead" }
+  ],
+  "modals": [
+    {
+      "name": "Create/Edit Expense",
+      "id": "expenseEdit-modal",
+      "role": "dialog",
+      "title": "Create expense",
+      "recommendedRootLocator": "#expenseEdit-modal"
+    },
+    {
+      "name": "Upload Receipts",
+      "id": "evidence-shoebox-modal",
+      "role": "dialog",
+      "title": "Uploaded receipts",
+      "recommendedRootLocator": "#evidence-shoebox-modal"
+    }
+  ]
+}

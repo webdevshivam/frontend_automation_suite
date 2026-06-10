@@ -1,0 +1,1510 @@
+2026-06-08 10:04:30.667 +05:30 [INF] Starting shared browser session for Manage Expenses test suite.
+2026-06-08 10:04:36.428 +05:30 [INF] Loading saved login session from file.
+2026-06-08 10:04:38.281 +05:30 [INF] Browser started with saved session: D:\Frontend Automation\UITestAutomation\UITestAutomation\TestResults\auth\hsabank-session.json
+2026-06-08 10:04:43.174 +05:30 [ERR] Could not start browser session.
+System.InvalidOperationException: Redirected to login page. Session expired or not saved. Close Chrome and re-run BrowserSessionSetupTest.Manual_LoginOnce_SaveSessionToProfile.
+   at UITestAutomation.Infrastructure.Helpers.PageNavigationHelper.GotoManageExpensesAsync(IPage page, String manageExpensesUrl, Int32 timeoutMs) in D:\Frontend Automation\UITestAutomation\UITestAutomation\Infrastructure\Helpers\PageNavigationHelper.cs:line 23
+   at UITestAutomation.Tests.Fixtures.SharedBrowserSession.OpenBrowserAsync() in D:\Frontend Automation\UITestAutomation\UITestAutomation\Tests\Fixtures\SharedBrowserSession.cs:line 149
+   at UITestAutomation.Tests.Fixtures.SharedBrowserSession.OpenBrowserAsync() in D:\Frontend Automation\UITestAutomation\UITestAutomation\Tests\Fixtures\SharedBrowserSession.cs:line 164
+   at UITestAutomation.Tests.Fixtures.SharedBrowserSession.InitializeAsync() in D:\Frontend Automation\UITestAutomation\UITestAutomation\Tests\Fixtures\SharedBrowserSession.cs:line 26
+2026-06-08 10:04:43.298 +05:30 [WRN] Failed to capture screenshot for Pagination_OnSinglePage_AllNavigationDisabled
+System.InvalidOperationException: Browser session is not ready.
+   at UITestAutomation.Tests.Fixtures.ManageExpensesTestBase.get_Page() in D:\Frontend Automation\UITestAutomation\UITestAutomation\Tests\Fixtures\ManageExpensesTestBase.cs:line 21
+   at UITestAutomation.Tests.Fixtures.ManageExpensesTestBase.RunTestAsync(String testName, Func`1 testBody) in D:\Frontend Automation\UITestAutomation\UITestAutomation\Tests\Fixtures\ManageExpensesTestBase.cs:line 56
+2026-06-08 10:04:43.300 +05:30 [ERR] Test failed: Pagination_OnSinglePage_AllNavigationDisabled
+System.InvalidOperationException: Redirected to login page. Session expired or not saved. Close Chrome and re-run BrowserSessionSetupTest.Manual_LoginOnce_SaveSessionToProfile.
+   at UITestAutomation.Tests.Fixtures.SharedBrowserSession.PrepareForTestAsync() in D:\Frontend Automation\UITestAutomation\UITestAutomation\Tests\Fixtures\SharedBrowserSession.cs:line 50
+   at UITestAutomation.Tests.Fixtures.ManageExpensesTestBase.RunTestAsync(String testName, Func`1 testBody) in D:\Frontend Automation\UITestAutomation\UITestAutomation\Tests\Fixtures\ManageExpensesTestBase.cs:line 44
+2026-06-08 10:04:43.368 +05:30 [WRN] Failed to capture screenshot for ExpenseEditModal_AmountBelowMinimum_ShowsValidation
+System.InvalidOperationException: Browser session is not ready.
+   at UITestAutomation.Tests.Fixtures.ManageExpensesTestBase.get_Page() in D:\Frontend Automation\UITestAutomation\UITestAutomation\Tests\Fixtures\ManageExpensesTestBase.cs:line 21
+   at UITestAutomation.Tests.Fixtures.ManageExpensesTestBase.RunTestAsync(String testName, Func`1 testBody) in D:\Frontend Automation\UITestAutomation\UITestAutomation\Tests\Fixtures\ManageExpensesTestBase.cs:line 56
+2026-06-08 10:04:43.368 +05:30 [ERR] Test failed: ExpenseEditModal_AmountBelowMinimum_ShowsValidation
+System.InvalidOperationException: Redirected to login page. Session expired or not saved. Close Chrome and re-run BrowserSessionSetupTest.Manual_LoginOnce_SaveSessionToProfile.
+   at UITestAutomation.Tests.Fixtures.SharedBrowserSession.PrepareForTestAsync() in D:\Frontend Automation\UITestAutomation\UITestAutomation\Tests\Fixtures\SharedBrowserSession.cs:line 50
+   at UITestAutomation.Tests.Fixtures.ManageExpensesTestBase.RunTestAsync(String testName, Func`1 testBody) in D:\Frontend Automation\UITestAutomation\UITestAutomation\Tests\Fixtures\ManageExpensesTestBase.cs:line 44
+2026-06-08 10:04:43.377 +05:30 [WRN] Failed to capture screenshot for MoreActionsMenu_ClosesAfterSelection
+System.InvalidOperationException: Browser session is not ready.
+   at UITestAutomation.Tests.Fixtures.ManageExpensesTestBase.get_Page() in D:\Frontend Automation\UITestAutomation\UITestAutomation\Tests\Fixtures\ManageExpensesTestBase.cs:line 21
+   at UITestAutomation.Tests.Fixtures.ManageExpensesTestBase.RunTestAsync(String testName, Func`1 testBody) in D:\Frontend Automation\UITestAutomation\UITestAutomation\Tests\Fixtures\ManageExpensesTestBase.cs:line 56
+2026-06-08 10:04:43.378 +05:30 [ERR] Test failed: MoreActionsMenu_ClosesAfterSelection
+System.InvalidOperationException: Redirected to login page. Session expired or not saved. Close Chrome and re-run BrowserSessionSetupTest.Manual_LoginOnce_SaveSessionToProfile.
+   at UITestAutomation.Tests.Fixtures.SharedBrowserSession.PrepareForTestAsync() in D:\Frontend Automation\UITestAutomation\UITestAutomation\Tests\Fixtures\SharedBrowserSession.cs:line 50
+   at UITestAutomation.Tests.Fixtures.ManageExpensesTestBase.RunTestAsync(String testName, Func`1 testBody) in D:\Frontend Automation\UITestAutomation\UITestAutomation\Tests\Fixtures\ManageExpensesTestBase.cs:line 44
+2026-06-08 10:04:43.389 +05:30 [WRN] Failed to capture screenshot for ExpenseEditModal_EmptyMerchant_AllowsSaveAttempt
+System.InvalidOperationException: Browser session is not ready.
+   at UITestAutomation.Tests.Fixtures.ManageExpensesTestBase.get_Page() in D:\Frontend Automation\UITestAutomation\UITestAutomation\Tests\Fixtures\ManageExpensesTestBase.cs:line 21
+   at UITestAutomation.Tests.Fixtures.ManageExpensesTestBase.RunTestAsync(String testName, Func`1 testBody) in D:\Frontend Automation\UITestAutomation\UITestAutomation\Tests\Fixtures\ManageExpensesTestBase.cs:line 56
+2026-06-08 10:04:43.390 +05:30 [ERR] Test failed: ExpenseEditModal_EmptyMerchant_AllowsSaveAttempt
+System.InvalidOperationException: Redirected to login page. Session expired or not saved. Close Chrome and re-run BrowserSessionSetupTest.Manual_LoginOnce_SaveSessionToProfile.
+   at UITestAutomation.Tests.Fixtures.SharedBrowserSession.PrepareForTestAsync() in D:\Frontend Automation\UITestAutomation\UITestAutomation\Tests\Fixtures\SharedBrowserSession.cs:line 50
+   at UITestAutomation.Tests.Fixtures.ManageExpensesTestBase.RunTestAsync(String testName, Func`1 testBody) in D:\Frontend Automation\UITestAutomation\UITestAutomation\Tests\Fixtures\ManageExpensesTestBase.cs:line 44
+2026-06-08 10:04:43.398 +05:30 [WRN] Failed to capture screenshot for ExpenseEditModal_SelectDentalCategory_UpdatesSelection
+System.InvalidOperationException: Browser session is not ready.
+   at UITestAutomation.Tests.Fixtures.ManageExpensesTestBase.get_Page() in D:\Frontend Automation\UITestAutomation\UITestAutomation\Tests\Fixtures\ManageExpensesTestBase.cs:line 21
+   at UITestAutomation.Tests.Fixtures.ManageExpensesTestBase.RunTestAsync(String testName, Func`1 testBody) in D:\Frontend Automation\UITestAutomation\UITestAutomation\Tests\Fixtures\ManageExpensesTestBase.cs:line 56
+2026-06-08 10:04:43.398 +05:30 [ERR] Test failed: ExpenseEditModal_SelectDentalCategory_UpdatesSelection
+System.InvalidOperationException: Redirected to login page. Session expired or not saved. Close Chrome and re-run BrowserSessionSetupTest.Manual_LoginOnce_SaveSessionToProfile.
+   at UITestAutomation.Tests.Fixtures.SharedBrowserSession.PrepareForTestAsync() in D:\Frontend Automation\UITestAutomation\UITestAutomation\Tests\Fixtures\SharedBrowserSession.cs:line 50
+   at UITestAutomation.Tests.Fixtures.ManageExpensesTestBase.RunTestAsync(String testName, Func`1 testBody) in D:\Frontend Automation\UITestAutomation\UITestAutomation\Tests\Fixtures\ManageExpensesTestBase.cs:line 44
+2026-06-08 10:04:43.413 +05:30 [WRN] Failed to capture screenshot for FullPage_Mobile_AllSectionsAreFunctional
+System.InvalidOperationException: Browser session is not ready.
+   at UITestAutomation.Tests.Fixtures.ManageExpensesTestBase.get_Page() in D:\Frontend Automation\UITestAutomation\UITestAutomation\Tests\Fixtures\ManageExpensesTestBase.cs:line 21
+   at UITestAutomation.Tests.Fixtures.ManageExpensesTestBase.RunTestAsync(String testName, Func`1 testBody) in D:\Frontend Automation\UITestAutomation\UITestAutomation\Tests\Fixtures\ManageExpensesTestBase.cs:line 56
+2026-06-08 10:04:43.414 +05:30 [ERR] Test failed: FullPage_Mobile_AllSectionsAreFunctional
+System.InvalidOperationException: Redirected to login page. Session expired or not saved. Close Chrome and re-run BrowserSessionSetupTest.Manual_LoginOnce_SaveSessionToProfile.
+   at UITestAutomation.Tests.Fixtures.SharedBrowserSession.PrepareForTestAsync() in D:\Frontend Automation\UITestAutomation\UITestAutomation\Tests\Fixtures\SharedBrowserSession.cs:line 50
+   at UITestAutomation.Tests.Fixtures.ManageExpensesTestBase.RunTestAsync(String testName, Func`1 testBody) in D:\Frontend Automation\UITestAutomation\UITestAutomation\Tests\Fixtures\ManageExpensesTestBase.cs:line 44
+2026-06-08 10:04:43.425 +05:30 [WRN] Failed to capture screenshot for FullPage_Desktop_AllSectionsAreFunctional
+System.InvalidOperationException: Browser session is not ready.
+   at UITestAutomation.Tests.Fixtures.ManageExpensesTestBase.get_Page() in D:\Frontend Automation\UITestAutomation\UITestAutomation\Tests\Fixtures\ManageExpensesTestBase.cs:line 21
+   at UITestAutomation.Tests.Fixtures.ManageExpensesTestBase.RunTestAsync(String testName, Func`1 testBody) in D:\Frontend Automation\UITestAutomation\UITestAutomation\Tests\Fixtures\ManageExpensesTestBase.cs:line 56
+2026-06-08 10:04:43.425 +05:30 [ERR] Test failed: FullPage_Desktop_AllSectionsAreFunctional
+System.InvalidOperationException: Redirected to login page. Session expired or not saved. Close Chrome and re-run BrowserSessionSetupTest.Manual_LoginOnce_SaveSessionToProfile.
+   at UITestAutomation.Tests.Fixtures.SharedBrowserSession.PrepareForTestAsync() in D:\Frontend Automation\UITestAutomation\UITestAutomation\Tests\Fixtures\SharedBrowserSession.cs:line 50
+   at UITestAutomation.Tests.Fixtures.ManageExpensesTestBase.RunTestAsync(String testName, Func`1 testBody) in D:\Frontend Automation\UITestAutomation\UITestAutomation\Tests\Fixtures\ManageExpensesTestBase.cs:line 44
+2026-06-08 10:04:43.439 +05:30 [INF] Closing shared browser session.
+2026-06-08 10:04:43.454 +05:30 [INF] HTML test report generated: D:\Frontend Automation\UITestAutomation\UITestAutomation\TestResults\Reports\ManageExpenses-Test-Report.html
+2026-06-08 10:04:44.017 +05:30 [INF] Removed old session file for fresh login.
+2026-06-08 10:04:44.727 +05:30 [INF] Launching Chrome with persistent profile at: D:\Frontend Automation\UITestAutomation\UITestAutomation\TestResults\ChromeAutomationProfile
+2026-06-08 10:04:45.701 +05:30 [INF] Fresh browser initialized for manual login: Manual_LoginOnce_SaveSessionToProfile
+2026-06-08 10:04:45.701 +05:30 [INF] Session will be saved to: D:\Frontend Automation\UITestAutomation\UITestAutomation\TestResults\auth\hsabank-session.json
+2026-06-08 10:04:45.702 +05:30 [INF] Opening login page: https://account.hsabank.com/#/auth/login?partner=15
+2026-06-08 10:04:47.322 +05:30 [INF] >>> ACTION REQUIRED: Enter username, password, and OTP in the browser now.
+2026-06-08 10:04:47.323 +05:30 [INF] >>> Waiting up to 5 minutes for you to complete login...
+2026-06-08 10:05:03.387 +05:30 [INF] Login detected — left auth page.
+2026-06-08 10:05:03.778 +05:30 [INF] Login session saved to: D:\Frontend Automation\UITestAutomation\UITestAutomation\TestResults\auth\hsabank-session.json
+2026-06-08 10:05:03.778 +05:30 [INF] Login session file saved. Current URL: https://account.hsabank.com/#/
+2026-06-08 10:05:04.096 +05:30 [INF] Manage Expenses verified. Setup complete.
+2026-06-08 10:05:04.548 +05:30 [INF] Login session saved to: D:\Frontend Automation\UITestAutomation\UITestAutomation\TestResults\auth\hsabank-session.json
+2026-06-08 10:05:04.548 +05:30 [INF] DONE — Run SavedSession_OpensManageExpensesDirectly to verify, then run all other tests.
+2026-06-08 10:06:13.778 +05:30 [INF] Removed old session file for fresh login.
+2026-06-08 10:06:14.673 +05:30 [INF] Launching Chrome with persistent profile at: D:\Frontend Automation\UITestAutomation\UITestAutomation\TestResults\ChromeAutomationProfile
+2026-06-08 10:06:15.839 +05:30 [INF] Fresh browser initialized for manual login: Manual_LoginOnce_SaveSessionToProfile
+2026-06-08 10:06:15.841 +05:30 [INF] Session will be saved to: D:\Frontend Automation\UITestAutomation\UITestAutomation\TestResults\auth\hsabank-session.json
+2026-06-08 10:06:15.841 +05:30 [INF] Opening login page: https://account.hsabank.com/#/auth/login?partner=15
+2026-06-08 10:06:17.759 +05:30 [INF] >>> ACTION REQUIRED: Enter username, password, and OTP in the browser now.
+2026-06-08 10:06:17.760 +05:30 [INF] >>> Waiting up to 5 minutes for you to complete login...
+2026-06-08 10:06:19.791 +05:30 [INF] Login detected — left auth page.
+2026-06-08 10:06:20.039 +05:30 [INF] Login session saved to: D:\Frontend Automation\UITestAutomation\UITestAutomation\TestResults\auth\hsabank-session.json
+2026-06-08 10:06:20.042 +05:30 [INF] Login session file saved. Current URL: https://account.hsabank.com/#/
+2026-06-08 10:06:20.232 +05:30 [WRN] Manage Expenses navigation failed, but session file was saved. Other tests may still work.
+System.InvalidOperationException: Redirected to login page. Session expired or not saved. Close Chrome and re-run BrowserSessionSetupTest.Manual_LoginOnce_SaveSessionToProfile.
+   at UITestAutomation.Infrastructure.Helpers.PageNavigationHelper.GotoManageExpensesAsync(IPage page, String manageExpensesUrl, Int32 timeoutMs) in D:\Frontend Automation\UITestAutomation\UITestAutomation\Infrastructure\Helpers\PageNavigationHelper.cs:line 23
+   at UITestAutomation.Tests.Setup.BrowserSessionSetupTest.Manual_LoginOnce_SaveSessionToProfile() in D:\Frontend Automation\UITestAutomation\UITestAutomation\Tests\Setup\BrowserSessionSetupTest.cs:line 50
+2026-06-08 10:06:21.007 +05:30 [INF] Login session saved to: D:\Frontend Automation\UITestAutomation\UITestAutomation\TestResults\auth\hsabank-session.json
+2026-06-08 10:06:21.008 +05:30 [INF] DONE — Run SavedSession_OpensManageExpensesDirectly to verify, then run all other tests.
+2026-06-08 10:06:21.944 +05:30 [INF] Starting shared browser session for Manage Expenses test suite.
+2026-06-08 10:06:22.709 +05:30 [INF] Loading saved login session from file.
+2026-06-08 10:06:23.817 +05:30 [INF] Browser started with saved session: D:\Frontend Automation\UITestAutomation\UITestAutomation\TestResults\auth\hsabank-session.json
+2026-06-08 10:06:28.507 +05:30 [ERR] Could not start browser session.
+System.InvalidOperationException: Redirected to login page. Session expired or not saved. Close Chrome and re-run BrowserSessionSetupTest.Manual_LoginOnce_SaveSessionToProfile.
+   at UITestAutomation.Infrastructure.Helpers.PageNavigationHelper.GotoManageExpensesAsync(IPage page, String manageExpensesUrl, Int32 timeoutMs) in D:\Frontend Automation\UITestAutomation\UITestAutomation\Infrastructure\Helpers\PageNavigationHelper.cs:line 23
+   at UITestAutomation.Tests.Fixtures.SharedBrowserSession.OpenBrowserAsync() in D:\Frontend Automation\UITestAutomation\UITestAutomation\Tests\Fixtures\SharedBrowserSession.cs:line 149
+   at UITestAutomation.Tests.Fixtures.SharedBrowserSession.OpenBrowserAsync() in D:\Frontend Automation\UITestAutomation\UITestAutomation\Tests\Fixtures\SharedBrowserSession.cs:line 164
+   at UITestAutomation.Tests.Fixtures.SharedBrowserSession.InitializeAsync() in D:\Frontend Automation\UITestAutomation\UITestAutomation\Tests\Fixtures\SharedBrowserSession.cs:line 26
+2026-06-08 10:06:28.531 +05:30 [WRN] Failed to capture screenshot for Pagination_OnSinglePage_AllNavigationDisabled
+System.InvalidOperationException: Browser session is not ready.
+   at UITestAutomation.Tests.Fixtures.ManageExpensesTestBase.get_Page() in D:\Frontend Automation\UITestAutomation\UITestAutomation\Tests\Fixtures\ManageExpensesTestBase.cs:line 21
+   at UITestAutomation.Tests.Fixtures.ManageExpensesTestBase.RunTestAsync(String testName, Func`1 testBody) in D:\Frontend Automation\UITestAutomation\UITestAutomation\Tests\Fixtures\ManageExpensesTestBase.cs:line 56
+2026-06-08 10:06:28.532 +05:30 [ERR] Test failed: Pagination_OnSinglePage_AllNavigationDisabled
+System.InvalidOperationException: Redirected to login page. Session expired or not saved. Close Chrome and re-run BrowserSessionSetupTest.Manual_LoginOnce_SaveSessionToProfile.
+   at UITestAutomation.Tests.Fixtures.SharedBrowserSession.PrepareForTestAsync() in D:\Frontend Automation\UITestAutomation\UITestAutomation\Tests\Fixtures\SharedBrowserSession.cs:line 50
+   at UITestAutomation.Tests.Fixtures.ManageExpensesTestBase.RunTestAsync(String testName, Func`1 testBody) in D:\Frontend Automation\UITestAutomation\UITestAutomation\Tests\Fixtures\ManageExpensesTestBase.cs:line 44
+2026-06-08 10:06:28.577 +05:30 [WRN] Failed to capture screenshot for ExpenseEditModal_AmountBelowMinimum_ShowsValidation
+System.InvalidOperationException: Browser session is not ready.
+   at UITestAutomation.Tests.Fixtures.ManageExpensesTestBase.get_Page() in D:\Frontend Automation\UITestAutomation\UITestAutomation\Tests\Fixtures\ManageExpensesTestBase.cs:line 21
+   at UITestAutomation.Tests.Fixtures.ManageExpensesTestBase.RunTestAsync(String testName, Func`1 testBody) in D:\Frontend Automation\UITestAutomation\UITestAutomation\Tests\Fixtures\ManageExpensesTestBase.cs:line 56
+2026-06-08 10:06:28.578 +05:30 [ERR] Test failed: ExpenseEditModal_AmountBelowMinimum_ShowsValidation
+System.InvalidOperationException: Redirected to login page. Session expired or not saved. Close Chrome and re-run BrowserSessionSetupTest.Manual_LoginOnce_SaveSessionToProfile.
+   at UITestAutomation.Tests.Fixtures.SharedBrowserSession.PrepareForTestAsync() in D:\Frontend Automation\UITestAutomation\UITestAutomation\Tests\Fixtures\SharedBrowserSession.cs:line 50
+   at UITestAutomation.Tests.Fixtures.ManageExpensesTestBase.RunTestAsync(String testName, Func`1 testBody) in D:\Frontend Automation\UITestAutomation\UITestAutomation\Tests\Fixtures\ManageExpensesTestBase.cs:line 44
+2026-06-08 10:06:28.598 +05:30 [WRN] Failed to capture screenshot for MoreActionsMenu_ClosesAfterSelection
+System.InvalidOperationException: Browser session is not ready.
+   at UITestAutomation.Tests.Fixtures.ManageExpensesTestBase.get_Page() in D:\Frontend Automation\UITestAutomation\UITestAutomation\Tests\Fixtures\ManageExpensesTestBase.cs:line 21
+   at UITestAutomation.Tests.Fixtures.ManageExpensesTestBase.RunTestAsync(String testName, Func`1 testBody) in D:\Frontend Automation\UITestAutomation\UITestAutomation\Tests\Fixtures\ManageExpensesTestBase.cs:line 56
+2026-06-08 10:06:28.598 +05:30 [ERR] Test failed: MoreActionsMenu_ClosesAfterSelection
+System.InvalidOperationException: Redirected to login page. Session expired or not saved. Close Chrome and re-run BrowserSessionSetupTest.Manual_LoginOnce_SaveSessionToProfile.
+   at UITestAutomation.Tests.Fixtures.SharedBrowserSession.PrepareForTestAsync() in D:\Frontend Automation\UITestAutomation\UITestAutomation\Tests\Fixtures\SharedBrowserSession.cs:line 50
+   at UITestAutomation.Tests.Fixtures.ManageExpensesTestBase.RunTestAsync(String testName, Func`1 testBody) in D:\Frontend Automation\UITestAutomation\UITestAutomation\Tests\Fixtures\ManageExpensesTestBase.cs:line 44
+2026-06-08 10:06:28.613 +05:30 [WRN] Failed to capture screenshot for ExpenseEditModal_EmptyMerchant_AllowsSaveAttempt
+System.InvalidOperationException: Browser session is not ready.
+   at UITestAutomation.Tests.Fixtures.ManageExpensesTestBase.get_Page() in D:\Frontend Automation\UITestAutomation\UITestAutomation\Tests\Fixtures\ManageExpensesTestBase.cs:line 21
+   at UITestAutomation.Tests.Fixtures.ManageExpensesTestBase.RunTestAsync(String testName, Func`1 testBody) in D:\Frontend Automation\UITestAutomation\UITestAutomation\Tests\Fixtures\ManageExpensesTestBase.cs:line 56
+2026-06-08 10:06:28.614 +05:30 [ERR] Test failed: ExpenseEditModal_EmptyMerchant_AllowsSaveAttempt
+System.InvalidOperationException: Redirected to login page. Session expired or not saved. Close Chrome and re-run BrowserSessionSetupTest.Manual_LoginOnce_SaveSessionToProfile.
+   at UITestAutomation.Tests.Fixtures.SharedBrowserSession.PrepareForTestAsync() in D:\Frontend Automation\UITestAutomation\UITestAutomation\Tests\Fixtures\SharedBrowserSession.cs:line 50
+   at UITestAutomation.Tests.Fixtures.ManageExpensesTestBase.RunTestAsync(String testName, Func`1 testBody) in D:\Frontend Automation\UITestAutomation\UITestAutomation\Tests\Fixtures\ManageExpensesTestBase.cs:line 44
+2026-06-08 10:06:28.629 +05:30 [WRN] Failed to capture screenshot for ExpenseEditModal_SelectDentalCategory_UpdatesSelection
+System.InvalidOperationException: Browser session is not ready.
+   at UITestAutomation.Tests.Fixtures.ManageExpensesTestBase.get_Page() in D:\Frontend Automation\UITestAutomation\UITestAutomation\Tests\Fixtures\ManageExpensesTestBase.cs:line 21
+   at UITestAutomation.Tests.Fixtures.ManageExpensesTestBase.RunTestAsync(String testName, Func`1 testBody) in D:\Frontend Automation\UITestAutomation\UITestAutomation\Tests\Fixtures\ManageExpensesTestBase.cs:line 56
+2026-06-08 10:06:28.629 +05:30 [ERR] Test failed: ExpenseEditModal_SelectDentalCategory_UpdatesSelection
+System.InvalidOperationException: Redirected to login page. Session expired or not saved. Close Chrome and re-run BrowserSessionSetupTest.Manual_LoginOnce_SaveSessionToProfile.
+   at UITestAutomation.Tests.Fixtures.SharedBrowserSession.PrepareForTestAsync() in D:\Frontend Automation\UITestAutomation\UITestAutomation\Tests\Fixtures\SharedBrowserSession.cs:line 50
+   at UITestAutomation.Tests.Fixtures.ManageExpensesTestBase.RunTestAsync(String testName, Func`1 testBody) in D:\Frontend Automation\UITestAutomation\UITestAutomation\Tests\Fixtures\ManageExpensesTestBase.cs:line 44
+2026-06-08 10:06:28.643 +05:30 [WRN] Failed to capture screenshot for FullPage_Mobile_AllSectionsAreFunctional
+System.InvalidOperationException: Browser session is not ready.
+   at UITestAutomation.Tests.Fixtures.ManageExpensesTestBase.get_Page() in D:\Frontend Automation\UITestAutomation\UITestAutomation\Tests\Fixtures\ManageExpensesTestBase.cs:line 21
+   at UITestAutomation.Tests.Fixtures.ManageExpensesTestBase.RunTestAsync(String testName, Func`1 testBody) in D:\Frontend Automation\UITestAutomation\UITestAutomation\Tests\Fixtures\ManageExpensesTestBase.cs:line 56
+2026-06-08 10:06:28.644 +05:30 [ERR] Test failed: FullPage_Mobile_AllSectionsAreFunctional
+System.InvalidOperationException: Redirected to login page. Session expired or not saved. Close Chrome and re-run BrowserSessionSetupTest.Manual_LoginOnce_SaveSessionToProfile.
+   at UITestAutomation.Tests.Fixtures.SharedBrowserSession.PrepareForTestAsync() in D:\Frontend Automation\UITestAutomation\UITestAutomation\Tests\Fixtures\SharedBrowserSession.cs:line 50
+   at UITestAutomation.Tests.Fixtures.ManageExpensesTestBase.RunTestAsync(String testName, Func`1 testBody) in D:\Frontend Automation\UITestAutomation\UITestAutomation\Tests\Fixtures\ManageExpensesTestBase.cs:line 44
+2026-06-08 10:06:28.657 +05:30 [WRN] Failed to capture screenshot for FullPage_Desktop_AllSectionsAreFunctional
+System.InvalidOperationException: Browser session is not ready.
+   at UITestAutomation.Tests.Fixtures.ManageExpensesTestBase.get_Page() in D:\Frontend Automation\UITestAutomation\UITestAutomation\Tests\Fixtures\ManageExpensesTestBase.cs:line 21
+   at UITestAutomation.Tests.Fixtures.ManageExpensesTestBase.RunTestAsync(String testName, Func`1 testBody) in D:\Frontend Automation\UITestAutomation\UITestAutomation\Tests\Fixtures\ManageExpensesTestBase.cs:line 56
+2026-06-08 10:06:28.659 +05:30 [ERR] Test failed: FullPage_Desktop_AllSectionsAreFunctional
+System.InvalidOperationException: Redirected to login page. Session expired or not saved. Close Chrome and re-run BrowserSessionSetupTest.Manual_LoginOnce_SaveSessionToProfile.
+   at UITestAutomation.Tests.Fixtures.SharedBrowserSession.PrepareForTestAsync() in D:\Frontend Automation\UITestAutomation\UITestAutomation\Tests\Fixtures\SharedBrowserSession.cs:line 50
+   at UITestAutomation.Tests.Fixtures.ManageExpensesTestBase.RunTestAsync(String testName, Func`1 testBody) in D:\Frontend Automation\UITestAutomation\UITestAutomation\Tests\Fixtures\ManageExpensesTestBase.cs:line 44
+2026-06-08 10:06:28.688 +05:30 [INF] Closing shared browser session.
+2026-06-08 10:06:28.712 +05:30 [INF] HTML test report generated: D:\Frontend Automation\UITestAutomation\UITestAutomation\TestResults\Reports\ManageExpenses-Test-Report.html
+2026-06-08 10:14:17.462 +05:30 [INF] Starting shared browser session for Manage Expenses test suite.
+2026-06-08 10:14:18.757 +05:30 [INF] Loading saved login session from file.
+2026-06-08 10:14:20.209 +05:30 [INF] Browser started with saved session: D:\Frontend Automation\UITestAutomation\UITestAutomation\TestResults\auth\hsabank-session.json
+2026-06-08 10:14:25.462 +05:30 [ERR] Could not start browser session.
+System.InvalidOperationException: Redirected to login page. Session expired or not saved. Close Chrome and re-run BrowserSessionSetupTest.Manual_LoginOnce_SaveSessionToProfile.
+   at UITestAutomation.Infrastructure.Helpers.PageNavigationHelper.GotoManageExpensesAsync(IPage page, String manageExpensesUrl, Int32 timeoutMs) in D:\Frontend Automation\UITestAutomation\UITestAutomation\Infrastructure\Helpers\PageNavigationHelper.cs:line 23
+   at UITestAutomation.Tests.Fixtures.SharedBrowserSession.OpenBrowserAsync() in D:\Frontend Automation\UITestAutomation\UITestAutomation\Tests\Fixtures\SharedBrowserSession.cs:line 149
+   at UITestAutomation.Tests.Fixtures.SharedBrowserSession.OpenBrowserAsync() in D:\Frontend Automation\UITestAutomation\UITestAutomation\Tests\Fixtures\SharedBrowserSession.cs:line 164
+   at UITestAutomation.Tests.Fixtures.SharedBrowserSession.InitializeAsync() in D:\Frontend Automation\UITestAutomation\UITestAutomation\Tests\Fixtures\SharedBrowserSession.cs:line 26
+2026-06-08 10:14:25.641 +05:30 [WRN] Failed to capture screenshot for Pagination_OnSinglePage_AllNavigationDisabled
+System.InvalidOperationException: Browser session is not ready.
+   at UITestAutomation.Tests.Fixtures.ManageExpensesTestBase.get_Page() in D:\Frontend Automation\UITestAutomation\UITestAutomation\Tests\Fixtures\ManageExpensesTestBase.cs:line 21
+   at UITestAutomation.Tests.Fixtures.ManageExpensesTestBase.RunTestAsync(String testName, Func`1 testBody) in D:\Frontend Automation\UITestAutomation\UITestAutomation\Tests\Fixtures\ManageExpensesTestBase.cs:line 56
+2026-06-08 10:14:25.643 +05:30 [ERR] Test failed: Pagination_OnSinglePage_AllNavigationDisabled
+System.InvalidOperationException: Redirected to login page. Session expired or not saved. Close Chrome and re-run BrowserSessionSetupTest.Manual_LoginOnce_SaveSessionToProfile.
+   at UITestAutomation.Tests.Fixtures.SharedBrowserSession.PrepareForTestAsync() in D:\Frontend Automation\UITestAutomation\UITestAutomation\Tests\Fixtures\SharedBrowserSession.cs:line 50
+   at UITestAutomation.Tests.Fixtures.ManageExpensesTestBase.RunTestAsync(String testName, Func`1 testBody) in D:\Frontend Automation\UITestAutomation\UITestAutomation\Tests\Fixtures\ManageExpensesTestBase.cs:line 44
+2026-06-08 10:14:25.689 +05:30 [WRN] Failed to capture screenshot for ExpenseEditModal_AmountBelowMinimum_ShowsValidation
+System.InvalidOperationException: Browser session is not ready.
+   at UITestAutomation.Tests.Fixtures.ManageExpensesTestBase.get_Page() in D:\Frontend Automation\UITestAutomation\UITestAutomation\Tests\Fixtures\ManageExpensesTestBase.cs:line 21
+   at UITestAutomation.Tests.Fixtures.ManageExpensesTestBase.RunTestAsync(String testName, Func`1 testBody) in D:\Frontend Automation\UITestAutomation\UITestAutomation\Tests\Fixtures\ManageExpensesTestBase.cs:line 56
+2026-06-08 10:14:25.689 +05:30 [ERR] Test failed: ExpenseEditModal_AmountBelowMinimum_ShowsValidation
+System.InvalidOperationException: Redirected to login page. Session expired or not saved. Close Chrome and re-run BrowserSessionSetupTest.Manual_LoginOnce_SaveSessionToProfile.
+   at UITestAutomation.Tests.Fixtures.SharedBrowserSession.PrepareForTestAsync() in D:\Frontend Automation\UITestAutomation\UITestAutomation\Tests\Fixtures\SharedBrowserSession.cs:line 50
+   at UITestAutomation.Tests.Fixtures.ManageExpensesTestBase.RunTestAsync(String testName, Func`1 testBody) in D:\Frontend Automation\UITestAutomation\UITestAutomation\Tests\Fixtures\ManageExpensesTestBase.cs:line 44
+2026-06-08 10:14:25.699 +05:30 [WRN] Failed to capture screenshot for MoreActionsMenu_ClosesAfterSelection
+System.InvalidOperationException: Browser session is not ready.
+   at UITestAutomation.Tests.Fixtures.ManageExpensesTestBase.get_Page() in D:\Frontend Automation\UITestAutomation\UITestAutomation\Tests\Fixtures\ManageExpensesTestBase.cs:line 21
+   at UITestAutomation.Tests.Fixtures.ManageExpensesTestBase.RunTestAsync(String testName, Func`1 testBody) in D:\Frontend Automation\UITestAutomation\UITestAutomation\Tests\Fixtures\ManageExpensesTestBase.cs:line 56
+2026-06-08 10:14:25.700 +05:30 [ERR] Test failed: MoreActionsMenu_ClosesAfterSelection
+System.InvalidOperationException: Redirected to login page. Session expired or not saved. Close Chrome and re-run BrowserSessionSetupTest.Manual_LoginOnce_SaveSessionToProfile.
+   at UITestAutomation.Tests.Fixtures.SharedBrowserSession.PrepareForTestAsync() in D:\Frontend Automation\UITestAutomation\UITestAutomation\Tests\Fixtures\SharedBrowserSession.cs:line 50
+   at UITestAutomation.Tests.Fixtures.ManageExpensesTestBase.RunTestAsync(String testName, Func`1 testBody) in D:\Frontend Automation\UITestAutomation\UITestAutomation\Tests\Fixtures\ManageExpensesTestBase.cs:line 44
+2026-06-08 10:14:25.705 +05:30 [WRN] Failed to capture screenshot for ExpenseEditModal_EmptyMerchant_AllowsSaveAttempt
+System.InvalidOperationException: Browser session is not ready.
+   at UITestAutomation.Tests.Fixtures.ManageExpensesTestBase.get_Page() in D:\Frontend Automation\UITestAutomation\UITestAutomation\Tests\Fixtures\ManageExpensesTestBase.cs:line 21
+   at UITestAutomation.Tests.Fixtures.ManageExpensesTestBase.RunTestAsync(String testName, Func`1 testBody) in D:\Frontend Automation\UITestAutomation\UITestAutomation\Tests\Fixtures\ManageExpensesTestBase.cs:line 56
+2026-06-08 10:14:25.706 +05:30 [ERR] Test failed: ExpenseEditModal_EmptyMerchant_AllowsSaveAttempt
+System.InvalidOperationException: Redirected to login page. Session expired or not saved. Close Chrome and re-run BrowserSessionSetupTest.Manual_LoginOnce_SaveSessionToProfile.
+   at UITestAutomation.Tests.Fixtures.SharedBrowserSession.PrepareForTestAsync() in D:\Frontend Automation\UITestAutomation\UITestAutomation\Tests\Fixtures\SharedBrowserSession.cs:line 50
+   at UITestAutomation.Tests.Fixtures.ManageExpensesTestBase.RunTestAsync(String testName, Func`1 testBody) in D:\Frontend Automation\UITestAutomation\UITestAutomation\Tests\Fixtures\ManageExpensesTestBase.cs:line 44
+2026-06-08 10:14:25.713 +05:30 [WRN] Failed to capture screenshot for ExpenseEditModal_SelectDentalCategory_UpdatesSelection
+System.InvalidOperationException: Browser session is not ready.
+   at UITestAutomation.Tests.Fixtures.ManageExpensesTestBase.get_Page() in D:\Frontend Automation\UITestAutomation\UITestAutomation\Tests\Fixtures\ManageExpensesTestBase.cs:line 21
+   at UITestAutomation.Tests.Fixtures.ManageExpensesTestBase.RunTestAsync(String testName, Func`1 testBody) in D:\Frontend Automation\UITestAutomation\UITestAutomation\Tests\Fixtures\ManageExpensesTestBase.cs:line 56
+2026-06-08 10:14:25.714 +05:30 [ERR] Test failed: ExpenseEditModal_SelectDentalCategory_UpdatesSelection
+System.InvalidOperationException: Redirected to login page. Session expired or not saved. Close Chrome and re-run BrowserSessionSetupTest.Manual_LoginOnce_SaveSessionToProfile.
+   at UITestAutomation.Tests.Fixtures.SharedBrowserSession.PrepareForTestAsync() in D:\Frontend Automation\UITestAutomation\UITestAutomation\Tests\Fixtures\SharedBrowserSession.cs:line 50
+   at UITestAutomation.Tests.Fixtures.ManageExpensesTestBase.RunTestAsync(String testName, Func`1 testBody) in D:\Frontend Automation\UITestAutomation\UITestAutomation\Tests\Fixtures\ManageExpensesTestBase.cs:line 44
+2026-06-08 10:14:25.724 +05:30 [WRN] Failed to capture screenshot for FullPage_Mobile_AllSectionsAreFunctional
+System.InvalidOperationException: Browser session is not ready.
+   at UITestAutomation.Tests.Fixtures.ManageExpensesTestBase.get_Page() in D:\Frontend Automation\UITestAutomation\UITestAutomation\Tests\Fixtures\ManageExpensesTestBase.cs:line 21
+   at UITestAutomation.Tests.Fixtures.ManageExpensesTestBase.RunTestAsync(String testName, Func`1 testBody) in D:\Frontend Automation\UITestAutomation\UITestAutomation\Tests\Fixtures\ManageExpensesTestBase.cs:line 56
+2026-06-08 10:14:25.725 +05:30 [ERR] Test failed: FullPage_Mobile_AllSectionsAreFunctional
+System.InvalidOperationException: Redirected to login page. Session expired or not saved. Close Chrome and re-run BrowserSessionSetupTest.Manual_LoginOnce_SaveSessionToProfile.
+   at UITestAutomation.Tests.Fixtures.SharedBrowserSession.PrepareForTestAsync() in D:\Frontend Automation\UITestAutomation\UITestAutomation\Tests\Fixtures\SharedBrowserSession.cs:line 50
+   at UITestAutomation.Tests.Fixtures.ManageExpensesTestBase.RunTestAsync(String testName, Func`1 testBody) in D:\Frontend Automation\UITestAutomation\UITestAutomation\Tests\Fixtures\ManageExpensesTestBase.cs:line 44
+2026-06-08 10:14:25.731 +05:30 [WRN] Failed to capture screenshot for FullPage_Desktop_AllSectionsAreFunctional
+System.InvalidOperationException: Browser session is not ready.
+   at UITestAutomation.Tests.Fixtures.ManageExpensesTestBase.get_Page() in D:\Frontend Automation\UITestAutomation\UITestAutomation\Tests\Fixtures\ManageExpensesTestBase.cs:line 21
+   at UITestAutomation.Tests.Fixtures.ManageExpensesTestBase.RunTestAsync(String testName, Func`1 testBody) in D:\Frontend Automation\UITestAutomation\UITestAutomation\Tests\Fixtures\ManageExpensesTestBase.cs:line 56
+2026-06-08 10:14:25.732 +05:30 [ERR] Test failed: FullPage_Desktop_AllSectionsAreFunctional
+System.InvalidOperationException: Redirected to login page. Session expired or not saved. Close Chrome and re-run BrowserSessionSetupTest.Manual_LoginOnce_SaveSessionToProfile.
+   at UITestAutomation.Tests.Fixtures.SharedBrowserSession.PrepareForTestAsync() in D:\Frontend Automation\UITestAutomation\UITestAutomation\Tests\Fixtures\SharedBrowserSession.cs:line 50
+   at UITestAutomation.Tests.Fixtures.ManageExpensesTestBase.RunTestAsync(String testName, Func`1 testBody) in D:\Frontend Automation\UITestAutomation\UITestAutomation\Tests\Fixtures\ManageExpensesTestBase.cs:line 44
+2026-06-08 10:14:25.741 +05:30 [INF] Closing shared browser session.
+2026-06-08 10:14:25.755 +05:30 [INF] HTML test report generated: D:\Frontend Automation\UITestAutomation\UITestAutomation\TestResults\Reports\ManageExpenses-Test-Report.html
+2026-06-08 10:16:56.652 +05:30 [INF] Starting shared browser session for Manage Expenses test suite.
+2026-06-08 10:16:57.438 +05:30 [INF] Loading saved login session from file.
+2026-06-08 10:16:58.613 +05:30 [INF] Browser started with saved session: D:\Frontend Automation\UITestAutomation\UITestAutomation\TestResults\auth\hsabank-session.json
+2026-06-08 10:17:03.397 +05:30 [ERR] Could not start browser session.
+System.InvalidOperationException: Redirected to login page. Session expired or not saved. Close Chrome and re-run BrowserSessionSetupTest.Manual_LoginOnce_SaveSessionToProfile.
+   at UITestAutomation.Infrastructure.Helpers.PageNavigationHelper.GotoManageExpensesAsync(IPage page, String manageExpensesUrl, Int32 timeoutMs) in D:\Frontend Automation\UITestAutomation\UITestAutomation\Infrastructure\Helpers\PageNavigationHelper.cs:line 23
+   at UITestAutomation.Tests.Fixtures.SharedBrowserSession.OpenBrowserAsync() in D:\Frontend Automation\UITestAutomation\UITestAutomation\Tests\Fixtures\SharedBrowserSession.cs:line 146
+   at UITestAutomation.Tests.Fixtures.SharedBrowserSession.OpenBrowserAsync() in D:\Frontend Automation\UITestAutomation\UITestAutomation\Tests\Fixtures\SharedBrowserSession.cs:line 161
+   at UITestAutomation.Tests.Fixtures.SharedBrowserSession.InitializeAsync() in D:\Frontend Automation\UITestAutomation\UITestAutomation\Tests\Fixtures\SharedBrowserSession.cs:line 26
+2026-06-08 10:17:03.501 +05:30 [WRN] Failed to capture screenshot for Pagination_OnSinglePage_AllNavigationDisabled
+System.InvalidOperationException: Browser session is not ready.
+   at UITestAutomation.Tests.Fixtures.ManageExpensesTestBase.get_Page() in D:\Frontend Automation\UITestAutomation\UITestAutomation\Tests\Fixtures\ManageExpensesTestBase.cs:line 21
+   at UITestAutomation.Tests.Fixtures.ManageExpensesTestBase.RunTestAsync(String testName, Func`1 testBody) in D:\Frontend Automation\UITestAutomation\UITestAutomation\Tests\Fixtures\ManageExpensesTestBase.cs:line 56
+2026-06-08 10:17:03.503 +05:30 [ERR] Test failed: Pagination_OnSinglePage_AllNavigationDisabled
+System.InvalidOperationException: Redirected to login page. Session expired or not saved. Close Chrome and re-run BrowserSessionSetupTest.Manual_LoginOnce_SaveSessionToProfile.
+   at UITestAutomation.Tests.Fixtures.SharedBrowserSession.PrepareForTestAsync() in D:\Frontend Automation\UITestAutomation\UITestAutomation\Tests\Fixtures\SharedBrowserSession.cs:line 50
+   at UITestAutomation.Tests.Fixtures.ManageExpensesTestBase.RunTestAsync(String testName, Func`1 testBody) in D:\Frontend Automation\UITestAutomation\UITestAutomation\Tests\Fixtures\ManageExpensesTestBase.cs:line 44
+2026-06-08 10:17:03.541 +05:30 [WRN] Failed to capture screenshot for ExpenseEditModal_AmountBelowMinimum_ShowsValidation
+System.InvalidOperationException: Browser session is not ready.
+   at UITestAutomation.Tests.Fixtures.ManageExpensesTestBase.get_Page() in D:\Frontend Automation\UITestAutomation\UITestAutomation\Tests\Fixtures\ManageExpensesTestBase.cs:line 21
+   at UITestAutomation.Tests.Fixtures.ManageExpensesTestBase.RunTestAsync(String testName, Func`1 testBody) in D:\Frontend Automation\UITestAutomation\UITestAutomation\Tests\Fixtures\ManageExpensesTestBase.cs:line 56
+2026-06-08 10:17:03.541 +05:30 [ERR] Test failed: ExpenseEditModal_AmountBelowMinimum_ShowsValidation
+System.InvalidOperationException: Redirected to login page. Session expired or not saved. Close Chrome and re-run BrowserSessionSetupTest.Manual_LoginOnce_SaveSessionToProfile.
+   at UITestAutomation.Tests.Fixtures.SharedBrowserSession.PrepareForTestAsync() in D:\Frontend Automation\UITestAutomation\UITestAutomation\Tests\Fixtures\SharedBrowserSession.cs:line 50
+   at UITestAutomation.Tests.Fixtures.ManageExpensesTestBase.RunTestAsync(String testName, Func`1 testBody) in D:\Frontend Automation\UITestAutomation\UITestAutomation\Tests\Fixtures\ManageExpensesTestBase.cs:line 44
+2026-06-08 10:17:03.549 +05:30 [WRN] Failed to capture screenshot for MoreActionsMenu_ClosesAfterSelection
+System.InvalidOperationException: Browser session is not ready.
+   at UITestAutomation.Tests.Fixtures.ManageExpensesTestBase.get_Page() in D:\Frontend Automation\UITestAutomation\UITestAutomation\Tests\Fixtures\ManageExpensesTestBase.cs:line 21
+   at UITestAutomation.Tests.Fixtures.ManageExpensesTestBase.RunTestAsync(String testName, Func`1 testBody) in D:\Frontend Automation\UITestAutomation\UITestAutomation\Tests\Fixtures\ManageExpensesTestBase.cs:line 56
+2026-06-08 10:17:03.550 +05:30 [ERR] Test failed: MoreActionsMenu_ClosesAfterSelection
+System.InvalidOperationException: Redirected to login page. Session expired or not saved. Close Chrome and re-run BrowserSessionSetupTest.Manual_LoginOnce_SaveSessionToProfile.
+   at UITestAutomation.Tests.Fixtures.SharedBrowserSession.PrepareForTestAsync() in D:\Frontend Automation\UITestAutomation\UITestAutomation\Tests\Fixtures\SharedBrowserSession.cs:line 50
+   at UITestAutomation.Tests.Fixtures.ManageExpensesTestBase.RunTestAsync(String testName, Func`1 testBody) in D:\Frontend Automation\UITestAutomation\UITestAutomation\Tests\Fixtures\ManageExpensesTestBase.cs:line 44
+2026-06-08 10:17:03.556 +05:30 [WRN] Failed to capture screenshot for ExpenseEditModal_EmptyMerchant_AllowsSaveAttempt
+System.InvalidOperationException: Browser session is not ready.
+   at UITestAutomation.Tests.Fixtures.ManageExpensesTestBase.get_Page() in D:\Frontend Automation\UITestAutomation\UITestAutomation\Tests\Fixtures\ManageExpensesTestBase.cs:line 21
+   at UITestAutomation.Tests.Fixtures.ManageExpensesTestBase.RunTestAsync(String testName, Func`1 testBody) in D:\Frontend Automation\UITestAutomation\UITestAutomation\Tests\Fixtures\ManageExpensesTestBase.cs:line 56
+2026-06-08 10:17:03.557 +05:30 [ERR] Test failed: ExpenseEditModal_EmptyMerchant_AllowsSaveAttempt
+System.InvalidOperationException: Redirected to login page. Session expired or not saved. Close Chrome and re-run BrowserSessionSetupTest.Manual_LoginOnce_SaveSessionToProfile.
+   at UITestAutomation.Tests.Fixtures.SharedBrowserSession.PrepareForTestAsync() in D:\Frontend Automation\UITestAutomation\UITestAutomation\Tests\Fixtures\SharedBrowserSession.cs:line 50
+   at UITestAutomation.Tests.Fixtures.ManageExpensesTestBase.RunTestAsync(String testName, Func`1 testBody) in D:\Frontend Automation\UITestAutomation\UITestAutomation\Tests\Fixtures\ManageExpensesTestBase.cs:line 44
+2026-06-08 10:17:03.562 +05:30 [WRN] Failed to capture screenshot for ExpenseEditModal_SelectDentalCategory_UpdatesSelection
+System.InvalidOperationException: Browser session is not ready.
+   at UITestAutomation.Tests.Fixtures.ManageExpensesTestBase.get_Page() in D:\Frontend Automation\UITestAutomation\UITestAutomation\Tests\Fixtures\ManageExpensesTestBase.cs:line 21
+   at UITestAutomation.Tests.Fixtures.ManageExpensesTestBase.RunTestAsync(String testName, Func`1 testBody) in D:\Frontend Automation\UITestAutomation\UITestAutomation\Tests\Fixtures\ManageExpensesTestBase.cs:line 56
+2026-06-08 10:17:03.563 +05:30 [ERR] Test failed: ExpenseEditModal_SelectDentalCategory_UpdatesSelection
+System.InvalidOperationException: Redirected to login page. Session expired or not saved. Close Chrome and re-run BrowserSessionSetupTest.Manual_LoginOnce_SaveSessionToProfile.
+   at UITestAutomation.Tests.Fixtures.SharedBrowserSession.PrepareForTestAsync() in D:\Frontend Automation\UITestAutomation\UITestAutomation\Tests\Fixtures\SharedBrowserSession.cs:line 50
+   at UITestAutomation.Tests.Fixtures.ManageExpensesTestBase.RunTestAsync(String testName, Func`1 testBody) in D:\Frontend Automation\UITestAutomation\UITestAutomation\Tests\Fixtures\ManageExpensesTestBase.cs:line 44
+2026-06-08 10:17:03.571 +05:30 [WRN] Failed to capture screenshot for FullPage_AllViewports_AreFunctional
+System.InvalidOperationException: Browser session is not ready.
+   at UITestAutomation.Tests.Fixtures.ManageExpensesTestBase.get_Page() in D:\Frontend Automation\UITestAutomation\UITestAutomation\Tests\Fixtures\ManageExpensesTestBase.cs:line 21
+   at UITestAutomation.Tests.Fixtures.ManageExpensesTestBase.RunTestAsync(String testName, Func`1 testBody) in D:\Frontend Automation\UITestAutomation\UITestAutomation\Tests\Fixtures\ManageExpensesTestBase.cs:line 56
+2026-06-08 10:17:03.572 +05:30 [ERR] Test failed: FullPage_AllViewports_AreFunctional
+System.InvalidOperationException: Redirected to login page. Session expired or not saved. Close Chrome and re-run BrowserSessionSetupTest.Manual_LoginOnce_SaveSessionToProfile.
+   at UITestAutomation.Tests.Fixtures.SharedBrowserSession.PrepareForTestAsync() in D:\Frontend Automation\UITestAutomation\UITestAutomation\Tests\Fixtures\SharedBrowserSession.cs:line 50
+   at UITestAutomation.Tests.Fixtures.ManageExpensesTestBase.RunTestAsync(String testName, Func`1 testBody) in D:\Frontend Automation\UITestAutomation\UITestAutomation\Tests\Fixtures\ManageExpensesTestBase.cs:line 44
+2026-06-08 10:17:03.578 +05:30 [INF] Closing shared browser session.
+2026-06-08 10:17:03.591 +05:30 [INF] HTML test report generated: D:\Frontend Automation\UITestAutomation\UITestAutomation\TestResults\Reports\ManageExpenses-Test-Report.html
+2026-06-08 10:18:17.473 +05:30 [INF] Starting shared browser session for Manage Expenses test suite.
+2026-06-08 10:18:18.193 +05:30 [INF] Loading saved login session from file.
+2026-06-08 10:18:19.181 +05:30 [INF] Browser started with saved session: D:\Frontend Automation\UITestAutomation\UITestAutomation\TestResults\auth\hsabank-session.json
+2026-06-08 10:18:23.339 +05:30 [ERR] Could not start browser session.
+System.InvalidOperationException: Redirected to login page. Session expired or not saved. Close Chrome and re-run BrowserSessionSetupTest.Manual_LoginOnce_SaveSessionToProfile.
+   at UITestAutomation.Infrastructure.Helpers.PageNavigationHelper.GotoManageExpensesAsync(IPage page, String manageExpensesUrl, Int32 timeoutMs) in D:\Frontend Automation\UITestAutomation\UITestAutomation\Infrastructure\Helpers\PageNavigationHelper.cs:line 23
+   at UITestAutomation.Tests.Fixtures.SharedBrowserSession.OpenBrowserAsync() in D:\Frontend Automation\UITestAutomation\UITestAutomation\Tests\Fixtures\SharedBrowserSession.cs:line 146
+   at UITestAutomation.Tests.Fixtures.SharedBrowserSession.OpenBrowserAsync() in D:\Frontend Automation\UITestAutomation\UITestAutomation\Tests\Fixtures\SharedBrowserSession.cs:line 161
+   at UITestAutomation.Tests.Fixtures.SharedBrowserSession.InitializeAsync() in D:\Frontend Automation\UITestAutomation\UITestAutomation\Tests\Fixtures\SharedBrowserSession.cs:line 26
+2026-06-08 10:18:23.431 +05:30 [WRN] Failed to capture screenshot for Pagination_OnSinglePage_AllNavigationDisabled
+System.InvalidOperationException: Browser session is not ready.
+   at UITestAutomation.Tests.Fixtures.ManageExpensesTestBase.get_Page() in D:\Frontend Automation\UITestAutomation\UITestAutomation\Tests\Fixtures\ManageExpensesTestBase.cs:line 21
+   at UITestAutomation.Tests.Fixtures.ManageExpensesTestBase.RunTestAsync(String testName, Func`1 testBody) in D:\Frontend Automation\UITestAutomation\UITestAutomation\Tests\Fixtures\ManageExpensesTestBase.cs:line 56
+2026-06-08 10:18:23.432 +05:30 [ERR] Test failed: Pagination_OnSinglePage_AllNavigationDisabled
+System.InvalidOperationException: Redirected to login page. Session expired or not saved. Close Chrome and re-run BrowserSessionSetupTest.Manual_LoginOnce_SaveSessionToProfile.
+   at UITestAutomation.Tests.Fixtures.SharedBrowserSession.PrepareForTestAsync() in D:\Frontend Automation\UITestAutomation\UITestAutomation\Tests\Fixtures\SharedBrowserSession.cs:line 50
+   at UITestAutomation.Tests.Fixtures.ManageExpensesTestBase.RunTestAsync(String testName, Func`1 testBody) in D:\Frontend Automation\UITestAutomation\UITestAutomation\Tests\Fixtures\ManageExpensesTestBase.cs:line 44
+2026-06-08 10:18:23.462 +05:30 [WRN] Failed to capture screenshot for ExpenseEditModal_AmountBelowMinimum_ShowsValidation
+System.InvalidOperationException: Browser session is not ready.
+   at UITestAutomation.Tests.Fixtures.ManageExpensesTestBase.get_Page() in D:\Frontend Automation\UITestAutomation\UITestAutomation\Tests\Fixtures\ManageExpensesTestBase.cs:line 21
+   at UITestAutomation.Tests.Fixtures.ManageExpensesTestBase.RunTestAsync(String testName, Func`1 testBody) in D:\Frontend Automation\UITestAutomation\UITestAutomation\Tests\Fixtures\ManageExpensesTestBase.cs:line 56
+2026-06-08 10:18:23.463 +05:30 [ERR] Test failed: ExpenseEditModal_AmountBelowMinimum_ShowsValidation
+System.InvalidOperationException: Redirected to login page. Session expired or not saved. Close Chrome and re-run BrowserSessionSetupTest.Manual_LoginOnce_SaveSessionToProfile.
+   at UITestAutomation.Tests.Fixtures.SharedBrowserSession.PrepareForTestAsync() in D:\Frontend Automation\UITestAutomation\UITestAutomation\Tests\Fixtures\SharedBrowserSession.cs:line 50
+   at UITestAutomation.Tests.Fixtures.ManageExpensesTestBase.RunTestAsync(String testName, Func`1 testBody) in D:\Frontend Automation\UITestAutomation\UITestAutomation\Tests\Fixtures\ManageExpensesTestBase.cs:line 44
+2026-06-08 10:18:23.470 +05:30 [WRN] Failed to capture screenshot for MoreActionsMenu_ClosesAfterSelection
+System.InvalidOperationException: Browser session is not ready.
+   at UITestAutomation.Tests.Fixtures.ManageExpensesTestBase.get_Page() in D:\Frontend Automation\UITestAutomation\UITestAutomation\Tests\Fixtures\ManageExpensesTestBase.cs:line 21
+   at UITestAutomation.Tests.Fixtures.ManageExpensesTestBase.RunTestAsync(String testName, Func`1 testBody) in D:\Frontend Automation\UITestAutomation\UITestAutomation\Tests\Fixtures\ManageExpensesTestBase.cs:line 56
+2026-06-08 10:18:23.470 +05:30 [ERR] Test failed: MoreActionsMenu_ClosesAfterSelection
+System.InvalidOperationException: Redirected to login page. Session expired or not saved. Close Chrome and re-run BrowserSessionSetupTest.Manual_LoginOnce_SaveSessionToProfile.
+   at UITestAutomation.Tests.Fixtures.SharedBrowserSession.PrepareForTestAsync() in D:\Frontend Automation\UITestAutomation\UITestAutomation\Tests\Fixtures\SharedBrowserSession.cs:line 50
+   at UITestAutomation.Tests.Fixtures.ManageExpensesTestBase.RunTestAsync(String testName, Func`1 testBody) in D:\Frontend Automation\UITestAutomation\UITestAutomation\Tests\Fixtures\ManageExpensesTestBase.cs:line 44
+2026-06-08 10:18:23.475 +05:30 [WRN] Failed to capture screenshot for ExpenseEditModal_EmptyMerchant_AllowsSaveAttempt
+System.InvalidOperationException: Browser session is not ready.
+   at UITestAutomation.Tests.Fixtures.ManageExpensesTestBase.get_Page() in D:\Frontend Automation\UITestAutomation\UITestAutomation\Tests\Fixtures\ManageExpensesTestBase.cs:line 21
+   at UITestAutomation.Tests.Fixtures.ManageExpensesTestBase.RunTestAsync(String testName, Func`1 testBody) in D:\Frontend Automation\UITestAutomation\UITestAutomation\Tests\Fixtures\ManageExpensesTestBase.cs:line 56
+2026-06-08 10:18:23.475 +05:30 [ERR] Test failed: ExpenseEditModal_EmptyMerchant_AllowsSaveAttempt
+System.InvalidOperationException: Redirected to login page. Session expired or not saved. Close Chrome and re-run BrowserSessionSetupTest.Manual_LoginOnce_SaveSessionToProfile.
+   at UITestAutomation.Tests.Fixtures.SharedBrowserSession.PrepareForTestAsync() in D:\Frontend Automation\UITestAutomation\UITestAutomation\Tests\Fixtures\SharedBrowserSession.cs:line 50
+   at UITestAutomation.Tests.Fixtures.ManageExpensesTestBase.RunTestAsync(String testName, Func`1 testBody) in D:\Frontend Automation\UITestAutomation\UITestAutomation\Tests\Fixtures\ManageExpensesTestBase.cs:line 44
+2026-06-08 10:18:23.481 +05:30 [WRN] Failed to capture screenshot for ExpenseEditModal_SelectDentalCategory_UpdatesSelection
+System.InvalidOperationException: Browser session is not ready.
+   at UITestAutomation.Tests.Fixtures.ManageExpensesTestBase.get_Page() in D:\Frontend Automation\UITestAutomation\UITestAutomation\Tests\Fixtures\ManageExpensesTestBase.cs:line 21
+   at UITestAutomation.Tests.Fixtures.ManageExpensesTestBase.RunTestAsync(String testName, Func`1 testBody) in D:\Frontend Automation\UITestAutomation\UITestAutomation\Tests\Fixtures\ManageExpensesTestBase.cs:line 56
+2026-06-08 10:18:23.481 +05:30 [ERR] Test failed: ExpenseEditModal_SelectDentalCategory_UpdatesSelection
+System.InvalidOperationException: Redirected to login page. Session expired or not saved. Close Chrome and re-run BrowserSessionSetupTest.Manual_LoginOnce_SaveSessionToProfile.
+   at UITestAutomation.Tests.Fixtures.SharedBrowserSession.PrepareForTestAsync() in D:\Frontend Automation\UITestAutomation\UITestAutomation\Tests\Fixtures\SharedBrowserSession.cs:line 50
+   at UITestAutomation.Tests.Fixtures.ManageExpensesTestBase.RunTestAsync(String testName, Func`1 testBody) in D:\Frontend Automation\UITestAutomation\UITestAutomation\Tests\Fixtures\ManageExpensesTestBase.cs:line 44
+2026-06-08 10:18:23.488 +05:30 [WRN] Failed to capture screenshot for FullPage_AllViewports_AreFunctional
+System.InvalidOperationException: Browser session is not ready.
+   at UITestAutomation.Tests.Fixtures.ManageExpensesTestBase.get_Page() in D:\Frontend Automation\UITestAutomation\UITestAutomation\Tests\Fixtures\ManageExpensesTestBase.cs:line 21
+   at UITestAutomation.Tests.Fixtures.ManageExpensesTestBase.RunTestAsync(String testName, Func`1 testBody) in D:\Frontend Automation\UITestAutomation\UITestAutomation\Tests\Fixtures\ManageExpensesTestBase.cs:line 56
+2026-06-08 10:18:23.488 +05:30 [ERR] Test failed: FullPage_AllViewports_AreFunctional
+System.InvalidOperationException: Redirected to login page. Session expired or not saved. Close Chrome and re-run BrowserSessionSetupTest.Manual_LoginOnce_SaveSessionToProfile.
+   at UITestAutomation.Tests.Fixtures.SharedBrowserSession.PrepareForTestAsync() in D:\Frontend Automation\UITestAutomation\UITestAutomation\Tests\Fixtures\SharedBrowserSession.cs:line 50
+   at UITestAutomation.Tests.Fixtures.ManageExpensesTestBase.RunTestAsync(String testName, Func`1 testBody) in D:\Frontend Automation\UITestAutomation\UITestAutomation\Tests\Fixtures\ManageExpensesTestBase.cs:line 44
+2026-06-08 10:18:23.494 +05:30 [INF] Closing shared browser session.
+2026-06-08 10:18:23.507 +05:30 [INF] HTML test report generated: D:\Frontend Automation\UITestAutomation\UITestAutomation\TestResults\Reports\ManageExpenses-Test-Report.html
+2026-06-08 10:19:29.045 +05:30 [INF] Starting shared browser session for Manage Expenses test suite.
+2026-06-08 10:19:29.874 +05:30 [INF] Loading saved login session from file.
+2026-06-08 10:19:31.017 +05:30 [INF] Browser started with saved session: D:\Frontend Automation\UITestAutomation\UITestAutomation\TestResults\auth\hsabank-session.json
+2026-06-08 10:19:35.427 +05:30 [ERR] Could not start browser session.
+System.InvalidOperationException: Redirected to login page. Session expired or not saved. Close Chrome and re-run BrowserSessionSetupTest.Manual_LoginOnce_SaveSessionToProfile.
+   at UITestAutomation.Infrastructure.Helpers.PageNavigationHelper.GotoManageExpensesAsync(IPage page, String manageExpensesUrl, Int32 timeoutMs) in D:\Frontend Automation\UITestAutomation\UITestAutomation\Infrastructure\Helpers\PageNavigationHelper.cs:line 23
+   at UITestAutomation.Tests.Fixtures.SharedBrowserSession.OpenBrowserAsync() in D:\Frontend Automation\UITestAutomation\UITestAutomation\Tests\Fixtures\SharedBrowserSession.cs:line 146
+   at UITestAutomation.Tests.Fixtures.SharedBrowserSession.OpenBrowserAsync() in D:\Frontend Automation\UITestAutomation\UITestAutomation\Tests\Fixtures\SharedBrowserSession.cs:line 161
+   at UITestAutomation.Tests.Fixtures.SharedBrowserSession.InitializeAsync() in D:\Frontend Automation\UITestAutomation\UITestAutomation\Tests\Fixtures\SharedBrowserSession.cs:line 26
+2026-06-08 10:19:35.526 +05:30 [WRN] Failed to capture screenshot for Pagination_OnSinglePage_AllNavigationDisabled
+System.InvalidOperationException: Browser session is not ready.
+   at UITestAutomation.Tests.Fixtures.ManageExpensesTestBase.get_Page() in D:\Frontend Automation\UITestAutomation\UITestAutomation\Tests\Fixtures\ManageExpensesTestBase.cs:line 21
+   at UITestAutomation.Tests.Fixtures.ManageExpensesTestBase.RunTestAsync(String testName, Func`1 testBody) in D:\Frontend Automation\UITestAutomation\UITestAutomation\Tests\Fixtures\ManageExpensesTestBase.cs:line 56
+2026-06-08 10:19:35.527 +05:30 [ERR] Test failed: Pagination_OnSinglePage_AllNavigationDisabled
+System.InvalidOperationException: Redirected to login page. Session expired or not saved. Close Chrome and re-run BrowserSessionSetupTest.Manual_LoginOnce_SaveSessionToProfile.
+   at UITestAutomation.Tests.Fixtures.SharedBrowserSession.PrepareForTestAsync() in D:\Frontend Automation\UITestAutomation\UITestAutomation\Tests\Fixtures\SharedBrowserSession.cs:line 50
+   at UITestAutomation.Tests.Fixtures.ManageExpensesTestBase.RunTestAsync(String testName, Func`1 testBody) in D:\Frontend Automation\UITestAutomation\UITestAutomation\Tests\Fixtures\ManageExpensesTestBase.cs:line 44
+2026-06-08 10:19:35.554 +05:30 [WRN] Failed to capture screenshot for ExpenseEditModal_AmountBelowMinimum_ShowsValidation
+System.InvalidOperationException: Browser session is not ready.
+   at UITestAutomation.Tests.Fixtures.ManageExpensesTestBase.get_Page() in D:\Frontend Automation\UITestAutomation\UITestAutomation\Tests\Fixtures\ManageExpensesTestBase.cs:line 21
+   at UITestAutomation.Tests.Fixtures.ManageExpensesTestBase.RunTestAsync(String testName, Func`1 testBody) in D:\Frontend Automation\UITestAutomation\UITestAutomation\Tests\Fixtures\ManageExpensesTestBase.cs:line 56
+2026-06-08 10:19:35.555 +05:30 [ERR] Test failed: ExpenseEditModal_AmountBelowMinimum_ShowsValidation
+System.InvalidOperationException: Redirected to login page. Session expired or not saved. Close Chrome and re-run BrowserSessionSetupTest.Manual_LoginOnce_SaveSessionToProfile.
+   at UITestAutomation.Tests.Fixtures.SharedBrowserSession.PrepareForTestAsync() in D:\Frontend Automation\UITestAutomation\UITestAutomation\Tests\Fixtures\SharedBrowserSession.cs:line 50
+   at UITestAutomation.Tests.Fixtures.ManageExpensesTestBase.RunTestAsync(String testName, Func`1 testBody) in D:\Frontend Automation\UITestAutomation\UITestAutomation\Tests\Fixtures\ManageExpensesTestBase.cs:line 44
+2026-06-08 10:19:35.561 +05:30 [WRN] Failed to capture screenshot for MoreActionsMenu_ClosesAfterSelection
+System.InvalidOperationException: Browser session is not ready.
+   at UITestAutomation.Tests.Fixtures.ManageExpensesTestBase.get_Page() in D:\Frontend Automation\UITestAutomation\UITestAutomation\Tests\Fixtures\ManageExpensesTestBase.cs:line 21
+   at UITestAutomation.Tests.Fixtures.ManageExpensesTestBase.RunTestAsync(String testName, Func`1 testBody) in D:\Frontend Automation\UITestAutomation\UITestAutomation\Tests\Fixtures\ManageExpensesTestBase.cs:line 56
+2026-06-08 10:19:35.561 +05:30 [ERR] Test failed: MoreActionsMenu_ClosesAfterSelection
+System.InvalidOperationException: Redirected to login page. Session expired or not saved. Close Chrome and re-run BrowserSessionSetupTest.Manual_LoginOnce_SaveSessionToProfile.
+   at UITestAutomation.Tests.Fixtures.SharedBrowserSession.PrepareForTestAsync() in D:\Frontend Automation\UITestAutomation\UITestAutomation\Tests\Fixtures\SharedBrowserSession.cs:line 50
+   at UITestAutomation.Tests.Fixtures.ManageExpensesTestBase.RunTestAsync(String testName, Func`1 testBody) in D:\Frontend Automation\UITestAutomation\UITestAutomation\Tests\Fixtures\ManageExpensesTestBase.cs:line 44
+2026-06-08 10:19:35.565 +05:30 [WRN] Failed to capture screenshot for ExpenseEditModal_EmptyMerchant_AllowsSaveAttempt
+System.InvalidOperationException: Browser session is not ready.
+   at UITestAutomation.Tests.Fixtures.ManageExpensesTestBase.get_Page() in D:\Frontend Automation\UITestAutomation\UITestAutomation\Tests\Fixtures\ManageExpensesTestBase.cs:line 21
+   at UITestAutomation.Tests.Fixtures.ManageExpensesTestBase.RunTestAsync(String testName, Func`1 testBody) in D:\Frontend Automation\UITestAutomation\UITestAutomation\Tests\Fixtures\ManageExpensesTestBase.cs:line 56
+2026-06-08 10:19:35.565 +05:30 [ERR] Test failed: ExpenseEditModal_EmptyMerchant_AllowsSaveAttempt
+System.InvalidOperationException: Redirected to login page. Session expired or not saved. Close Chrome and re-run BrowserSessionSetupTest.Manual_LoginOnce_SaveSessionToProfile.
+   at UITestAutomation.Tests.Fixtures.SharedBrowserSession.PrepareForTestAsync() in D:\Frontend Automation\UITestAutomation\UITestAutomation\Tests\Fixtures\SharedBrowserSession.cs:line 50
+   at UITestAutomation.Tests.Fixtures.ManageExpensesTestBase.RunTestAsync(String testName, Func`1 testBody) in D:\Frontend Automation\UITestAutomation\UITestAutomation\Tests\Fixtures\ManageExpensesTestBase.cs:line 44
+2026-06-08 10:19:35.569 +05:30 [WRN] Failed to capture screenshot for ExpenseEditModal_SelectDentalCategory_UpdatesSelection
+System.InvalidOperationException: Browser session is not ready.
+   at UITestAutomation.Tests.Fixtures.ManageExpensesTestBase.get_Page() in D:\Frontend Automation\UITestAutomation\UITestAutomation\Tests\Fixtures\ManageExpensesTestBase.cs:line 21
+   at UITestAutomation.Tests.Fixtures.ManageExpensesTestBase.RunTestAsync(String testName, Func`1 testBody) in D:\Frontend Automation\UITestAutomation\UITestAutomation\Tests\Fixtures\ManageExpensesTestBase.cs:line 56
+2026-06-08 10:19:35.569 +05:30 [ERR] Test failed: ExpenseEditModal_SelectDentalCategory_UpdatesSelection
+System.InvalidOperationException: Redirected to login page. Session expired or not saved. Close Chrome and re-run BrowserSessionSetupTest.Manual_LoginOnce_SaveSessionToProfile.
+   at UITestAutomation.Tests.Fixtures.SharedBrowserSession.PrepareForTestAsync() in D:\Frontend Automation\UITestAutomation\UITestAutomation\Tests\Fixtures\SharedBrowserSession.cs:line 50
+   at UITestAutomation.Tests.Fixtures.ManageExpensesTestBase.RunTestAsync(String testName, Func`1 testBody) in D:\Frontend Automation\UITestAutomation\UITestAutomation\Tests\Fixtures\ManageExpensesTestBase.cs:line 44
+2026-06-08 10:19:35.577 +05:30 [WRN] Failed to capture screenshot for FullPage_AllViewports_AreFunctional
+System.InvalidOperationException: Browser session is not ready.
+   at UITestAutomation.Tests.Fixtures.ManageExpensesTestBase.get_Page() in D:\Frontend Automation\UITestAutomation\UITestAutomation\Tests\Fixtures\ManageExpensesTestBase.cs:line 21
+   at UITestAutomation.Tests.Fixtures.ManageExpensesTestBase.RunTestAsync(String testName, Func`1 testBody) in D:\Frontend Automation\UITestAutomation\UITestAutomation\Tests\Fixtures\ManageExpensesTestBase.cs:line 56
+2026-06-08 10:19:35.577 +05:30 [ERR] Test failed: FullPage_AllViewports_AreFunctional
+System.InvalidOperationException: Redirected to login page. Session expired or not saved. Close Chrome and re-run BrowserSessionSetupTest.Manual_LoginOnce_SaveSessionToProfile.
+   at UITestAutomation.Tests.Fixtures.SharedBrowserSession.PrepareForTestAsync() in D:\Frontend Automation\UITestAutomation\UITestAutomation\Tests\Fixtures\SharedBrowserSession.cs:line 50
+   at UITestAutomation.Tests.Fixtures.ManageExpensesTestBase.RunTestAsync(String testName, Func`1 testBody) in D:\Frontend Automation\UITestAutomation\UITestAutomation\Tests\Fixtures\ManageExpensesTestBase.cs:line 44
+2026-06-08 10:19:35.583 +05:30 [INF] Closing shared browser session.
+2026-06-08 10:19:35.595 +05:30 [INF] HTML test report generated: D:\Frontend Automation\UITestAutomation\UITestAutomation\TestResults\Reports\ManageExpenses-Test-Report.html
+2026-06-08 10:21:44.655 +05:30 [INF] Removed old session file for fresh login.
+2026-06-08 10:21:45.522 +05:30 [INF] Opening visible Chrome window for manual login (Headless is always off for login).
+2026-06-08 10:21:45.525 +05:30 [INF] Launching Chrome with persistent profile at: D:\Frontend Automation\UITestAutomation\UITestAutomation\TestResults\ChromeAutomationProfile
+2026-06-08 10:21:46.549 +05:30 [INF] Fresh browser initialized for manual login: Manual_LoginOnce_SaveSessionToProfile
+2026-06-08 10:21:46.550 +05:30 [INF] Session will be saved to: D:\Frontend Automation\UITestAutomation\UITestAutomation\TestResults\auth\hsabank-session.json
+2026-06-08 10:21:46.550 +05:30 [INF] Opening login page: https://account.hsabank.com/#/auth/login?partner=15
+2026-06-08 10:21:47.779 +05:30 [INF] >>> ACTION REQUIRED: A Chrome window should open on the HSA Bank login page.
+2026-06-08 10:21:47.779 +05:30 [INF] >>> Enter username, password, and OTP in that window (not in the terminal).
+2026-06-08 10:21:47.779 +05:30 [INF] >>> If you do not see Chrome, close ALL other Chrome windows and run this test again.
+2026-06-08 10:21:47.780 +05:30 [INF] >>> Waiting up to 10 minutes for you to complete login...
+2026-06-08 10:22:05.836 +05:30 [INF] Login detected — left auth page.
+2026-06-08 10:22:06.147 +05:30 [INF] Login session saved to: D:\Frontend Automation\UITestAutomation\UITestAutomation\TestResults\auth\hsabank-session.json
+2026-06-08 10:22:06.148 +05:30 [INF] Login session file saved. Current URL: https://account.hsabank.com/#/expense-management/myExpenses
+2026-06-08 10:22:06.237 +05:30 [INF] Manage Expenses verified. Setup complete.
+2026-06-08 10:22:06.504 +05:30 [INF] Login session saved to: D:\Frontend Automation\UITestAutomation\UITestAutomation\TestResults\auth\hsabank-session.json
+2026-06-08 10:22:06.505 +05:30 [INF] DONE — Run SavedSession_OpensManageExpensesDirectly to verify, then run all other tests.
+2026-06-08 10:22:30.740 +05:30 [INF] Starting shared browser session for Manage Expenses test suite.
+2026-06-08 10:22:31.510 +05:30 [INF] Loading saved login session from file.
+2026-06-08 10:22:32.824 +05:30 [INF] Browser started with saved session: D:\Frontend Automation\UITestAutomation\UITestAutomation\TestResults\auth\hsabank-session.json
+2026-06-08 10:22:53.585 +05:30 [INF] Shared browser ready on Manage Expenses.
+2026-06-08 10:22:53.805 +05:30 [INF] Running test: Pagination_OnSinglePage_AllNavigationDisabled
+2026-06-08 10:22:55.510 +05:30 [INF] Running test: ExpenseEditModal_AmountBelowMinimum_ShowsValidation
+2026-06-08 10:22:56.955 +05:30 [INF] Closing expense edit modal.
+2026-06-08 10:22:57.316 +05:30 [INF] Running test: MoreActionsMenu_ClosesAfterSelection
+2026-06-08 10:22:58.463 +05:30 [INF] Running test: ExpenseEditModal_EmptyMerchant_AllowsSaveAttempt
+2026-06-08 10:22:59.922 +05:30 [INF] Closing expense edit modal.
+2026-06-08 10:23:00.247 +05:30 [INF] Running test: ExpenseEditModal_SelectDentalCategory_UpdatesSelection
+2026-06-08 10:23:01.230 +05:30 [INF] Closing expense edit modal.
+2026-06-08 10:23:01.512 +05:30 [INF] Running test: FullPage_AllViewports_AreFunctional
+2026-06-08 10:23:06.857 +05:30 [INF] Desktop validation completed. Total checks: 54, Passed: 54, Failed: 0
+2026-06-08 10:23:11.553 +05:30 [INF] Mobile validation completed. Total checks: 51, Passed: 51, Failed: 0
+2026-06-08 10:23:11.675 +05:30 [INF] Closing shared browser session.
+2026-06-08 10:23:12.145 +05:30 [INF] HTML test report generated: D:\Frontend Automation\UITestAutomation\UITestAutomation\TestResults\Reports\ManageExpenses-Test-Report.html
+2026-06-08 10:25:30.623 +05:30 [INF] Removed old session file for fresh login.
+2026-06-08 10:25:31.435 +05:30 [INF] Opening visible Chrome window for manual login (Headless is always off for login).
+2026-06-08 10:25:31.437 +05:30 [INF] Launching Chrome with persistent profile at: D:\Frontend Automation\UITestAutomation\UITestAutomation\TestResults\ChromeAutomationProfile
+2026-06-08 10:25:32.207 +05:30 [INF] Fresh browser initialized for manual login: Manual_LoginOnce_SaveSessionToProfile
+2026-06-08 10:25:32.208 +05:30 [INF] Session will be saved to: D:\Frontend Automation\UITestAutomation\UITestAutomation\TestResults\auth\hsabank-session.json
+2026-06-08 10:25:32.208 +05:30 [INF] Opening login page: https://account.hsabank.com/#/auth/login?partner=15
+2026-06-08 10:25:33.342 +05:30 [INF] >>> ACTION REQUIRED: A Chrome window should open on the HSA Bank login page.
+2026-06-08 10:25:33.342 +05:30 [INF] >>> Enter username, password, and OTP in that window (not in the terminal).
+2026-06-08 10:25:33.342 +05:30 [INF] >>> If you do not see Chrome, close ALL other Chrome windows and run this test again.
+2026-06-08 10:25:33.343 +05:30 [INF] >>> Waiting up to 10 minutes for you to complete login...
+2026-06-08 10:25:51.405 +05:30 [INF] Login detected — left auth page.
+2026-06-08 10:25:51.742 +05:30 [INF] Login session saved to: D:\Frontend Automation\UITestAutomation\UITestAutomation\TestResults\auth\hsabank-session.json
+2026-06-08 10:25:51.742 +05:30 [INF] Login session file saved. Current URL: https://account.hsabank.com/#/
+2026-06-08 10:25:51.915 +05:30 [INF] Manage Expenses verified. Setup complete.
+2026-06-08 10:25:52.128 +05:30 [INF] Login session saved to: D:\Frontend Automation\UITestAutomation\UITestAutomation\TestResults\auth\hsabank-session.json
+2026-06-08 10:25:52.128 +05:30 [INF] DONE — Run SavedSession_OpensManageExpensesDirectly to verify, then run all other tests.
+2026-06-08 10:25:52.631 +05:30 [INF] Starting shared browser session for Manage Expenses test suite.
+2026-06-08 10:25:53.308 +05:30 [INF] Loading saved login session from file.
+2026-06-08 10:25:54.464 +05:30 [INF] Browser started with saved session: D:\Frontend Automation\UITestAutomation\UITestAutomation\TestResults\auth\hsabank-session.json
+2026-06-08 10:26:12.300 +05:30 [INF] Shared browser ready on Manage Expenses.
+2026-06-08 10:26:12.363 +05:30 [INF] Running test: Pagination_OnSinglePage_AllNavigationDisabled
+2026-06-08 10:26:14.264 +05:30 [INF] Running test: ExpenseEditModal_AmountBelowMinimum_ShowsValidation
+2026-06-08 10:26:15.277 +05:30 [INF] Closing expense edit modal.
+2026-06-08 10:26:15.558 +05:30 [INF] Running test: MoreActionsMenu_ClosesAfterSelection
+2026-06-08 10:26:16.517 +05:30 [INF] Running test: ExpenseEditModal_EmptyMerchant_AllowsSaveAttempt
+2026-06-08 10:26:17.666 +05:30 [INF] Closing expense edit modal.
+2026-06-08 10:26:18.288 +05:30 [INF] Running test: ExpenseEditModal_SelectDentalCategory_UpdatesSelection
+2026-06-08 10:26:19.331 +05:30 [INF] Closing expense edit modal.
+2026-06-08 10:26:19.637 +05:30 [INF] Running test: FullPage_AllViewports_AreFunctional
+2026-06-08 10:26:25.219 +05:30 [INF] Desktop validation completed. Total checks: 54, Passed: 54, Failed: 0
+2026-06-08 10:26:29.775 +05:30 [INF] Mobile validation completed. Total checks: 51, Passed: 51, Failed: 0
+2026-06-08 10:26:29.978 +05:30 [INF] Closing shared browser session.
+2026-06-08 10:26:30.585 +05:30 [INF] HTML test report generated: D:\Frontend Automation\UITestAutomation\UITestAutomation\TestResults\Reports\ManageExpenses-Test-Report.html
+2026-06-08 10:29:41.660 +05:30 [INF] Starting shared browser session for Manage Expenses test suite.
+2026-06-08 10:29:42.358 +05:30 [INF] Loading saved login session from file.
+2026-06-08 10:29:43.638 +05:30 [INF] Browser started with saved session: D:\Frontend Automation\UITestAutomation\UITestAutomation\TestResults\auth\hsabank-session.json
+2026-06-08 10:30:02.749 +05:30 [INF] Shared browser ready on Manage Expenses.
+2026-06-08 10:30:03.169 +05:30 [INF] Running test: Pagination_OnSinglePage_AllNavigationDisabled
+2026-06-08 10:30:05.100 +05:30 [INF] Running test: ExpenseEditModal_AmountBelowMinimum_ShowsValidation
+2026-06-08 10:30:06.342 +05:30 [INF] Closing expense edit modal.
+2026-06-08 10:30:06.656 +05:30 [INF] Running test: MoreActionsMenu_ClosesAfterSelection
+2026-06-08 10:30:07.560 +05:30 [INF] Running test: ExpenseEditModal_EmptyMerchant_AllowsSaveAttempt
+2026-06-08 10:30:08.612 +05:30 [INF] Closing expense edit modal.
+2026-06-08 10:30:09.593 +05:30 [INF] Running test: ExpenseEditModal_SelectDentalCategory_UpdatesSelection
+2026-06-08 10:30:10.690 +05:30 [INF] Closing expense edit modal.
+2026-06-08 10:30:10.998 +05:30 [INF] Running test: FullPage_AllViewports_AreFunctional
+2026-06-08 10:30:16.041 +05:30 [INF] Desktop validation completed. Total checks: 54, Passed: 54, Failed: 0
+2026-06-08 10:30:20.692 +05:30 [INF] Mobile validation completed. Total checks: 51, Passed: 51, Failed: 0
+2026-06-08 10:30:20.803 +05:30 [INF] Closing shared browser session.
+2026-06-08 10:30:21.378 +05:30 [INF] HTML test report generated: D:\Frontend Automation\UITestAutomation\UITestAutomation\TestResults\Reports\ManageExpenses-Test-Report.html
+2026-06-08 10:35:51.141 +05:30 [INF] Starting shared browser session for Manage Expenses test suite.
+2026-06-08 10:35:51.923 +05:30 [INF] Loading saved login session from file.
+2026-06-08 10:35:53.391 +05:30 [INF] Browser started with saved session: D:\Frontend Automation\UITestAutomation\UITestAutomation\TestResults\auth\hsabank-session.json
+2026-06-08 10:36:23.956 +05:30 [ERR] Could not start browser session.
+System.TimeoutException: Timeout 30000ms exceeded.
+Call log:
+  - navigating to "https://account.hsabank.com/#/expense-management/myExpenses", waiting until "domcontentloaded"
+   at Microsoft.Playwright.Transport.Connection.InnerSendMessageToServerAsync[T](ChannelOwner object, String method, Dictionary`2 dictionary, Boolean keepNulls) in /_/src/Playwright/Transport/Connection.cs:line 201
+   at Microsoft.Playwright.Transport.Connection.WrapApiCallAsync[T](Func`1 action, Boolean isInternal, String title) in /_/src/Playwright/Transport/Connection.cs:line 505
+   at Microsoft.Playwright.Core.Frame.GotoAsync(String url, FrameGotoOptions options) in /_/src/Playwright/Core/Frame.cs:line 815
+   at UITestAutomation.Infrastructure.Helpers.PageNavigationHelper.GotoAsync(IPage page, String url, Int32 timeoutMs) in D:\Frontend Automation\UITestAutomation\UITestAutomation\Infrastructure\Helpers\PageNavigationHelper.cs:line 10
+   at UITestAutomation.Infrastructure.Helpers.PageNavigationHelper.GotoManageExpensesAsync(IPage page, String manageExpensesUrl, Int32 timeoutMs) in D:\Frontend Automation\UITestAutomation\UITestAutomation\Infrastructure\Helpers\PageNavigationHelper.cs:line 19
+   at UITestAutomation.Tests.Fixtures.SharedBrowserSession.TryOpenBrowserAsync(Boolean usePersistentProfileFallback) in D:\Frontend Automation\UITestAutomation\UITestAutomation\Tests\Fixtures\SharedBrowserSession.cs:line 185
+   at UITestAutomation.Tests.Fixtures.SharedBrowserSession.TryOpenBrowserAsync(Boolean usePersistentProfileFallback) in D:\Frontend Automation\UITestAutomation\UITestAutomation\Tests\Fixtures\SharedBrowserSession.cs:line 200
+   at UITestAutomation.Tests.Fixtures.SharedBrowserSession.OpenBrowserAsync() in D:\Frontend Automation\UITestAutomation\UITestAutomation\Tests\Fixtures\SharedBrowserSession.cs:line 143
+   at UITestAutomation.Tests.Fixtures.SharedBrowserSession.InitializeAsync() in D:\Frontend Automation\UITestAutomation\UITestAutomation\Tests\Fixtures\SharedBrowserSession.cs:line 26
+2026-06-08 10:36:24.119 +05:30 [WRN] Failed to capture screenshot for ExpenseEditModal_EmptyAmount_ShowsRequiredValidation
+System.InvalidOperationException: Browser session is not ready.
+   at UITestAutomation.Tests.Fixtures.ManageExpensesTestBase.get_Page() in D:\Frontend Automation\UITestAutomation\UITestAutomation\Tests\Fixtures\ManageExpensesTestBase.cs:line 21
+   at UITestAutomation.Tests.Fixtures.ManageExpensesTestBase.RunTestAsync(String testName, Func`1 testBody) in D:\Frontend Automation\UITestAutomation\UITestAutomation\Tests\Fixtures\ManageExpensesTestBase.cs:line 56
+2026-06-08 10:36:24.121 +05:30 [ERR] Test failed: ExpenseEditModal_EmptyAmount_ShowsRequiredValidation
+System.InvalidOperationException: Timeout 30000ms exceeded.
+Call log:
+  - navigating to "https://account.hsabank.com/#/expense-management/myExpenses", waiting until "domcontentloaded"
+   at UITestAutomation.Tests.Fixtures.SharedBrowserSession.PrepareForTestAsync() in D:\Frontend Automation\UITestAutomation\UITestAutomation\Tests\Fixtures\SharedBrowserSession.cs:line 50
+   at UITestAutomation.Tests.Fixtures.ManageExpensesTestBase.RunTestAsync(String testName, Func`1 testBody) in D:\Frontend Automation\UITestAutomation\UITestAutomation\Tests\Fixtures\ManageExpensesTestBase.cs:line 44
+2026-06-08 10:36:24.180 +05:30 [WRN] Failed to capture screenshot for ExpenseEditModal_NonNumericAmount_ShowsValidation
+System.InvalidOperationException: Browser session is not ready.
+   at UITestAutomation.Tests.Fixtures.ManageExpensesTestBase.get_Page() in D:\Frontend Automation\UITestAutomation\UITestAutomation\Tests\Fixtures\ManageExpensesTestBase.cs:line 21
+   at UITestAutomation.Tests.Fixtures.ManageExpensesTestBase.RunTestAsync(String testName, Func`1 testBody) in D:\Frontend Automation\UITestAutomation\UITestAutomation\Tests\Fixtures\ManageExpensesTestBase.cs:line 56
+2026-06-08 10:36:24.181 +05:30 [ERR] Test failed: ExpenseEditModal_NonNumericAmount_ShowsValidation
+System.InvalidOperationException: Timeout 30000ms exceeded.
+Call log:
+  - navigating to "https://account.hsabank.com/#/expense-management/myExpenses", waiting until "domcontentloaded"
+   at UITestAutomation.Tests.Fixtures.SharedBrowserSession.PrepareForTestAsync() in D:\Frontend Automation\UITestAutomation\UITestAutomation\Tests\Fixtures\SharedBrowserSession.cs:line 50
+   at UITestAutomation.Tests.Fixtures.ManageExpensesTestBase.RunTestAsync(String testName, Func`1 testBody) in D:\Frontend Automation\UITestAutomation\UITestAutomation\Tests\Fixtures\ManageExpensesTestBase.cs:line 44
+2026-06-08 10:36:24.191 +05:30 [WRN] Failed to capture screenshot for ExpenseEditModal_AllFieldsEmpty_ShowsValidationAndKeepsModalOpen
+System.InvalidOperationException: Browser session is not ready.
+   at UITestAutomation.Tests.Fixtures.ManageExpensesTestBase.get_Page() in D:\Frontend Automation\UITestAutomation\UITestAutomation\Tests\Fixtures\ManageExpensesTestBase.cs:line 21
+   at UITestAutomation.Tests.Fixtures.ManageExpensesTestBase.RunTestAsync(String testName, Func`1 testBody) in D:\Frontend Automation\UITestAutomation\UITestAutomation\Tests\Fixtures\ManageExpensesTestBase.cs:line 56
+2026-06-08 10:36:24.192 +05:30 [ERR] Test failed: ExpenseEditModal_AllFieldsEmpty_ShowsValidationAndKeepsModalOpen
+System.InvalidOperationException: Timeout 30000ms exceeded.
+Call log:
+  - navigating to "https://account.hsabank.com/#/expense-management/myExpenses", waiting until "domcontentloaded"
+   at UITestAutomation.Tests.Fixtures.SharedBrowserSession.PrepareForTestAsync() in D:\Frontend Automation\UITestAutomation\UITestAutomation\Tests\Fixtures\SharedBrowserSession.cs:line 50
+   at UITestAutomation.Tests.Fixtures.ManageExpensesTestBase.RunTestAsync(String testName, Func`1 testBody) in D:\Frontend Automation\UITestAutomation\UITestAutomation\Tests\Fixtures\ManageExpensesTestBase.cs:line 44
+2026-06-08 10:36:24.200 +05:30 [WRN] Failed to capture screenshot for FilterSearch_NonMatchingText_ShowsEmptyResultsWithoutError
+System.InvalidOperationException: Browser session is not ready.
+   at UITestAutomation.Tests.Fixtures.ManageExpensesTestBase.get_Page() in D:\Frontend Automation\UITestAutomation\UITestAutomation\Tests\Fixtures\ManageExpensesTestBase.cs:line 21
+   at UITestAutomation.Tests.Fixtures.ManageExpensesTestBase.RunTestAsync(String testName, Func`1 testBody) in D:\Frontend Automation\UITestAutomation\UITestAutomation\Tests\Fixtures\ManageExpensesTestBase.cs:line 56
+2026-06-08 10:36:24.200 +05:30 [ERR] Test failed: FilterSearch_NonMatchingText_ShowsEmptyResultsWithoutError
+System.InvalidOperationException: Timeout 30000ms exceeded.
+Call log:
+  - navigating to "https://account.hsabank.com/#/expense-management/myExpenses", waiting until "domcontentloaded"
+   at UITestAutomation.Tests.Fixtures.SharedBrowserSession.PrepareForTestAsync() in D:\Frontend Automation\UITestAutomation\UITestAutomation\Tests\Fixtures\SharedBrowserSession.cs:line 50
+   at UITestAutomation.Tests.Fixtures.ManageExpensesTestBase.RunTestAsync(String testName, Func`1 testBody) in D:\Frontend Automation\UITestAutomation\UITestAutomation\Tests\Fixtures\ManageExpensesTestBase.cs:line 44
+2026-06-08 10:36:24.208 +05:30 [WRN] Failed to capture screenshot for ExpenseEditModal_NegativeAmount_ShowsMinimumValidation
+System.InvalidOperationException: Browser session is not ready.
+   at UITestAutomation.Tests.Fixtures.ManageExpensesTestBase.get_Page() in D:\Frontend Automation\UITestAutomation\UITestAutomation\Tests\Fixtures\ManageExpensesTestBase.cs:line 21
+   at UITestAutomation.Tests.Fixtures.ManageExpensesTestBase.RunTestAsync(String testName, Func`1 testBody) in D:\Frontend Automation\UITestAutomation\UITestAutomation\Tests\Fixtures\ManageExpensesTestBase.cs:line 56
+2026-06-08 10:36:24.208 +05:30 [ERR] Test failed: ExpenseEditModal_NegativeAmount_ShowsMinimumValidation
+System.InvalidOperationException: Timeout 30000ms exceeded.
+Call log:
+  - navigating to "https://account.hsabank.com/#/expense-management/myExpenses", waiting until "domcontentloaded"
+   at UITestAutomation.Tests.Fixtures.SharedBrowserSession.PrepareForTestAsync() in D:\Frontend Automation\UITestAutomation\UITestAutomation\Tests\Fixtures\SharedBrowserSession.cs:line 50
+   at UITestAutomation.Tests.Fixtures.ManageExpensesTestBase.RunTestAsync(String testName, Func`1 testBody) in D:\Frontend Automation\UITestAutomation\UITestAutomation\Tests\Fixtures\ManageExpensesTestBase.cs:line 44
+2026-06-08 10:36:24.218 +05:30 [WRN] Failed to capture screenshot for ExpenseEditModal_EmptyDate_ShowsRequiredValidation
+System.InvalidOperationException: Browser session is not ready.
+   at UITestAutomation.Tests.Fixtures.ManageExpensesTestBase.get_Page() in D:\Frontend Automation\UITestAutomation\UITestAutomation\Tests\Fixtures\ManageExpensesTestBase.cs:line 21
+   at UITestAutomation.Tests.Fixtures.ManageExpensesTestBase.RunTestAsync(String testName, Func`1 testBody) in D:\Frontend Automation\UITestAutomation\UITestAutomation\Tests\Fixtures\ManageExpensesTestBase.cs:line 56
+2026-06-08 10:36:24.219 +05:30 [ERR] Test failed: ExpenseEditModal_EmptyDate_ShowsRequiredValidation
+System.InvalidOperationException: Timeout 30000ms exceeded.
+Call log:
+  - navigating to "https://account.hsabank.com/#/expense-management/myExpenses", waiting until "domcontentloaded"
+   at UITestAutomation.Tests.Fixtures.SharedBrowserSession.PrepareForTestAsync() in D:\Frontend Automation\UITestAutomation\UITestAutomation\Tests\Fixtures\SharedBrowserSession.cs:line 50
+   at UITestAutomation.Tests.Fixtures.ManageExpensesTestBase.RunTestAsync(String testName, Func`1 testBody) in D:\Frontend Automation\UITestAutomation\UITestAutomation\Tests\Fixtures\ManageExpensesTestBase.cs:line 44
+2026-06-08 10:36:24.227 +05:30 [WRN] Failed to capture screenshot for FilterSearch_SpecialCharacters_DoesNotBreakPage
+System.InvalidOperationException: Browser session is not ready.
+   at UITestAutomation.Tests.Fixtures.ManageExpensesTestBase.get_Page() in D:\Frontend Automation\UITestAutomation\UITestAutomation\Tests\Fixtures\ManageExpensesTestBase.cs:line 21
+   at UITestAutomation.Tests.Fixtures.ManageExpensesTestBase.RunTestAsync(String testName, Func`1 testBody) in D:\Frontend Automation\UITestAutomation\UITestAutomation\Tests\Fixtures\ManageExpensesTestBase.cs:line 56
+2026-06-08 10:36:24.228 +05:30 [ERR] Test failed: FilterSearch_SpecialCharacters_DoesNotBreakPage
+System.InvalidOperationException: Timeout 30000ms exceeded.
+Call log:
+  - navigating to "https://account.hsabank.com/#/expense-management/myExpenses", waiting until "domcontentloaded"
+   at UITestAutomation.Tests.Fixtures.SharedBrowserSession.PrepareForTestAsync() in D:\Frontend Automation\UITestAutomation\UITestAutomation\Tests\Fixtures\SharedBrowserSession.cs:line 50
+   at UITestAutomation.Tests.Fixtures.ManageExpensesTestBase.RunTestAsync(String testName, Func`1 testBody) in D:\Frontend Automation\UITestAutomation\UITestAutomation\Tests\Fixtures\ManageExpensesTestBase.cs:line 44
+2026-06-08 10:36:24.236 +05:30 [WRN] Failed to capture screenshot for ExpenseEditModal_ZeroAmountAfterValidEntry_ShowsMinimumValidation
+System.InvalidOperationException: Browser session is not ready.
+   at UITestAutomation.Tests.Fixtures.ManageExpensesTestBase.get_Page() in D:\Frontend Automation\UITestAutomation\UITestAutomation\Tests\Fixtures\ManageExpensesTestBase.cs:line 21
+   at UITestAutomation.Tests.Fixtures.ManageExpensesTestBase.RunTestAsync(String testName, Func`1 testBody) in D:\Frontend Automation\UITestAutomation\UITestAutomation\Tests\Fixtures\ManageExpensesTestBase.cs:line 56
+2026-06-08 10:36:24.237 +05:30 [ERR] Test failed: ExpenseEditModal_ZeroAmountAfterValidEntry_ShowsMinimumValidation
+System.InvalidOperationException: Timeout 30000ms exceeded.
+Call log:
+  - navigating to "https://account.hsabank.com/#/expense-management/myExpenses", waiting until "domcontentloaded"
+   at UITestAutomation.Tests.Fixtures.SharedBrowserSession.PrepareForTestAsync() in D:\Frontend Automation\UITestAutomation\UITestAutomation\Tests\Fixtures\SharedBrowserSession.cs:line 50
+   at UITestAutomation.Tests.Fixtures.ManageExpensesTestBase.RunTestAsync(String testName, Func`1 testBody) in D:\Frontend Automation\UITestAutomation\UITestAutomation\Tests\Fixtures\ManageExpensesTestBase.cs:line 44
+2026-06-08 10:36:24.252 +05:30 [INF] Closing shared browser session.
+2026-06-08 10:36:24.274 +05:30 [INF] HTML test report generated: D:\Frontend Automation\UITestAutomation\UITestAutomation\TestResults\Reports\ManageExpenses-Test-Report.html
+2026-06-08 10:36:53.040 +05:30 [INF] Starting shared browser session for Manage Expenses test suite.
+2026-06-08 10:36:53.980 +05:30 [INF] Loading saved login session from file.
+2026-06-08 10:36:55.415 +05:30 [INF] Browser started with saved session: D:\Frontend Automation\UITestAutomation\UITestAutomation\TestResults\auth\hsabank-session.json
+2026-06-08 10:37:25.974 +05:30 [ERR] Could not start browser session.
+System.TimeoutException: Timeout 30000ms exceeded.
+Call log:
+  - navigating to "https://account.hsabank.com/#/expense-management/myExpenses", waiting until "domcontentloaded"
+   at Microsoft.Playwright.Transport.Connection.InnerSendMessageToServerAsync[T](ChannelOwner object, String method, Dictionary`2 dictionary, Boolean keepNulls) in /_/src/Playwright/Transport/Connection.cs:line 201
+   at Microsoft.Playwright.Transport.Connection.WrapApiCallAsync[T](Func`1 action, Boolean isInternal, String title) in /_/src/Playwright/Transport/Connection.cs:line 505
+   at Microsoft.Playwright.Core.Frame.GotoAsync(String url, FrameGotoOptions options) in /_/src/Playwright/Core/Frame.cs:line 815
+   at UITestAutomation.Infrastructure.Helpers.PageNavigationHelper.GotoAsync(IPage page, String url, Int32 timeoutMs) in D:\Frontend Automation\UITestAutomation\UITestAutomation\Infrastructure\Helpers\PageNavigationHelper.cs:line 10
+   at UITestAutomation.Infrastructure.Helpers.PageNavigationHelper.GotoManageExpensesAsync(IPage page, String manageExpensesUrl, Int32 timeoutMs) in D:\Frontend Automation\UITestAutomation\UITestAutomation\Infrastructure\Helpers\PageNavigationHelper.cs:line 19
+   at UITestAutomation.Tests.Fixtures.SharedBrowserSession.TryOpenBrowserAsync(Boolean usePersistentProfileFallback) in D:\Frontend Automation\UITestAutomation\UITestAutomation\Tests\Fixtures\SharedBrowserSession.cs:line 185
+   at UITestAutomation.Tests.Fixtures.SharedBrowserSession.TryOpenBrowserAsync(Boolean usePersistentProfileFallback) in D:\Frontend Automation\UITestAutomation\UITestAutomation\Tests\Fixtures\SharedBrowserSession.cs:line 200
+   at UITestAutomation.Tests.Fixtures.SharedBrowserSession.OpenBrowserAsync() in D:\Frontend Automation\UITestAutomation\UITestAutomation\Tests\Fixtures\SharedBrowserSession.cs:line 143
+   at UITestAutomation.Tests.Fixtures.SharedBrowserSession.InitializeAsync() in D:\Frontend Automation\UITestAutomation\UITestAutomation\Tests\Fixtures\SharedBrowserSession.cs:line 26
+2026-06-08 10:37:26.146 +05:30 [WRN] Failed to capture screenshot for ExpenseEditModal_EmptyAmount_ShowsRequiredValidation
+System.InvalidOperationException: Browser session is not ready.
+   at UITestAutomation.Tests.Fixtures.ManageExpensesTestBase.get_Page() in D:\Frontend Automation\UITestAutomation\UITestAutomation\Tests\Fixtures\ManageExpensesTestBase.cs:line 21
+   at UITestAutomation.Tests.Fixtures.ManageExpensesTestBase.RunTestAsync(String testName, Func`1 testBody) in D:\Frontend Automation\UITestAutomation\UITestAutomation\Tests\Fixtures\ManageExpensesTestBase.cs:line 56
+2026-06-08 10:37:26.148 +05:30 [ERR] Test failed: ExpenseEditModal_EmptyAmount_ShowsRequiredValidation
+System.InvalidOperationException: Timeout 30000ms exceeded.
+Call log:
+  - navigating to "https://account.hsabank.com/#/expense-management/myExpenses", waiting until "domcontentloaded"
+   at UITestAutomation.Tests.Fixtures.SharedBrowserSession.PrepareForTestAsync() in D:\Frontend Automation\UITestAutomation\UITestAutomation\Tests\Fixtures\SharedBrowserSession.cs:line 50
+   at UITestAutomation.Tests.Fixtures.ManageExpensesTestBase.RunTestAsync(String testName, Func`1 testBody) in D:\Frontend Automation\UITestAutomation\UITestAutomation\Tests\Fixtures\ManageExpensesTestBase.cs:line 44
+2026-06-08 10:37:26.210 +05:30 [WRN] Failed to capture screenshot for ExpenseEditModal_NonNumericAmount_ShowsValidation
+System.InvalidOperationException: Browser session is not ready.
+   at UITestAutomation.Tests.Fixtures.ManageExpensesTestBase.get_Page() in D:\Frontend Automation\UITestAutomation\UITestAutomation\Tests\Fixtures\ManageExpensesTestBase.cs:line 21
+   at UITestAutomation.Tests.Fixtures.ManageExpensesTestBase.RunTestAsync(String testName, Func`1 testBody) in D:\Frontend Automation\UITestAutomation\UITestAutomation\Tests\Fixtures\ManageExpensesTestBase.cs:line 56
+2026-06-08 10:37:26.212 +05:30 [ERR] Test failed: ExpenseEditModal_NonNumericAmount_ShowsValidation
+System.InvalidOperationException: Timeout 30000ms exceeded.
+Call log:
+  - navigating to "https://account.hsabank.com/#/expense-management/myExpenses", waiting until "domcontentloaded"
+   at UITestAutomation.Tests.Fixtures.SharedBrowserSession.PrepareForTestAsync() in D:\Frontend Automation\UITestAutomation\UITestAutomation\Tests\Fixtures\SharedBrowserSession.cs:line 50
+   at UITestAutomation.Tests.Fixtures.ManageExpensesTestBase.RunTestAsync(String testName, Func`1 testBody) in D:\Frontend Automation\UITestAutomation\UITestAutomation\Tests\Fixtures\ManageExpensesTestBase.cs:line 44
+2026-06-08 10:37:26.224 +05:30 [WRN] Failed to capture screenshot for ExpenseEditModal_AllFieldsEmpty_ShowsValidationAndKeepsModalOpen
+System.InvalidOperationException: Browser session is not ready.
+   at UITestAutomation.Tests.Fixtures.ManageExpensesTestBase.get_Page() in D:\Frontend Automation\UITestAutomation\UITestAutomation\Tests\Fixtures\ManageExpensesTestBase.cs:line 21
+   at UITestAutomation.Tests.Fixtures.ManageExpensesTestBase.RunTestAsync(String testName, Func`1 testBody) in D:\Frontend Automation\UITestAutomation\UITestAutomation\Tests\Fixtures\ManageExpensesTestBase.cs:line 56
+2026-06-08 10:37:26.225 +05:30 [ERR] Test failed: ExpenseEditModal_AllFieldsEmpty_ShowsValidationAndKeepsModalOpen
+System.InvalidOperationException: Timeout 30000ms exceeded.
+Call log:
+  - navigating to "https://account.hsabank.com/#/expense-management/myExpenses", waiting until "domcontentloaded"
+   at UITestAutomation.Tests.Fixtures.SharedBrowserSession.PrepareForTestAsync() in D:\Frontend Automation\UITestAutomation\UITestAutomation\Tests\Fixtures\SharedBrowserSession.cs:line 50
+   at UITestAutomation.Tests.Fixtures.ManageExpensesTestBase.RunTestAsync(String testName, Func`1 testBody) in D:\Frontend Automation\UITestAutomation\UITestAutomation\Tests\Fixtures\ManageExpensesTestBase.cs:line 44
+2026-06-08 10:37:26.234 +05:30 [WRN] Failed to capture screenshot for FilterSearch_NonMatchingText_ShowsEmptyResultsWithoutError
+System.InvalidOperationException: Browser session is not ready.
+   at UITestAutomation.Tests.Fixtures.ManageExpensesTestBase.get_Page() in D:\Frontend Automation\UITestAutomation\UITestAutomation\Tests\Fixtures\ManageExpensesTestBase.cs:line 21
+   at UITestAutomation.Tests.Fixtures.ManageExpensesTestBase.RunTestAsync(String testName, Func`1 testBody) in D:\Frontend Automation\UITestAutomation\UITestAutomation\Tests\Fixtures\ManageExpensesTestBase.cs:line 56
+2026-06-08 10:37:26.235 +05:30 [ERR] Test failed: FilterSearch_NonMatchingText_ShowsEmptyResultsWithoutError
+System.InvalidOperationException: Timeout 30000ms exceeded.
+Call log:
+  - navigating to "https://account.hsabank.com/#/expense-management/myExpenses", waiting until "domcontentloaded"
+   at UITestAutomation.Tests.Fixtures.SharedBrowserSession.PrepareForTestAsync() in D:\Frontend Automation\UITestAutomation\UITestAutomation\Tests\Fixtures\SharedBrowserSession.cs:line 50
+   at UITestAutomation.Tests.Fixtures.ManageExpensesTestBase.RunTestAsync(String testName, Func`1 testBody) in D:\Frontend Automation\UITestAutomation\UITestAutomation\Tests\Fixtures\ManageExpensesTestBase.cs:line 44
+2026-06-08 10:37:26.243 +05:30 [WRN] Failed to capture screenshot for ExpenseEditModal_NegativeAmount_ShowsMinimumValidation
+System.InvalidOperationException: Browser session is not ready.
+   at UITestAutomation.Tests.Fixtures.ManageExpensesTestBase.get_Page() in D:\Frontend Automation\UITestAutomation\UITestAutomation\Tests\Fixtures\ManageExpensesTestBase.cs:line 21
+   at UITestAutomation.Tests.Fixtures.ManageExpensesTestBase.RunTestAsync(String testName, Func`1 testBody) in D:\Frontend Automation\UITestAutomation\UITestAutomation\Tests\Fixtures\ManageExpensesTestBase.cs:line 56
+2026-06-08 10:37:26.244 +05:30 [ERR] Test failed: ExpenseEditModal_NegativeAmount_ShowsMinimumValidation
+System.InvalidOperationException: Timeout 30000ms exceeded.
+Call log:
+  - navigating to "https://account.hsabank.com/#/expense-management/myExpenses", waiting until "domcontentloaded"
+   at UITestAutomation.Tests.Fixtures.SharedBrowserSession.PrepareForTestAsync() in D:\Frontend Automation\UITestAutomation\UITestAutomation\Tests\Fixtures\SharedBrowserSession.cs:line 50
+   at UITestAutomation.Tests.Fixtures.ManageExpensesTestBase.RunTestAsync(String testName, Func`1 testBody) in D:\Frontend Automation\UITestAutomation\UITestAutomation\Tests\Fixtures\ManageExpensesTestBase.cs:line 44
+2026-06-08 10:37:26.252 +05:30 [WRN] Failed to capture screenshot for ExpenseEditModal_EmptyDate_ShowsRequiredValidation
+System.InvalidOperationException: Browser session is not ready.
+   at UITestAutomation.Tests.Fixtures.ManageExpensesTestBase.get_Page() in D:\Frontend Automation\UITestAutomation\UITestAutomation\Tests\Fixtures\ManageExpensesTestBase.cs:line 21
+   at UITestAutomation.Tests.Fixtures.ManageExpensesTestBase.RunTestAsync(String testName, Func`1 testBody) in D:\Frontend Automation\UITestAutomation\UITestAutomation\Tests\Fixtures\ManageExpensesTestBase.cs:line 56
+2026-06-08 10:37:26.253 +05:30 [ERR] Test failed: ExpenseEditModal_EmptyDate_ShowsRequiredValidation
+System.InvalidOperationException: Timeout 30000ms exceeded.
+Call log:
+  - navigating to "https://account.hsabank.com/#/expense-management/myExpenses", waiting until "domcontentloaded"
+   at UITestAutomation.Tests.Fixtures.SharedBrowserSession.PrepareForTestAsync() in D:\Frontend Automation\UITestAutomation\UITestAutomation\Tests\Fixtures\SharedBrowserSession.cs:line 50
+   at UITestAutomation.Tests.Fixtures.ManageExpensesTestBase.RunTestAsync(String testName, Func`1 testBody) in D:\Frontend Automation\UITestAutomation\UITestAutomation\Tests\Fixtures\ManageExpensesTestBase.cs:line 44
+2026-06-08 10:37:26.261 +05:30 [WRN] Failed to capture screenshot for FilterSearch_SpecialCharacters_DoesNotBreakPage
+System.InvalidOperationException: Browser session is not ready.
+   at UITestAutomation.Tests.Fixtures.ManageExpensesTestBase.get_Page() in D:\Frontend Automation\UITestAutomation\UITestAutomation\Tests\Fixtures\ManageExpensesTestBase.cs:line 21
+   at UITestAutomation.Tests.Fixtures.ManageExpensesTestBase.RunTestAsync(String testName, Func`1 testBody) in D:\Frontend Automation\UITestAutomation\UITestAutomation\Tests\Fixtures\ManageExpensesTestBase.cs:line 56
+2026-06-08 10:37:26.262 +05:30 [ERR] Test failed: FilterSearch_SpecialCharacters_DoesNotBreakPage
+System.InvalidOperationException: Timeout 30000ms exceeded.
+Call log:
+  - navigating to "https://account.hsabank.com/#/expense-management/myExpenses", waiting until "domcontentloaded"
+   at UITestAutomation.Tests.Fixtures.SharedBrowserSession.PrepareForTestAsync() in D:\Frontend Automation\UITestAutomation\UITestAutomation\Tests\Fixtures\SharedBrowserSession.cs:line 50
+   at UITestAutomation.Tests.Fixtures.ManageExpensesTestBase.RunTestAsync(String testName, Func`1 testBody) in D:\Frontend Automation\UITestAutomation\UITestAutomation\Tests\Fixtures\ManageExpensesTestBase.cs:line 44
+2026-06-08 10:37:26.270 +05:30 [WRN] Failed to capture screenshot for ExpenseEditModal_ZeroAmountAfterValidEntry_ShowsMinimumValidation
+System.InvalidOperationException: Browser session is not ready.
+   at UITestAutomation.Tests.Fixtures.ManageExpensesTestBase.get_Page() in D:\Frontend Automation\UITestAutomation\UITestAutomation\Tests\Fixtures\ManageExpensesTestBase.cs:line 21
+   at UITestAutomation.Tests.Fixtures.ManageExpensesTestBase.RunTestAsync(String testName, Func`1 testBody) in D:\Frontend Automation\UITestAutomation\UITestAutomation\Tests\Fixtures\ManageExpensesTestBase.cs:line 56
+2026-06-08 10:37:26.271 +05:30 [ERR] Test failed: ExpenseEditModal_ZeroAmountAfterValidEntry_ShowsMinimumValidation
+System.InvalidOperationException: Timeout 30000ms exceeded.
+Call log:
+  - navigating to "https://account.hsabank.com/#/expense-management/myExpenses", waiting until "domcontentloaded"
+   at UITestAutomation.Tests.Fixtures.SharedBrowserSession.PrepareForTestAsync() in D:\Frontend Automation\UITestAutomation\UITestAutomation\Tests\Fixtures\SharedBrowserSession.cs:line 50
+   at UITestAutomation.Tests.Fixtures.ManageExpensesTestBase.RunTestAsync(String testName, Func`1 testBody) in D:\Frontend Automation\UITestAutomation\UITestAutomation\Tests\Fixtures\ManageExpensesTestBase.cs:line 44
+2026-06-08 10:37:26.286 +05:30 [INF] Closing shared browser session.
+2026-06-08 10:37:26.306 +05:30 [INF] HTML test report generated: D:\Frontend Automation\UITestAutomation\UITestAutomation\TestResults\Reports\ManageExpenses-Test-Report.html
+2026-06-08 10:41:24.068 +05:30 [INF] Starting shared browser session for Manage Expenses test suite.
+2026-06-08 10:41:24.843 +05:30 [INF] Loading saved login session from file.
+2026-06-08 10:41:26.122 +05:30 [INF] Browser started with saved session: D:\Frontend Automation\UITestAutomation\UITestAutomation\TestResults\auth\hsabank-session.json
+2026-06-08 10:41:30.653 +05:30 [WRN] Saved session file is no longer valid.
+2026-06-08 10:41:30.653 +05:30 [INF] Trying Chrome automation profile before asking for login...
+2026-06-08 10:41:31.303 +05:30 [INF] Launching Chrome with persistent profile at: D:\Frontend Automation\UITestAutomation\UITestAutomation\TestResults\ChromeAutomationProfile
+2026-06-08 10:41:33.863 +05:30 [WRN] Chrome profile session also expired.
+2026-06-08 10:41:33.865 +05:30 [WRN] >>> LOGIN REQUIRED: Your saved session expired.
+2026-06-08 10:41:33.865 +05:30 [INF] >>> A Chrome window will open on the HSA Bank login page.
+2026-06-08 10:41:33.865 +05:30 [INF] >>> Enter username, password, and OTP in that window.
+2026-06-08 10:41:33.865 +05:30 [INF] >>> Close ALL other Chrome windows if the browser does not appear.
+2026-06-08 10:41:33.866 +05:30 [INF] >>> Waiting up to 10 minutes...
+2026-06-08 10:41:34.663 +05:30 [INF] Opening visible Chrome window for manual login (Headless is always off for login).
+2026-06-08 10:41:34.664 +05:30 [INF] Launching Chrome with persistent profile at: D:\Frontend Automation\UITestAutomation\UITestAutomation\TestResults\ChromeAutomationProfile
+2026-06-08 10:41:53.003 +05:30 [INF] Login detected — left auth page.
+2026-06-08 10:41:53.333 +05:30 [INF] Login session saved to: D:\Frontend Automation\UITestAutomation\UITestAutomation\TestResults\auth\hsabank-session.json
+2026-06-08 10:41:53.861 +05:30 [INF] Login session saved to: D:\Frontend Automation\UITestAutomation\UITestAutomation\TestResults\auth\hsabank-session.json
+2026-06-08 10:41:53.862 +05:30 [INF] Session refreshed and saved. Continuing with tests.
+2026-06-08 10:41:54.152 +05:30 [INF] Running test: ExpenseEditModal_EmptyAmount_ShowsRequiredValidation
+2026-06-08 10:42:02.365 +05:30 [ERR] Test failed: ExpenseEditModal_EmptyAmount_ShowsRequiredValidation
+Microsoft.Playwright.PlaywrightException: Locator expected to be visible
+Error: element(s) not found 
+Call log:
+  - Expect "ToBeVisibleAsync" with timeout 5000ms
+  - waiting for Locator("#expenseEdit-modal").GetByText("eligible amount field is required")
+Aria snapshot:
+- banner:
+  - link "Logo Home":
+    - /url: "#/"
+    - img "Logo"
+    - text: Home
+  - link:
+    - /url: "#/"
+  - text: "0"
+  - button "Advisor Notifications": "1"
+  - link "Logout":
+    - /url: "#"
+- navigation:
+  - link "Summary":
+    - /url: "#/"
+  - link "Transaction Activity":
+    - /url: "#/account-balance"
+  - link "Manage Investments":
+    - /url: "#/investment-account"
+  - link "Manage Expenses":
+    - /url: "#/expense-management/myExpenses"
+  - link "Contributions":
+    - /url: "#/contributions"
+  - link "Contribution Planner":
+    - /url: "#/contribution-planner"
+  - link "Resources":
+    - /url: "#/resources"
+  - link "Settings":
+    - /url: "#/settings"
+  - button "Add Expense/Pay Provider"
+  - button "Upload Receipts"
+  - button "Message Center"
+- main:
+  - heading "Manage Expenses" [level=1]
+  - text: Your benefit account expenses are detailed below. These expenses are your HSA Bank debit card transactions or those you manually added. They're on the unreimbursed list until you reimburse yourself. You can make a payment to a provider, reimburse yourself or save an expense for later.
+  - heading "Available Account Balance" [level=3]
+  - heading "$336.49" [level=2]
+  - button "Add Expense/Pay Provider"
+  - button "Upload Receipts"
+  - button "More Actions"
+  - button "Filters"
+  - text: Source Amount Date of expense Merchant/provider Plan name Status $520.00 Feb 19, 2026 San Jose Vision Therapy HSA Paid $194.05 Jan 22, 2026 San Jose Vision Therapy HSA Paid $111.10 Jan 22, 2026 San Jose Vision Therapy HSA Paid $55.00 Oct 2, 2025 Kaiser Permanente HSA Paid $0.01 Apr 4, 2024 KAISER PHARM 02791 HSA Paid
+  - button "FIRST" [disabled]
+  - button "PREV" [disabled]
+  - text: PAGE
+  - textbox [disabled]: "1"
+  - text: OF 1
+  - button "NEXT" [disabled]
+  - button "LAST" [disabled]
+- contentinfo:
+  - strong: Cash Account
+  - text: HSA Bank® is a division of Webster Bank, N.A., Member FDIC, and serves as bank and custodian for Health Savings Accounts established at HSA Bank. Plan Administrative Services and Benefit Services are administered by Webster Servicing LLC.
+  - strong: Company
+  - list:
+    - listitem:
+      - link "About Us":
+        - /url: https://www.hsabank.com/hsabank/About-Us/About-HSA-Bank
+    - listitem:
+      - link "Webster Bank NA Customer Support":
+        - /url: mailto:askus@hsabank.com
+    - listitem:
+      - link "833-227-7077":
+        - /url: tel:+1-833-227-7077
+  - strong: Legal
+  - list:
+    - listitem:
+      - link "Electronic Signatures (ESIGN) and Online Services Agreement":
+        - /url: https://hsabank.bynder.com/m/43215023c0dcfad7/original/Health-Savings-Account-HSA-Electronic-Signatures-ESIGN-and-Online-Services-Agreement.pdf
+    - listitem:
+      - link "Privacy Policy":
+        - /url: https://hsabank.com/HSABank/About/Security/Privacy-and-Opt-Out-Notice
+    - listitem:
+      - link "Health Savings Account Custodial Agreement":
+        - /url: https://hsabank.bynder.com/m/e4866b5e5c65ba89/original/Health-Savings-Account-Custodial-Agreement.pdf
+  - strong: "* Securities and Investments"
+  - list:
+    - listitem: Not Insured by FDIC or Any Other Government Agency Not Bank Guaranteed Not Bank Deposits or Obligations May Lose Value
+- dialog:
+  - banner:
+    - heading "Create expense" [level=5]
+    - button "Close": ×
+  - group:
+    - text: Merchant/provider
+    - combobox:
+      - searchbox "Search your providers"
+    - text: The name field is required
+  - group:
+    - text: Amount
+    - textbox "Amount": $0.00
+    - text: The eligible amount field must be $0.01 or more.
+  - group:
+    - text: Date of expense
+    - textbox "Date of expense": 05/28/2026
+  - group:
+    - text: Recipient (Manage dependents)
+    - button "Chhavi Goyal"
+  - group: Expense category Medical Dental Vision Pharmacy
+  - group:
+    - button "Select a type"
+  - group:
+    - radiogroup:
+      - radio "Reimburse myself" [checked]
+      - text: Reimburse myself
+      - radio "Pay someone else"
+      - text: Pay someone else
+  - text: "Send payment to: Chhavi Goyal Reimbursement method: Direct deposit Bank account number: ••••••6506 (Update linked bank accounts) Address: 905 Hargis Way Santa Clara, CA 95054"
+  - group:
+    - text: "Receipt Drop your files here or browse Maximum file size: 8 MB Accepted file formats: .jpg, .jpeg, .gif, .png, .pdf, .heic, .heif upload"
+    - button "upload"
+    - text: No files attached
+  - group
+  - group:
+    - text: Comment
+    - textbox "Comment"
+  - button "Cancel"
+  - button "Save Expense"
+  - button "Submit"
+   at Microsoft.Playwright.Core.AssertionsBase.ExpectImplAsync(String expression, FrameExpectOptions expectOptions, Object expected, String message, String title) in /_/src/Playwright/Core/AssertionsBase.cs:line 95
+   at Microsoft.Playwright.Core.AssertionsBase.ExpectImplAsync(String expression, ExpectedTextValue[] expectedText, Object expected, String message, String title, FrameExpectOptions options) in /_/src/Playwright/Core/AssertionsBase.cs:line 69
+   at UITestAutomation.PageObjects.ExpenseManagement.ExpenseEditModalPage.ExpectValidationMessageContainingAsync(String textFragment) in D:\Frontend Automation\UITestAutomation\UITestAutomation\PageObjects\ExpenseManagement\ExpenseEditModalPage.cs:line 219
+   at UITestAutomation.PageObjects.ExpenseManagement.ExpenseEditModalPage.ExpectSaveBlockedAsync(String expectedMessage, Boolean partialMatch) in D:\Frontend Automation\UITestAutomation\UITestAutomation\PageObjects\ExpenseManagement\ExpenseEditModalPage.cs:line 229
+   at UITestAutomation.Tests.EdgeCases.ManageExpensesNegativeInputTests.<ExpenseEditModal_EmptyAmount_ShowsRequiredValidation>b__2_0() in D:\Frontend Automation\UITestAutomation\UITestAutomation\Tests\EdgeCases\ManageExpensesNegativeInputTests.cs:line 46
+   at UITestAutomation.Tests.Fixtures.ManageExpensesTestBase.RunTestAsync(String testName, Func`1 testBody) in D:\Frontend Automation\UITestAutomation\UITestAutomation\Tests\Fixtures\ManageExpensesTestBase.cs:line 48
+2026-06-08 10:42:02.455 +05:30 [INF] Closing expense edit modal.
+2026-06-08 10:42:02.899 +05:30 [INF] Running test: ExpenseEditModal_NonNumericAmount_ShowsValidation
+2026-06-08 10:42:04.036 +05:30 [INF] Closing expense edit modal.
+2026-06-08 10:42:04.466 +05:30 [INF] Running test: ExpenseEditModal_AllFieldsEmpty_ShowsValidationAndKeepsModalOpen
+2026-06-08 10:42:05.657 +05:30 [INF] Closing expense edit modal.
+2026-06-08 10:42:06.114 +05:30 [INF] Running test: FilterSearch_NonMatchingText_ShowsEmptyResultsWithoutError
+2026-06-08 10:42:07.178 +05:30 [INF] Running test: ExpenseEditModal_NegativeAmount_ShowsMinimumValidation
+2026-06-08 10:42:08.312 +05:30 [INF] Closing expense edit modal.
+2026-06-08 10:42:08.766 +05:30 [INF] Running test: ExpenseEditModal_EmptyDate_ShowsRequiredValidation
+2026-06-08 10:42:15.295 +05:30 [ERR] Test failed: ExpenseEditModal_EmptyDate_ShowsRequiredValidation
+Microsoft.Playwright.PlaywrightException: Locator expected to be visible
+Error: element(s) not found 
+Call log:
+  - Expect "ToBeVisibleAsync" with timeout 5000ms
+  - waiting for Locator("#expenseEdit-modal").GetByText("date of expense field is required")
+Aria snapshot:
+- banner:
+  - link "Logo Home":
+    - /url: "#/"
+    - img "Logo"
+    - text: Home
+  - link:
+    - /url: "#/"
+  - text: "0"
+  - button "Advisor Notifications": "1"
+  - link "Logout":
+    - /url: "#"
+- navigation:
+  - link "Summary":
+    - /url: "#/"
+  - link "Transaction Activity":
+    - /url: "#/account-balance"
+  - link "Manage Investments":
+    - /url: "#/investment-account"
+  - link "Manage Expenses":
+    - /url: "#/expense-management/myExpenses"
+  - link "Contributions":
+    - /url: "#/contributions"
+  - link "Contribution Planner":
+    - /url: "#/contribution-planner"
+  - link "Resources":
+    - /url: "#/resources"
+  - link "Settings":
+    - /url: "#/settings"
+  - button "Add Expense/Pay Provider"
+  - button "Upload Receipts"
+  - button "Message Center"
+- main:
+  - heading "Manage Expenses" [level=1]
+  - text: Your benefit account expenses are detailed below. These expenses are your HSA Bank debit card transactions or those you manually added. They're on the unreimbursed list until you reimburse yourself. You can make a payment to a provider, reimburse yourself or save an expense for later.
+  - heading "Available Account Balance" [level=3]
+  - heading "$336.49" [level=2]
+  - button "Add Expense/Pay Provider"
+  - button "Upload Receipts"
+  - button "More Actions"
+  - button "Filters"
+  - text: Source Amount Date of expense Merchant/provider Plan name Status $520.00 Feb 19, 2026 San Jose Vision Therapy HSA Paid $194.05 Jan 22, 2026 San Jose Vision Therapy HSA Paid $111.10 Jan 22, 2026 San Jose Vision Therapy HSA Paid $55.00 Oct 2, 2025 Kaiser Permanente HSA Paid $0.01 Apr 4, 2024 KAISER PHARM 02791 HSA Paid
+  - button "FIRST" [disabled]
+  - button "PREV" [disabled]
+  - text: PAGE
+  - textbox [disabled]: "1"
+  - text: OF 1
+  - button "NEXT" [disabled]
+  - button "LAST" [disabled]
+- contentinfo:
+  - strong: Cash Account
+  - text: HSA Bank® is a division of Webster Bank, N.A., Member FDIC, and serves as bank and custodian for Health Savings Accounts established at HSA Bank. Plan Administrative Services and Benefit Services are administered by Webster Servicing LLC.
+  - strong: Company
+  - list:
+    - listitem:
+      - link "About Us":
+        - /url: https://www.hsabank.com/hsabank/About-Us/About-HSA-Bank
+    - listitem:
+      - link "Webster Bank NA Customer Support":
+        - /url: mailto:askus@hsabank.com
+    - listitem:
+      - link "833-227-7077":
+        - /url: tel:+1-833-227-7077
+  - strong: Legal
+  - list:
+    - listitem:
+      - link "Electronic Signatures (ESIGN) and Online Services Agreement":
+        - /url: https://hsabank.bynder.com/m/43215023c0dcfad7/original/Health-Savings-Account-HSA-Electronic-Signatures-ESIGN-and-Online-Services-Agreement.pdf
+    - listitem:
+      - link "Privacy Policy":
+        - /url: https://hsabank.com/HSABank/About/Security/Privacy-and-Opt-Out-Notice
+    - listitem:
+      - link "Health Savings Account Custodial Agreement":
+        - /url: https://hsabank.bynder.com/m/e4866b5e5c65ba89/original/Health-Savings-Account-Custodial-Agreement.pdf
+  - strong: "* Securities and Investments"
+  - list:
+    - listitem: Not Insured by FDIC or Any Other Government Agency Not Bank Guaranteed Not Bank Deposits or Obligations May Lose Value
+- dialog:
+  - banner:
+    - heading "Create expense" [level=5]
+    - button "Close": ×
+  - group:
+    - text: Merchant/provider
+    - combobox:
+      - searchbox "Search your providers"
+    - text: The name field is required
+  - group:
+    - text: Amount
+    - textbox "Amount": $25.00
+  - group:
+    - text: Date of expense
+    - textbox "Date of expense"
+    - text: The Date Of Service field is required
+  - group:
+    - text: Recipient (Manage dependents)
+    - button "Chhavi Goyal"
+  - group: Expense category Medical Dental Vision Pharmacy
+  - group:
+    - button "Select a type"
+  - group:
+    - text: "Pay from:"
+    - alert: No valid plans found for date of expense and category.
+  - group:
+    - radiogroup:
+      - radio "Reimburse myself" [checked]
+      - text: Reimburse myself
+      - radio "Pay someone else"
+      - text: Pay someone else
+  - text: "Send payment to: Chhavi Goyal Reimbursement method: Direct deposit Bank account number: ••••••6506 (Update linked bank accounts) Address: 905 Hargis Way Santa Clara, CA 95054"
+  - group:
+    - text: "Receipt Drop your files here or browse Maximum file size: 8 MB Accepted file formats: .jpg, .jpeg, .gif, .png, .pdf, .heic, .heif upload"
+    - button "upload"
+    - text: No files attached
+  - group
+  - group:
+    - text: Comment
+    - textbox "Comment"
+  - button "Cancel"
+  - button "Save Expense"
+  - button "Submit"
+   at Microsoft.Playwright.Core.AssertionsBase.ExpectImplAsync(String expression, FrameExpectOptions expectOptions, Object expected, String message, String title) in /_/src/Playwright/Core/AssertionsBase.cs:line 95
+   at Microsoft.Playwright.Core.AssertionsBase.ExpectImplAsync(String expression, ExpectedTextValue[] expectedText, Object expected, String message, String title, FrameExpectOptions options) in /_/src/Playwright/Core/AssertionsBase.cs:line 69
+   at UITestAutomation.PageObjects.ExpenseManagement.ExpenseEditModalPage.ExpectValidationMessageContainingAsync(String textFragment) in D:\Frontend Automation\UITestAutomation\UITestAutomation\PageObjects\ExpenseManagement\ExpenseEditModalPage.cs:line 219
+   at UITestAutomation.PageObjects.ExpenseManagement.ExpenseEditModalPage.ExpectSaveBlockedAsync(String expectedMessage, Boolean partialMatch) in D:\Frontend Automation\UITestAutomation\UITestAutomation\PageObjects\ExpenseManagement\ExpenseEditModalPage.cs:line 229
+   at UITestAutomation.Tests.EdgeCases.ManageExpensesNegativeInputTests.<ExpenseEditModal_EmptyDate_ShowsRequiredValidation>b__4_0() in D:\Frontend Automation\UITestAutomation\UITestAutomation\Tests\EdgeCases\ManageExpensesNegativeInputTests.cs:line 82
+   at UITestAutomation.Tests.Fixtures.ManageExpensesTestBase.RunTestAsync(String testName, Func`1 testBody) in D:\Frontend Automation\UITestAutomation\UITestAutomation\Tests\Fixtures\ManageExpensesTestBase.cs:line 48
+2026-06-08 10:42:15.442 +05:30 [INF] Closing expense edit modal.
+2026-06-08 10:42:15.768 +05:30 [INF] Running test: FilterSearch_SpecialCharacters_DoesNotBreakPage
+2026-06-08 10:42:16.639 +05:30 [INF] Running test: ExpenseEditModal_ZeroAmountAfterValidEntry_ShowsMinimumValidation
+2026-06-08 10:42:23.030 +05:30 [ERR] Test failed: ExpenseEditModal_ZeroAmountAfterValidEntry_ShowsMinimumValidation
+Microsoft.Playwright.PlaywrightException: Locator expected to be visible
+Error: element(s) not found 
+Call log:
+  - Expect "ToBeVisibleAsync" with timeout 5000ms
+  - waiting for Locator("#expenseEdit-modal").GetByText("The eligible amount field must be $0.01 or more.")
+Aria snapshot:
+- banner:
+  - link "Logo Home":
+    - /url: "#/"
+    - img "Logo"
+    - text: Home
+  - link:
+    - /url: "#/"
+  - text: "0"
+  - button "Advisor Notifications": "1"
+  - link "Logout":
+    - /url: "#"
+- navigation:
+  - link "Summary":
+    - /url: "#/"
+  - link "Transaction Activity":
+    - /url: "#/account-balance"
+  - link "Manage Investments":
+    - /url: "#/investment-account"
+  - link "Manage Expenses":
+    - /url: "#/expense-management/myExpenses"
+  - link "Contributions":
+    - /url: "#/contributions"
+  - link "Contribution Planner":
+    - /url: "#/contribution-planner"
+  - link "Resources":
+    - /url: "#/resources"
+  - link "Settings":
+    - /url: "#/settings"
+  - button "Add Expense/Pay Provider"
+  - button "Upload Receipts"
+  - button "Message Center"
+- main:
+  - heading "Manage Expenses" [level=1]
+  - text: Your benefit account expenses are detailed below. These expenses are your HSA Bank debit card transactions or those you manually added. They're on the unreimbursed list until you reimburse yourself. You can make a payment to a provider, reimburse yourself or save an expense for later.
+  - heading "Available Account Balance" [level=3]
+  - heading "$336.49" [level=2]
+  - button "Add Expense/Pay Provider"
+  - button "Upload Receipts"
+  - button "More Actions"
+  - button "Filters"
+  - text: Source Amount Date of expense Merchant/provider Plan name Status $520.00 Feb 19, 2026 San Jose Vision Therapy HSA Paid $194.05 Jan 22, 2026 San Jose Vision Therapy HSA Paid $111.10 Jan 22, 2026 San Jose Vision Therapy HSA Paid $55.00 Oct 2, 2025 Kaiser Permanente HSA Paid $0.01 Apr 4, 2024 KAISER PHARM 02791 HSA Paid
+  - button "FIRST" [disabled]
+  - button "PREV" [disabled]
+  - text: PAGE
+  - textbox [disabled]: "1"
+  - text: OF 1
+  - button "NEXT" [disabled]
+  - button "LAST" [disabled]
+- contentinfo:
+  - strong: Cash Account
+  - text: HSA Bank® is a division of Webster Bank, N.A., Member FDIC, and serves as bank and custodian for Health Savings Accounts established at HSA Bank. Plan Administrative Services and Benefit Services are administered by Webster Servicing LLC.
+  - strong: Company
+  - list:
+    - listitem:
+      - link "About Us":
+        - /url: https://www.hsabank.com/hsabank/About-Us/About-HSA-Bank
+    - listitem:
+      - link "Webster Bank NA Customer Support":
+        - /url: mailto:askus@hsabank.com
+    - listitem:
+      - link "833-227-7077":
+        - /url: tel:+1-833-227-7077
+  - strong: Legal
+  - list:
+    - listitem:
+      - link "Electronic Signatures (ESIGN) and Online Services Agreement":
+        - /url: https://hsabank.bynder.com/m/43215023c0dcfad7/original/Health-Savings-Account-HSA-Electronic-Signatures-ESIGN-and-Online-Services-Agreement.pdf
+    - listitem:
+      - link "Privacy Policy":
+        - /url: https://hsabank.com/HSABank/About/Security/Privacy-and-Opt-Out-Notice
+    - listitem:
+      - link "Health Savings Account Custodial Agreement":
+        - /url: https://hsabank.bynder.com/m/e4866b5e5c65ba89/original/Health-Savings-Account-Custodial-Agreement.pdf
+  - strong: "* Securities and Investments"
+  - list:
+    - listitem: Not Insured by FDIC or Any Other Government Agency Not Bank Guaranteed Not Bank Deposits or Obligations May Lose Value
+- dialog:
+  - banner:
+    - heading "Create expense" [level=5]
+    - button "Close": ×
+  - group:
+    - text: Merchant/provider
+    - combobox:
+      - searchbox "Search your providers"
+    - text: The name field is required
+  - group:
+    - text: Amount
+    - textbox "Amount": $100.00
+  - group:
+    - text: Date of expense
+    - textbox "Date of expense": 05/28/2026
+  - group:
+    - text: Recipient (Manage dependents)
+    - button "Chhavi Goyal"
+  - group: Expense category Medical Dental Vision Pharmacy
+  - group:
+    - button "Select a type"
+  - group:
+    - radiogroup:
+      - radio "Reimburse myself" [checked]
+      - text: Reimburse myself
+      - radio "Pay someone else"
+      - text: Pay someone else
+  - text: "Send payment to: Chhavi Goyal Reimbursement method: Direct deposit Bank account number: ••••••6506 (Update linked bank accounts) Address: 905 Hargis Way Santa Clara, CA 95054"
+  - group:
+    - text: "Receipt Drop your files here or browse Maximum file size: 8 MB Accepted file formats: .jpg, .jpeg, .gif, .png, .pdf, .heic, .heif upload"
+    - button "upload"
+    - text: No files attached
+  - group
+  - group:
+    - text: Comment
+    - textbox "Comment"
+  - button "Cancel"
+  - button "Save Expense"
+  - button "Submit"
+   at Microsoft.Playwright.Core.AssertionsBase.ExpectImplAsync(String expression, FrameExpectOptions expectOptions, Object expected, String message, String title) in /_/src/Playwright/Core/AssertionsBase.cs:line 95
+   at Microsoft.Playwright.Core.AssertionsBase.ExpectImplAsync(String expression, ExpectedTextValue[] expectedText, Object expected, String message, String title, FrameExpectOptions options) in /_/src/Playwright/Core/AssertionsBase.cs:line 69
+   at UITestAutomation.PageObjects.ExpenseManagement.ExpenseEditModalPage.ExpectValidationMessageAsync(String expectedMessage) in D:\Frontend Automation\UITestAutomation\UITestAutomation\PageObjects\ExpenseManagement\ExpenseEditModalPage.cs:line 216
+   at UITestAutomation.PageObjects.ExpenseManagement.ExpenseEditModalPage.ExpectSaveBlockedAsync(String expectedMessage, Boolean partialMatch) in D:\Frontend Automation\UITestAutomation\UITestAutomation\PageObjects\ExpenseManagement\ExpenseEditModalPage.cs:line 233
+   at UITestAutomation.Tests.EdgeCases.ManageExpensesNegativeInputTests.<ExpenseEditModal_ZeroAmountAfterValidEntry_ShowsMinimumValidation>b__6_0() in D:\Frontend Automation\UITestAutomation\UITestAutomation\Tests\EdgeCases\ManageExpensesNegativeInputTests.cs:line 121
+   at UITestAutomation.Tests.Fixtures.ManageExpensesTestBase.RunTestAsync(String testName, Func`1 testBody) in D:\Frontend Automation\UITestAutomation\UITestAutomation\Tests\Fixtures\ManageExpensesTestBase.cs:line 48
+2026-06-08 10:42:23.123 +05:30 [INF] Closing expense edit modal.
+2026-06-08 10:42:23.446 +05:30 [INF] Running test: Pagination_OnSinglePage_AllNavigationDisabled
+2026-06-08 10:42:23.586 +05:30 [INF] Running test: ExpenseEditModal_AmountBelowMinimum_ShowsValidation
+2026-06-08 10:42:24.684 +05:30 [INF] Closing expense edit modal.
+2026-06-08 10:42:25.076 +05:30 [INF] Running test: MoreActionsMenu_ClosesAfterSelection
+2026-06-08 10:42:25.885 +05:30 [INF] Running test: ExpenseEditModal_EmptyMerchant_AllowsSaveAttempt
+2026-06-08 10:42:26.858 +05:30 [INF] Closing expense edit modal.
+2026-06-08 10:42:27.790 +05:30 [INF] Running test: ExpenseEditModal_SelectDentalCategory_UpdatesSelection
+2026-06-08 10:42:28.877 +05:30 [INF] Closing expense edit modal.
+2026-06-08 10:42:29.190 +05:30 [INF] Running test: FullPage_AllViewports_AreFunctional
+2026-06-08 10:42:34.618 +05:30 [INF] Desktop validation completed. Total checks: 54, Passed: 54, Failed: 0
+2026-06-08 10:42:39.189 +05:30 [INF] Mobile validation completed. Total checks: 51, Passed: 51, Failed: 0
+2026-06-08 10:42:39.299 +05:30 [INF] Closing shared browser session.
+2026-06-08 10:42:39.837 +05:30 [INF] HTML test report generated: D:\Frontend Automation\UITestAutomation\UITestAutomation\TestResults\Reports\ManageExpenses-Test-Report.html
+2026-06-08 10:43:20.418 +05:30 [INF] Starting shared browser session for Manage Expenses test suite.
+2026-06-08 10:43:21.114 +05:30 [INF] Loading saved login session from file.
+2026-06-08 10:43:22.250 +05:30 [INF] Browser started with saved session: D:\Frontend Automation\UITestAutomation\UITestAutomation\TestResults\auth\hsabank-session.json
+2026-06-08 10:43:31.119 +05:30 [INF] Shared browser ready on Manage Expenses.
+2026-06-08 10:43:31.665 +05:30 [INF] Running test: ExpenseEditModal_NonNumericAmount_ShowsValidation
+2026-06-08 10:43:35.146 +05:30 [INF] Closing expense edit modal.
+2026-06-08 10:43:35.802 +05:30 [INF] Running test: ExpenseEditModal_AllFieldsEmpty_ShowsValidationAndKeepsModalOpen
+2026-06-08 10:43:38.304 +05:30 [INF] Running test: FilterSearch_NonMatchingText_ShowsEmptyResultsWithoutError
+2026-06-08 10:43:39.559 +05:30 [INF] Running test: ExpenseEditModal_NegativeAmount_ShowsMinimumValidation
+2026-06-08 10:43:41.457 +05:30 [INF] Closing expense edit modal.
+2026-06-08 10:43:41.821 +05:30 [INF] Running test: ExpenseEditModal_EmptyDate_ShowsRequiredValidation
+2026-06-08 10:43:49.174 +05:30 [ERR] Test failed: ExpenseEditModal_EmptyDate_ShowsRequiredValidation
+Microsoft.Playwright.PlaywrightException: Locator expected to be visible
+Error: element(s) not found 
+Call log:
+  - Expect "ToBeVisibleAsync" with timeout 5000ms
+  - waiting for Locator("#expenseEdit-modal").GetByText("The Date Of Service field is required.")
+Aria snapshot:
+- banner:
+  - link "Logo Home":
+    - /url: "#/"
+    - img "Logo"
+    - text: Home
+  - link:
+    - /url: "#/"
+  - text: "0"
+  - button "Advisor Notifications"
+  - link "Logout":
+    - /url: "#"
+- navigation:
+  - link "Summary":
+    - /url: "#/"
+  - link "Transaction Activity":
+    - /url: "#/account-balance"
+  - link "Manage Investments":
+    - /url: "#/investment-account"
+  - link "Manage Expenses":
+    - /url: "#/expense-management/myExpenses"
+  - link "Contributions":
+    - /url: "#/contributions"
+  - link "Contribution Planner":
+    - /url: "#/contribution-planner"
+  - link "Resources":
+    - /url: "#/resources"
+  - link "Settings":
+    - /url: "#/settings"
+  - button "Add Expense/Pay Provider"
+  - button "Message Center"
+- main:
+  - heading "Manage Expenses" [level=1]
+  - text: Your benefit account expenses are detailed below. These expenses are your HSA Bank debit card transactions or those you manually added. They're on the unreimbursed list until you reimburse yourself. You can make a payment to a provider, reimburse yourself or save an expense for later.
+  - heading "Available Account Balance" [level=3]
+  - heading "$336.49" [level=2]
+  - button "Add Expense/Pay Provider"
+  - button "Upload Receipts"
+  - button "More Actions"
+  - button "Filters"
+  - text: Source Amount Date of expense Merchant/provider Plan name Status $520.00 Feb 19, 2026 San Jose Vision Therapy HSA Paid $194.05 Jan 22, 2026 San Jose Vision Therapy HSA Paid $111.10 Jan 22, 2026 San Jose Vision Therapy HSA Paid $55.00 Oct 2, 2025 Kaiser Permanente HSA Paid $0.01 Apr 4, 2024 KAISER PHARM 02791 HSA Paid
+  - button "FIRST" [disabled]
+  - button "PREV" [disabled]
+  - text: PAGE
+  - textbox [disabled]: "1"
+  - text: OF 1
+  - button "NEXT" [disabled]
+  - button "LAST" [disabled]
+- contentinfo:
+  - strong: Cash Account
+  - text: HSA Bank® is a division of Webster Bank, N.A., Member FDIC, and serves as bank and custodian for Health Savings Accounts established at HSA Bank. Plan Administrative Services and Benefit Services are administered by Webster Servicing LLC.
+  - strong: Company
+  - list:
+    - listitem:
+      - link "About Us":
+        - /url: https://www.hsabank.com/hsabank/About-Us/About-HSA-Bank
+    - listitem:
+      - link "Webster Bank NA Customer Support":
+        - /url: mailto:askus@hsabank.com
+    - listitem:
+      - link "833-227-7077":
+        - /url: tel:+1-833-227-7077
+  - strong: Legal
+  - list:
+    - listitem:
+      - link "Electronic Signatures (ESIGN) and Online Services Agreement":
+        - /url: https://hsabank.bynder.com/m/43215023c0dcfad7/original/Health-Savings-Account-HSA-Electronic-Signatures-ESIGN-and-Online-Services-Agreement.pdf
+    - listitem:
+      - link "Privacy Policy":
+        - /url: https://hsabank.com/HSABank/About/Security/Privacy-and-Opt-Out-Notice
+    - listitem:
+      - link "Health Savings Account Custodial Agreement":
+        - /url: https://hsabank.bynder.com/m/e4866b5e5c65ba89/original/Health-Savings-Account-Custodial-Agreement.pdf
+  - strong: "* Securities and Investments"
+  - list:
+    - listitem: Not Insured by FDIC or Any Other Government Agency Not Bank Guaranteed Not Bank Deposits or Obligations May Lose Value
+- iframe
+- dialog:
+  - banner:
+    - heading "Create expense" [level=5]
+    - button "Close": ×
+  - group:
+    - text: Merchant/provider
+    - combobox:
+      - searchbox "Search your providers"
+    - text: The name field is required
+  - group:
+    - text: Amount
+    - textbox "Amount": $25.00
+  - group:
+    - text: Date of expense
+    - textbox "Date of expense"
+    - text: The Date Of Service field is required
+  - group:
+    - text: Recipient (Manage dependents)
+    - button "Chhavi Goyal"
+  - group: Expense category Medical Dental Vision Pharmacy
+  - group:
+    - button "Select a type"
+  - group:
+    - text: "Pay from:"
+    - alert: No valid plans found for date of expense and category.
+  - group:
+    - radiogroup:
+      - radio "Reimburse myself" [checked]
+      - text: Reimburse myself
+      - radio "Pay someone else"
+      - text: Pay someone else
+  - text: "Send payment to: Chhavi Goyal Reimbursement method: Direct deposit Bank account number: ••••••6506 (Update linked bank accounts) Address: 905 Hargis Way Santa Clara, CA 95054"
+  - group:
+    - text: "Receipt Drop your files here or browse Maximum file size: 8 MB Accepted file formats: .jpg, .jpeg, .gif, .png, .pdf, .heic, .heif upload"
+    - button "upload"
+    - text: No files attached
+  - group
+  - group:
+    - text: Comment
+    - textbox "Comment"
+  - button "Cancel"
+  - button "Save Expense"
+  - button "Submit"
+   at Microsoft.Playwright.Core.AssertionsBase.ExpectImplAsync(String expression, FrameExpectOptions expectOptions, Object expected, String message, String title) in /_/src/Playwright/Core/AssertionsBase.cs:line 95
+   at Microsoft.Playwright.Core.AssertionsBase.ExpectImplAsync(String expression, ExpectedTextValue[] expectedText, Object expected, String message, String title, FrameExpectOptions options) in /_/src/Playwright/Core/AssertionsBase.cs:line 69
+   at UITestAutomation.PageObjects.ExpenseManagement.ExpenseEditModalPage.ExpectValidationMessageAsync(String expectedMessage) in D:\Frontend Automation\UITestAutomation\UITestAutomation\PageObjects\ExpenseManagement\ExpenseEditModalPage.cs:line 223
+   at UITestAutomation.PageObjects.ExpenseManagement.ExpenseEditModalPage.ExpectSaveBlockedAsync(String expectedMessage, Boolean partialMatch) in D:\Frontend Automation\UITestAutomation\UITestAutomation\PageObjects\ExpenseManagement\ExpenseEditModalPage.cs:line 240
+   at UITestAutomation.Tests.EdgeCases.ManageExpensesNegativeInputTests.<ExpenseEditModal_EmptyDate_ShowsRequiredValidation>b__4_0() in D:\Frontend Automation\UITestAutomation\UITestAutomation\Tests\EdgeCases\ManageExpensesNegativeInputTests.cs:line 82
+   at UITestAutomation.Tests.Fixtures.ManageExpensesTestBase.RunTestAsync(String testName, Func`1 testBody) in D:\Frontend Automation\UITestAutomation\UITestAutomation\Tests\Fixtures\ManageExpensesTestBase.cs:line 48
+2026-06-08 10:43:49.400 +05:30 [INF] Closing expense edit modal.
+2026-06-08 10:43:49.803 +05:30 [INF] Running test: FilterSearch_SpecialCharacters_DoesNotBreakPage
+2026-06-08 10:43:50.977 +05:30 [INF] Running test: ExpenseEditModal_ZeroAmountAfterValidEntry_ShowsMinimumValidation
+2026-06-08 10:44:08.156 +05:30 [ERR] Test failed: ExpenseEditModal_ZeroAmountAfterValidEntry_ShowsMinimumValidation
+System.TimeoutException: Timeout 15000ms exceeded.
+Call log:
+  - waiting for Locator("#expenseEdit-modal").Locator("#amount")
+   at Microsoft.Playwright.Transport.Connection.InnerSendMessageToServerAsync[T](ChannelOwner object, String method, Dictionary`2 dictionary, Boolean keepNulls) in /_/src/Playwright/Transport/Connection.cs:line 201
+   at Microsoft.Playwright.Transport.Connection.WrapApiCallAsync[T](Func`1 action, Boolean isInternal, String title) in /_/src/Playwright/Transport/Connection.cs:line 505
+   at UITestAutomation.PageObjects.ExpenseManagement.ExpenseEditModalPage.FillExpenseFormAsync(ExpenseFormData data) in D:\Frontend Automation\UITestAutomation\UITestAutomation\PageObjects\ExpenseManagement\ExpenseEditModalPage.cs:line 127
+   at UITestAutomation.Tests.EdgeCases.ManageExpensesNegativeInputTests.<ExpenseEditModal_ZeroAmountAfterValidEntry_ShowsMinimumValidation>b__6_0() in D:\Frontend Automation\UITestAutomation\UITestAutomation\Tests\EdgeCases\ManageExpensesNegativeInputTests.cs:line 111
+   at UITestAutomation.Tests.Fixtures.ManageExpensesTestBase.RunTestAsync(String testName, Func`1 testBody) in D:\Frontend Automation\UITestAutomation\UITestAutomation\Tests\Fixtures\ManageExpensesTestBase.cs:line 48
+2026-06-08 10:44:08.237 +05:30 [INF] Running test: ExpenseEditModal_EmptyAmount_ShowsMinimumValidation
+2026-06-08 10:44:10.259 +05:30 [INF] Closing expense edit modal.
+2026-06-08 10:44:10.692 +05:30 [INF] Running test: Pagination_OnSinglePage_AllNavigationDisabled
+2026-06-08 10:44:10.900 +05:30 [INF] Running test: ExpenseEditModal_AmountBelowMinimum_ShowsValidation
+2026-06-08 10:44:12.420 +05:30 [INF] Closing expense edit modal.
+2026-06-08 10:44:12.753 +05:30 [INF] Running test: MoreActionsMenu_ClosesAfterSelection
+2026-06-08 10:44:14.034 +05:30 [INF] Running test: ExpenseEditModal_EmptyMerchant_AllowsSaveAttempt
+2026-06-08 10:44:15.705 +05:30 [INF] Closing expense edit modal.
+2026-06-08 10:44:16.095 +05:30 [INF] Running test: ExpenseEditModal_SelectDentalCategory_UpdatesSelection
+2026-06-08 10:44:17.678 +05:30 [INF] Closing expense edit modal.
+2026-06-08 10:44:18.038 +05:30 [INF] Running test: FullPage_AllViewports_AreFunctional
+2026-06-08 10:44:23.695 +05:30 [INF] Desktop validation completed. Total checks: 54, Passed: 54, Failed: 0
+2026-06-08 10:44:28.117 +05:30 [INF] Mobile validation completed. Total checks: 51, Passed: 51, Failed: 0
+2026-06-08 10:44:28.228 +05:30 [INF] Closing shared browser session.
+2026-06-08 10:44:28.825 +05:30 [INF] HTML test report generated: D:\Frontend Automation\UITestAutomation\UITestAutomation\TestResults\Reports\ManageExpenses-Test-Report.html
+2026-06-08 10:45:01.756 +05:30 [INF] Starting shared browser session for Manage Expenses test suite.
+2026-06-08 10:45:03.055 +05:30 [INF] Loading saved login session from file.
+2026-06-08 10:45:05.224 +05:30 [INF] Browser started with saved session: D:\Frontend Automation\UITestAutomation\UITestAutomation\TestResults\auth\hsabank-session.json
+2026-06-08 10:45:09.475 +05:30 [INF] Shared browser ready on Manage Expenses.
+2026-06-08 10:45:09.639 +05:30 [INF] Running test: ExpenseEditModal_NonNumericAmount_ShowsValidation
+2026-06-08 10:45:12.148 +05:30 [INF] Closing expense edit modal.
+2026-06-08 10:45:12.501 +05:30 [INF] Running test: ExpenseEditModal_AllFieldsEmpty_ShowsValidationAndKeepsModalOpen
+2026-06-08 10:45:14.850 +05:30 [INF] Closing expense edit modal.
+2026-06-08 10:45:15.139 +05:30 [INF] Running test: FilterSearch_NonMatchingText_ShowsEmptyResultsWithoutError
+2026-06-08 10:45:16.053 +05:30 [INF] Running test: ExpenseEditModal_NegativeAmount_ShowsMinimumValidation
+2026-06-08 10:45:17.288 +05:30 [INF] Closing expense edit modal.
+2026-06-08 10:45:17.560 +05:30 [INF] Running test: ExpenseEditModal_EmptyDate_ShowsRequiredValidation
+2026-06-08 10:45:18.897 +05:30 [INF] Closing expense edit modal.
+2026-06-08 10:45:19.169 +05:30 [INF] Running test: FilterSearch_SpecialCharacters_DoesNotBreakPage
+2026-06-08 10:45:20.175 +05:30 [INF] Running test: ExpenseEditModal_ZeroAmountAfterValidEntry_ShowsMinimumValidation
+2026-06-08 10:45:21.396 +05:30 [INF] Closing expense edit modal.
+2026-06-08 10:45:21.661 +05:30 [INF] Running test: ExpenseEditModal_EmptyAmount_ShowsMinimumValidation
+2026-06-08 10:45:22.814 +05:30 [INF] Closing expense edit modal.
+2026-06-08 10:45:23.192 +05:30 [INF] Running test: Pagination_OnSinglePage_AllNavigationDisabled
+2026-06-08 10:45:23.382 +05:30 [INF] Running test: ExpenseEditModal_AmountBelowMinimum_ShowsValidation
+2026-06-08 10:45:24.308 +05:30 [INF] Closing expense edit modal.
+2026-06-08 10:45:24.577 +05:30 [INF] Running test: MoreActionsMenu_ClosesAfterSelection
+2026-06-08 10:45:25.397 +05:30 [INF] Running test: ExpenseEditModal_EmptyMerchant_AllowsSaveAttempt
+2026-06-08 10:45:26.653 +05:30 [INF] Closing expense edit modal.
+2026-06-08 10:45:28.131 +05:30 [INF] Running test: ExpenseEditModal_SelectDentalCategory_UpdatesSelection
+2026-06-08 10:45:29.488 +05:30 [INF] Closing expense edit modal.
+2026-06-08 10:45:29.772 +05:30 [INF] Running test: FullPage_AllViewports_AreFunctional
+2026-06-08 10:45:36.170 +05:30 [INF] Desktop validation completed. Total checks: 54, Passed: 54, Failed: 0
+2026-06-08 10:45:42.174 +05:30 [INF] Mobile validation completed. Total checks: 51, Passed: 51, Failed: 0
+2026-06-08 10:45:42.354 +05:30 [INF] Closing shared browser session.
+2026-06-08 10:45:42.860 +05:30 [INF] HTML test report generated: D:\Frontend Automation\UITestAutomation\UITestAutomation\TestResults\Reports\ManageExpenses-Test-Report.html
+2026-06-08 16:12:46.082 +05:30 [INF] Removed old session file for fresh login.
+2026-06-08 16:12:48.100 +05:30 [INF] Opening visible Chrome window for manual login (Headless is always off for login).
+2026-06-08 16:12:48.103 +05:30 [INF] Launching Chrome with persistent profile at: D:\Frontend Automation\UITestAutomation\UITestAutomation\TestResults\ChromeAutomationProfile
+2026-06-08 16:12:48.869 +05:30 [INF] Fresh browser initialized for manual login: Manual_LoginOnce_SaveSessionToProfile
+2026-06-08 16:12:48.870 +05:30 [INF] Session will be saved to: D:\Frontend Automation\UITestAutomation\UITestAutomation\TestResults\auth\hsabank-session.json
+2026-06-08 16:12:48.871 +05:30 [INF] Opening login page: https://account.hsabank.com/#/auth/login?partner=15
+2026-06-08 16:12:50.114 +05:30 [INF] >>> ACTION REQUIRED: A Chrome window should open on the HSA Bank login page.
+2026-06-08 16:12:50.114 +05:30 [INF] >>> Enter username, password, and OTP in that window (not in the terminal).
+2026-06-08 16:12:50.115 +05:30 [INF] >>> If you do not see Chrome, close ALL other Chrome windows and run this test again.
+2026-06-08 16:12:50.115 +05:30 [WRN] >>> LOGIN REQUIRED: Your saved session expired.
+2026-06-08 16:12:50.115 +05:30 [INF] >>> A Chrome window will open on the HSA Bank login page.
+2026-06-08 16:12:50.115 +05:30 [INF] >>> Enter username, password, and OTP in that window.
+2026-06-08 16:12:50.115 +05:30 [INF] >>> Close ALL other Chrome windows if the browser does not appear.
+2026-06-08 16:12:50.116 +05:30 [INF] >>> Waiting up to 10 minutes...
+2026-06-08 16:13:08.167 +05:30 [INF] Login detected — left auth page.
+2026-06-08 16:13:08.457 +05:30 [INF] Login session saved to: D:\Frontend Automation\UITestAutomation\UITestAutomation\TestResults\auth\hsabank-session.json
+2026-06-08 16:13:08.459 +05:30 [INF] Login session file saved. Current URL: https://account.hsabank.com/#/
+2026-06-08 16:13:08.635 +05:30 [INF] Manage Expenses verified. Setup complete.
+2026-06-08 16:13:08.855 +05:30 [INF] Login session saved to: D:\Frontend Automation\UITestAutomation\UITestAutomation\TestResults\auth\hsabank-session.json
+2026-06-08 16:13:08.855 +05:30 [INF] DONE — Run SavedSession_OpensManageExpensesDirectly to verify, then run all other tests.
+2026-06-08 16:13:09.379 +05:30 [INF] Starting shared browser session for Manage Expenses test suite.
+2026-06-08 16:13:09.916 +05:30 [INF] Loading saved login session from file.
+2026-06-08 16:13:10.887 +05:30 [INF] Browser started with saved session: D:\Frontend Automation\UITestAutomation\UITestAutomation\TestResults\auth\hsabank-session.json
+2026-06-08 16:13:17.372 +05:30 [INF] Shared browser ready on Manage Expenses.
+2026-06-08 16:13:17.436 +05:30 [INF] Running test: ExpenseEditModal_NonNumericAmount_ShowsValidation
+2026-06-08 16:13:20.865 +05:30 [INF] Closing expense edit modal.
+2026-06-08 16:13:21.157 +05:30 [INF] Running test: ExpenseEditModal_AllFieldsEmpty_ShowsValidationAndKeepsModalOpen
+2026-06-08 16:13:22.167 +05:30 [INF] Closing expense edit modal.
+2026-06-08 16:13:22.460 +05:30 [INF] Running test: FilterSearch_NonMatchingText_ShowsEmptyResultsWithoutError
+2026-06-08 16:13:23.317 +05:30 [INF] Running test: ExpenseEditModal_NegativeAmount_ShowsMinimumValidation
+2026-06-08 16:13:24.394 +05:30 [INF] Closing expense edit modal.
+2026-06-08 16:13:24.692 +05:30 [INF] Running test: ExpenseEditModal_EmptyDate_ShowsRequiredValidation
+2026-06-08 16:13:25.783 +05:30 [INF] Closing expense edit modal.
+2026-06-08 16:13:26.046 +05:30 [INF] Running test: FilterSearch_SpecialCharacters_DoesNotBreakPage
+2026-06-08 16:13:26.918 +05:30 [INF] Running test: ExpenseEditModal_ZeroAmountAfterValidEntry_ShowsMinimumValidation
+2026-06-08 16:13:28.106 +05:30 [INF] Closing expense edit modal.
+2026-06-08 16:13:28.393 +05:30 [INF] Running test: ExpenseEditModal_EmptyAmount_ShowsMinimumValidation
+2026-06-08 16:13:29.542 +05:30 [INF] Closing expense edit modal.
+2026-06-08 16:13:29.836 +05:30 [INF] Running test: Pagination_OnSinglePage_AllNavigationDisabled
+2026-06-08 16:13:29.970 +05:30 [INF] Running test: ExpenseEditModal_AmountBelowMinimum_ShowsValidation
+2026-06-08 16:13:30.971 +05:30 [INF] Closing expense edit modal.
+2026-06-08 16:13:31.449 +05:30 [INF] Running test: MoreActionsMenu_ClosesAfterSelection
+2026-06-08 16:13:32.320 +05:30 [INF] Running test: ExpenseEditModal_EmptyMerchant_AllowsSaveAttempt
+2026-06-08 16:13:34.309 +05:30 [INF] Closing expense edit modal.
+2026-06-08 16:13:34.573 +05:30 [INF] Running test: ExpenseEditModal_SelectDentalCategory_UpdatesSelection
+2026-06-08 16:13:35.521 +05:30 [INF] Closing expense edit modal.
+2026-06-08 16:13:35.808 +05:30 [INF] Running test: FullPage_AllViewports_AreFunctional
+2026-06-08 16:13:42.229 +05:30 [INF] Desktop validation completed. Total checks: 54, Passed: 54, Failed: 0
+2026-06-08 16:13:47.872 +05:30 [INF] Mobile validation completed. Total checks: 51, Passed: 51, Failed: 0
+2026-06-08 16:13:48.107 +05:30 [INF] Closing shared browser session.
+2026-06-08 16:13:48.605 +05:30 [INF] HTML test report generated: D:\Frontend Automation\UITestAutomation\UITestAutomation\TestResults\Reports\ManageExpenses-Test-Report.html
+2026-06-08 22:15:36.540 +05:30 [INF] Starting shared browser session for Manage Expenses test suite.
+2026-06-08 22:15:39.453 +05:30 [INF] Loading saved login session from file.
+2026-06-08 22:15:40.788 +05:30 [INF] Browser started with saved session: D:\Frontend Automation\UITestAutomation\UITestAutomation\TestResults\auth\hsabank-session.json
+2026-06-08 22:15:53.778 +05:30 [WRN] Saved session file is no longer valid.
+2026-06-08 22:15:53.778 +05:30 [INF] Trying Chrome automation profile before asking for login...
+2026-06-08 22:15:54.308 +05:30 [INF] Launching Chrome with persistent profile at: D:\Frontend Automation\UITestAutomation\UITestAutomation\TestResults\ChromeAutomationProfile
+2026-06-08 22:15:57.362 +05:30 [WRN] Chrome profile session also expired.
+2026-06-08 22:15:57.363 +05:30 [WRN] >>> LOGIN REQUIRED: Your saved session expired.
+2026-06-08 22:15:57.364 +05:30 [INF] >>> A Chrome window will open on the HSA Bank login page.
+2026-06-08 22:15:57.364 +05:30 [INF] >>> Enter username, password, and OTP in that window.
+2026-06-08 22:15:57.364 +05:30 [INF] >>> Close ALL other Chrome windows if the browser does not appear.
+2026-06-08 22:15:57.364 +05:30 [INF] >>> Waiting up to 10 minutes...
+2026-06-08 22:15:57.950 +05:30 [INF] Opening visible Chrome window for manual login (Headless is always off for login).
+2026-06-08 22:15:57.951 +05:30 [INF] Launching Chrome with persistent profile at: D:\Frontend Automation\UITestAutomation\UITestAutomation\TestResults\ChromeAutomationProfile
+2026-06-08 22:16:18.787 +05:30 [INF] Login detected — left auth page.
+2026-06-08 22:16:19.058 +05:30 [INF] Login session saved to: D:\Frontend Automation\UITestAutomation\UITestAutomation\TestResults\auth\hsabank-session.json
+2026-06-08 22:16:19.362 +05:30 [INF] Login session saved to: D:\Frontend Automation\UITestAutomation\UITestAutomation\TestResults\auth\hsabank-session.json
+2026-06-08 22:16:19.364 +05:30 [INF] Session refreshed and saved. Continuing with tests.
+2026-06-08 22:16:19.512 +05:30 [INF] Running test: ExpenseEditModal_NonNumericAmount_ShowsValidation
+2026-06-08 22:16:20.704 +05:30 [INF] Closing expense edit modal.
+2026-06-08 22:16:21.018 +05:30 [INF] Running test: ExpenseEditModal_AllFieldsEmpty_ShowsValidationAndKeepsModalOpen
+2026-06-08 22:16:21.847 +05:30 [INF] Closing expense edit modal.
+2026-06-08 22:16:22.186 +05:30 [INF] Running test: FilterSearch_NonMatchingText_ShowsEmptyResultsWithoutError
+2026-06-08 22:16:22.985 +05:30 [INF] Running test: ExpenseEditModal_NegativeAmount_ShowsMinimumValidation
+2026-06-08 22:16:23.884 +05:30 [INF] Closing expense edit modal.
+2026-06-08 22:16:24.240 +05:30 [INF] Running test: ExpenseEditModal_EmptyDate_ShowsRequiredValidation
+2026-06-08 22:16:25.248 +05:30 [INF] Closing expense edit modal.
+2026-06-08 22:16:25.515 +05:30 [INF] Running test: FilterSearch_SpecialCharacters_DoesNotBreakPage
+2026-06-08 22:16:26.308 +05:30 [INF] Running test: ExpenseEditModal_ZeroAmountAfterValidEntry_ShowsMinimumValidation
+2026-06-08 22:16:27.289 +05:30 [INF] Closing expense edit modal.
+2026-06-08 22:16:27.522 +05:30 [INF] Running test: ExpenseEditModal_EmptyAmount_ShowsMinimumValidation
+2026-06-08 22:16:28.477 +05:30 [INF] Closing expense edit modal.
+2026-06-08 22:16:28.830 +05:30 [INF] Running test: Pagination_OnSinglePage_AllNavigationDisabled
+2026-06-08 22:16:29.042 +05:30 [INF] Running test: ExpenseEditModal_AmountBelowMinimum_ShowsValidation
+2026-06-08 22:16:29.840 +05:30 [INF] Closing expense edit modal.
+2026-06-08 22:16:30.101 +05:30 [INF] Running test: MoreActionsMenu_ClosesAfterSelection
+2026-06-08 22:16:30.812 +05:30 [INF] Running test: ExpenseEditModal_EmptyMerchant_AllowsSaveAttempt
+2026-06-08 22:16:31.620 +05:30 [INF] Closing expense edit modal.
+2026-06-08 22:16:31.891 +05:30 [INF] Running test: ExpenseEditModal_SelectDentalCategory_UpdatesSelection
+2026-06-08 22:16:32.715 +05:30 [INF] Closing expense edit modal.
+2026-06-08 22:16:34.196 +05:30 [INF] Running test: FullPage_AllViewports_AreFunctional
+2026-06-08 22:16:39.660 +05:30 [INF] Desktop validation completed. Total checks: 54, Passed: 54, Failed: 0
+2026-06-08 22:16:43.678 +05:30 [INF] Mobile validation completed. Total checks: 51, Passed: 51, Failed: 0
+2026-06-08 22:16:43.797 +05:30 [INF] Closing shared browser session.
+2026-06-08 22:16:44.280 +05:30 [INF] HTML test report generated: D:\Frontend Automation\UITestAutomation\UITestAutomation\TestResults\Reports\ManageExpenses-Test-Report.html
+2026-06-08 22:16:44.289 +05:30 [INF] Removed old session file for fresh login.
+2026-06-08 22:16:45.192 +05:30 [INF] Opening visible Chrome window for manual login (Headless is always off for login).
+2026-06-08 22:16:45.192 +05:30 [INF] Launching Chrome with persistent profile at: D:\Frontend Automation\UITestAutomation\UITestAutomation\TestResults\ChromeAutomationProfile
+2026-06-08 22:16:45.968 +05:30 [INF] Fresh browser initialized for manual login: Manual_LoginOnce_SaveSessionToProfile
+2026-06-08 22:16:45.971 +05:30 [INF] Session will be saved to: D:\Frontend Automation\UITestAutomation\UITestAutomation\TestResults\auth\hsabank-session.json
+2026-06-08 22:16:45.974 +05:30 [INF] Opening login page: https://account.hsabank.com/#/auth/login?partner=15
+2026-06-08 22:16:47.219 +05:30 [INF] >>> ACTION REQUIRED: A Chrome window should open on the HSA Bank login page.
+2026-06-08 22:16:47.219 +05:30 [INF] >>> Enter username, password, and OTP in that window (not in the terminal).
+2026-06-08 22:16:47.219 +05:30 [INF] >>> If you do not see Chrome, close ALL other Chrome windows and run this test again.
+2026-06-08 22:16:47.219 +05:30 [WRN] >>> LOGIN REQUIRED: Your saved session expired.
+2026-06-08 22:16:47.220 +05:30 [INF] >>> A Chrome window will open on the HSA Bank login page.
+2026-06-08 22:16:47.220 +05:30 [INF] >>> Enter username, password, and OTP in that window.
+2026-06-08 22:16:47.220 +05:30 [INF] >>> Close ALL other Chrome windows if the browser does not appear.
+2026-06-08 22:16:47.220 +05:30 [INF] >>> Waiting up to 10 minutes...
+2026-06-08 22:16:49.229 +05:30 [INF] Login detected — left auth page.
+2026-06-08 22:16:49.258 +05:30 [INF] Login session saved to: D:\Frontend Automation\UITestAutomation\UITestAutomation\TestResults\auth\hsabank-session.json
+2026-06-08 22:16:49.259 +05:30 [INF] Login session file saved. Current URL: https://account.hsabank.com/#/
+2026-06-08 22:17:19.366 +05:30 [WRN] Manage Expenses navigation failed, but session file was saved. Other tests may still work.
+System.TimeoutException: Timeout 30000ms exceeded.
+Call log:
+  - waiting for GetByRole(AriaRole.Heading, new() { Name = "Manage Expenses", Level = 1 }) to be visible
+    - waiting for" https://account.hsabank.com/" navigation to finish...
+    - navigated to "https://account.hsabank.com/#/auth/login"
+   at Microsoft.Playwright.Transport.Connection.InnerSendMessageToServerAsync[T](ChannelOwner object, String method, Dictionary`2 dictionary, Boolean keepNulls) in /_/src/Playwright/Transport/Connection.cs:line 201
+   at Microsoft.Playwright.Transport.Connection.WrapApiCallAsync[T](Func`1 action, Boolean isInternal, String title) in /_/src/Playwright/Transport/Connection.cs:line 505
+   at UITestAutomation.Infrastructure.Helpers.PageNavigationHelper.GotoManageExpensesAsync(IPage page, String manageExpensesUrl, Int32 timeoutMs) in D:\Frontend Automation\UITestAutomation\UITestAutomation\Infrastructure\Helpers\PageNavigationHelper.cs:line 34
+   at UITestAutomation.Tests.Setup.BrowserSessionSetupTest.Manual_LoginOnce_SaveSessionToProfile() in D:\Frontend Automation\UITestAutomation\UITestAutomation\Tests\Setup\BrowserSessionSetupTest.cs:line 55
+2026-06-08 22:17:19.556 +05:30 [INF] Login session saved to: D:\Frontend Automation\UITestAutomation\UITestAutomation\TestResults\auth\hsabank-session.json
+2026-06-08 22:17:19.557 +05:30 [INF] DONE — Run SavedSession_OpensManageExpensesDirectly to verify, then run all other tests.
+2026-06-08 22:18:02.142 +05:30 [INF] Removed old session file for fresh login.
+2026-06-08 22:18:02.698 +05:30 [INF] Opening visible Chrome window for manual login (Headless is always off for login).
+2026-06-08 22:18:02.700 +05:30 [INF] Launching Chrome with persistent profile at: D:\Frontend Automation\UITestAutomation\UITestAutomation\TestResults\ChromeAutomationProfile
+2026-06-08 22:18:03.388 +05:30 [INF] Fresh browser initialized for manual login: Manual_LoginOnce_SaveSessionToProfile
+2026-06-08 22:18:03.389 +05:30 [INF] Session will be saved to: D:\Frontend Automation\UITestAutomation\UITestAutomation\TestResults\auth\hsabank-session.json
+2026-06-08 22:18:03.390 +05:30 [INF] Opening login page: https://account.hsabank.com/#/auth/login?partner=15
+2026-06-08 22:18:04.335 +05:30 [INF] >>> ACTION REQUIRED: A Chrome window should open on the HSA Bank login page.
+2026-06-08 22:18:04.336 +05:30 [INF] >>> Enter username, password, and OTP in that window (not in the terminal).
+2026-06-08 22:18:04.336 +05:30 [INF] >>> If you do not see Chrome, close ALL other Chrome windows and run this test again.
+2026-06-08 22:18:04.337 +05:30 [WRN] >>> LOGIN REQUIRED: Your saved session expired.
+2026-06-08 22:18:04.337 +05:30 [INF] >>> A Chrome window will open on the HSA Bank login page.
+2026-06-08 22:18:04.337 +05:30 [INF] >>> Enter username, password, and OTP in that window.
+2026-06-08 22:18:04.337 +05:30 [INF] >>> Close ALL other Chrome windows if the browser does not appear.
+2026-06-08 22:18:04.338 +05:30 [INF] >>> Waiting up to 10 minutes...
+2026-06-08 22:18:22.396 +05:30 [INF] Login detected — left auth page.
+2026-06-08 22:18:22.648 +05:30 [INF] Login session saved to: D:\Frontend Automation\UITestAutomation\UITestAutomation\TestResults\auth\hsabank-session.json
+2026-06-08 22:18:22.649 +05:30 [INF] Login session file saved. Current URL: https://account.hsabank.com/#/
+2026-06-08 22:18:22.789 +05:30 [INF] Manage Expenses verified. Setup complete.
+2026-06-08 22:18:22.957 +05:30 [INF] Login session saved to: D:\Frontend Automation\UITestAutomation\UITestAutomation\TestResults\auth\hsabank-session.json
+2026-06-08 22:18:22.957 +05:30 [INF] DONE — Run SavedSession_OpensManageExpensesDirectly to verify, then run all other tests.
+2026-06-08 22:18:23.386 +05:30 [INF] Starting shared browser session for Manage Expenses test suite.
+2026-06-08 22:18:24.015 +05:30 [INF] Loading saved login session from file.
+2026-06-08 22:18:25.134 +05:30 [INF] Browser started with saved session: D:\Frontend Automation\UITestAutomation\UITestAutomation\TestResults\auth\hsabank-session.json
+2026-06-08 22:18:36.992 +05:30 [INF] Shared browser ready on Manage Expenses.
+2026-06-08 22:18:37.044 +05:30 [INF] Running test: ExpenseEditModal_NonNumericAmount_ShowsValidation
+2026-06-08 22:18:39.088 +05:30 [INF] Closing expense edit modal.
+2026-06-08 22:18:39.467 +05:30 [INF] Running test: ExpenseEditModal_AllFieldsEmpty_ShowsValidationAndKeepsModalOpen
+2026-06-08 22:18:40.861 +05:30 [INF] Closing expense edit modal.
+2026-06-08 22:18:41.287 +05:30 [INF] Running test: FilterSearch_NonMatchingText_ShowsEmptyResultsWithoutError
+2026-06-08 22:18:42.183 +05:30 [INF] Running test: ExpenseEditModal_NegativeAmount_ShowsMinimumValidation
+2026-06-08 22:18:43.283 +05:30 [INF] Closing expense edit modal.
+2026-06-08 22:18:43.570 +05:30 [INF] Running test: ExpenseEditModal_EmptyDate_ShowsRequiredValidation
+2026-06-08 22:18:44.688 +05:30 [INF] Closing expense edit modal.
+2026-06-08 22:18:44.985 +05:30 [INF] Running test: FilterSearch_SpecialCharacters_DoesNotBreakPage
+2026-06-08 22:18:45.823 +05:30 [INF] Running test: ExpenseEditModal_ZeroAmountAfterValidEntry_ShowsMinimumValidation
+2026-06-08 22:18:47.012 +05:30 [INF] Closing expense edit modal.
+2026-06-08 22:18:47.431 +05:30 [INF] Running test: ExpenseEditModal_EmptyAmount_ShowsMinimumValidation
+2026-06-08 22:18:48.601 +05:30 [INF] Closing expense edit modal.
+2026-06-08 22:18:48.880 +05:30 [INF] Running test: Pagination_OnSinglePage_AllNavigationDisabled
+2026-06-08 22:18:48.975 +05:30 [INF] Running test: ExpenseEditModal_AmountBelowMinimum_ShowsValidation
+2026-06-08 22:18:49.788 +05:30 [INF] Closing expense edit modal.
+2026-06-08 22:18:50.008 +05:30 [INF] Running test: MoreActionsMenu_ClosesAfterSelection
+2026-06-08 22:18:50.737 +05:30 [INF] Running test: ExpenseEditModal_EmptyMerchant_AllowsSaveAttempt
+2026-06-08 22:18:51.404 +05:30 [INF] Closing expense edit modal.
+2026-06-08 22:18:51.722 +05:30 [INF] Running test: ExpenseEditModal_SelectDentalCategory_UpdatesSelection
+2026-06-08 22:18:52.417 +05:30 [INF] Closing expense edit modal.
+2026-06-08 22:18:52.683 +05:30 [INF] Running test: FullPage_AllViewports_AreFunctional
+2026-06-08 22:19:09.895 +05:30 [ERR] Test failed: FullPage_AllViewports_AreFunctional
+System.TimeoutException: Timeout 15000ms exceeded.
+Call log:
+  - waiting for Locator("#page-number")
+   at Microsoft.Playwright.Transport.Connection.InnerSendMessageToServerAsync[T](ChannelOwner object, String method, Dictionary`2 dictionary, Boolean keepNulls) in /_/src/Playwright/Transport/Connection.cs:line 201
+   at Microsoft.Playwright.Transport.Connection.WrapApiCallAsync[T](Func`1 action, Boolean isInternal, String title) in /_/src/Playwright/Transport/Connection.cs:line 489
+   at Microsoft.Playwright.Core.Locator.<>c__DisplayClass80_0`1.<<WithElementAsync>b__0>d.MoveNext() in /_/src/Playwright/Core/Locator.cs:line 439
+--- End of stack trace from previous location ---
+   at Microsoft.Playwright.Transport.Connection.WrapApiCallAsync[T](Func`1 action, Boolean isInternal, String title) in /_/src/Playwright/Transport/Connection.cs:line 505
+   at Microsoft.Playwright.Core.Locator.WithElementAsync(Func`3 callback, Nullable`1 timeout, String title) in /_/src/Playwright/Core/Locator.cs:line 466
+   at UITestAutomation.PageObjects.ExpenseManagement.ManageExpensesPage.EnsurePaginationVisibleAsync() in D:\Frontend Automation\UITestAutomation\UITestAutomation\PageObjects\ExpenseManagement\ManageExpensesPage.cs:line 129
+   at UITestAutomation.Validation.ManageExpensesPageValidator.ValidatePaginationAsync(PageValidationReport report) in D:\Frontend Automation\UITestAutomation\UITestAutomation\Validation\ManageExpensesPageValidator.cs:line 413
+   at UITestAutomation.Validation.ManageExpensesPageValidator.ValidateFullPageAsync(Boolean includeMobileChecks, Boolean fastMode) in D:\Frontend Automation\UITestAutomation\UITestAutomation\Validation\ManageExpensesPageValidator.cs:line 42
+   at UITestAutomation.Tests.Smoke.ManageExpensesFullPageSmokeTests.<FullPage_AllViewports_AreFunctional>b__1_0() in D:\Frontend Automation\UITestAutomation\UITestAutomation\Tests\Smoke\ManageExpensesFullPageSmokeTests.cs:line 25
+   at UITestAutomation.Tests.Fixtures.ManageExpensesTestBase.RunTestAsync(String testName, Func`1 testBody) in D:\Frontend Automation\UITestAutomation\UITestAutomation\Tests\Fixtures\ManageExpensesTestBase.cs:line 48
+2026-06-08 22:19:09.937 +05:30 [INF] Closing shared browser session.
+2026-06-08 22:19:10.357 +05:30 [INF] HTML test report generated: D:\Frontend Automation\UITestAutomation\UITestAutomation\TestResults\Reports\ManageExpenses-Test-Report.html

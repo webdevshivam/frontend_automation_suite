@@ -1,0 +1,51 @@
+2026-06-09 09:43:24.617 +05:30 [INF] Removed old session file for fresh login.
+2026-06-09 09:43:28.533 +05:30 [INF] Opening visible Chrome window for manual login (Headless is always off for login).
+2026-06-09 09:43:28.536 +05:30 [INF] Launching Chrome with persistent profile at: D:\Frontend Automation\UITestAutomation\UITestAutomation\TestResults\ChromeAutomationProfile
+2026-06-09 09:43:29.758 +05:30 [INF] Fresh browser initialized for manual login: Manual_LoginOnce_SaveSessionToProfile
+2026-06-09 09:43:29.760 +05:30 [INF] Session will be saved to: D:\Frontend Automation\UITestAutomation\UITestAutomation\TestResults\auth\hsabank-session.json
+2026-06-09 09:43:29.762 +05:30 [INF] Opening login page: https://account.hsabank.com/#/auth/login?partner=15
+2026-06-09 09:43:32.016 +05:30 [INF] >>> ACTION REQUIRED: A Chrome window should open on the HSA Bank login page.
+2026-06-09 09:43:32.017 +05:30 [INF] >>> Enter username, password, and OTP in that window (not in the terminal).
+2026-06-09 09:43:32.017 +05:30 [INF] >>> If you do not see Chrome, close ALL other Chrome windows and run this test again.
+2026-06-09 09:43:32.017 +05:30 [WRN] >>> LOGIN REQUIRED: Your saved session expired.
+2026-06-09 09:43:32.017 +05:30 [INF] >>> A Chrome window will open on the HSA Bank login page.
+2026-06-09 09:43:32.017 +05:30 [INF] >>> Enter username, password, and OTP in that window.
+2026-06-09 09:43:32.018 +05:30 [INF] >>> Close ALL other Chrome windows if the browser does not appear.
+2026-06-09 09:43:32.018 +05:30 [INF] >>> Waiting up to 10 minutes...
+2026-06-09 09:44:18.185 +05:30 [INF] Login detected — left auth page.
+2026-06-09 09:44:18.488 +05:30 [INF] Login session saved to: D:\Frontend Automation\UITestAutomation\UITestAutomation\TestResults\auth\hsabank-session.json
+2026-06-09 09:44:18.490 +05:30 [INF] Login session file saved. Current URL: https://account.hsabank.com/#/
+2026-06-09 09:44:18.752 +05:30 [INF] Manage Expenses verified. Setup complete.
+2026-06-09 09:44:18.999 +05:30 [INF] Login session saved to: D:\Frontend Automation\UITestAutomation\UITestAutomation\TestResults\auth\hsabank-session.json
+2026-06-09 09:44:19.000 +05:30 [INF] DONE — Run SavedSession_OpensManageExpensesDirectly to verify, then run all other tests.
+2026-06-09 09:44:19.492 +05:30 [INF] Starting shared browser session for Manage Expenses test suite.
+2026-06-09 09:44:20.018 +05:30 [INF] Loading saved login session from file.
+2026-06-09 09:44:21.062 +05:30 [INF] Browser started with saved session: D:\Frontend Automation\UITestAutomation\UITestAutomation\TestResults\auth\hsabank-session.json
+2026-06-09 09:44:29.145 +05:30 [INF] Shared browser ready on Manage Expenses.
+2026-06-09 09:44:29.231 +05:30 [INF] Running test: ExpenseEditModal_NonNumericAmount_ShowsValidation
+2026-06-09 09:44:30.472 +05:30 [INF] Closing expense edit modal.
+2026-06-09 09:44:30.865 +05:30 [INF] Running test: ExpenseEditModal_AllFieldsEmpty_ShowsValidationAndKeepsModalOpen
+2026-06-09 09:44:32.018 +05:30 [INF] Closing expense edit modal.
+2026-06-09 09:44:32.297 +05:30 [INF] Running test: FilterSearch_NonMatchingText_ShowsEmptyResultsWithoutError
+2026-06-09 09:44:33.215 +05:30 [INF] Running test: ExpenseEditModal_NegativeAmount_ShowsMinimumValidation
+2026-06-09 09:44:34.116 +05:30 [INF] Closing expense edit modal.
+2026-06-09 09:44:34.442 +05:30 [INF] Running test: ExpenseEditModal_EmptyDate_ShowsRequiredValidation
+2026-06-09 09:44:35.535 +05:30 [INF] Closing expense edit modal.
+2026-06-09 09:44:35.821 +05:30 [INF] Running test: FilterSearch_SpecialCharacters_DoesNotBreakPage
+2026-06-09 09:44:36.785 +05:30 [INF] Running test: ExpenseEditModal_ZeroAmountAfterValidEntry_ShowsMinimumValidation
+2026-06-09 09:44:37.995 +05:30 [INF] Closing expense edit modal.
+2026-06-09 09:44:38.335 +05:30 [INF] Running test: ExpenseEditModal_EmptyAmount_ShowsMinimumValidation
+2026-06-09 09:44:39.438 +05:30 [INF] Closing expense edit modal.
+2026-06-09 09:44:39.805 +05:30 [INF] Running test: Pagination_OnSinglePage_AllNavigationDisabled
+2026-06-09 09:44:40.083 +05:30 [INF] Running test: ExpenseEditModal_AmountBelowMinimum_ShowsValidation
+2026-06-09 09:44:40.996 +05:30 [INF] Closing expense edit modal.
+2026-06-09 09:44:41.280 +05:30 [INF] Running test: MoreActionsMenu_ClosesAfterSelection
+2026-06-09 09:44:42.099 +05:30 [INF] Running test: ExpenseEditModal_EmptyMerchant_AllowsSaveAttempt
+2026-06-09 09:44:44.130 +05:30 [INF] Closing expense edit modal.
+2026-06-09 09:44:44.397 +05:30 [INF] Running test: ExpenseEditModal_SelectDentalCategory_UpdatesSelection
+2026-06-09 09:44:45.202 +05:30 [INF] Closing expense edit modal.
+2026-06-09 09:44:45.495 +05:30 [INF] Running test: FullPage_AllViewports_AreFunctional
+2026-06-09 09:44:50.803 +05:30 [INF] Desktop validation completed. Total checks: 54, Passed: 54, Failed: 0
+2026-06-09 09:44:54.653 +05:30 [INF] Mobile validation completed. Total checks: 51, Passed: 51, Failed: 0
+2026-06-09 09:44:54.761 +05:30 [INF] Closing shared browser session.
+2026-06-09 09:44:55.252 +05:30 [INF] HTML test report generated: D:\Frontend Automation\UITestAutomation\UITestAutomation\TestResults\Reports\ManageExpenses-Test-Report.html
