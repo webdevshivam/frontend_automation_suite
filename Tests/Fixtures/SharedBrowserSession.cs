@@ -7,7 +7,7 @@ using UITestAutomation.Infrastructure.Logging;
 
 namespace UITestAutomation.Tests.Fixtures;
 
-public sealed class SharedBrowserSession : IAsyncLifetime
+public sealed class SharedBrowserSession
 {
     private BrowserManager? _browserManager;
     private string? _initializationError;

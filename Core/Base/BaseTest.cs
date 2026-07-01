@@ -1,4 +1,5 @@
 using Microsoft.Playwright;
+using NUnit.Framework;
 using UITestAutomation.Core.Browser;
 using UITestAutomation.Core.Reporting;
 using UITestAutomation.Infrastructure.Helpers;
@@ -6,7 +7,7 @@ using UITestAutomation.Infrastructure.Logging;
 
 namespace UITestAutomation.Core.Base;
 
-public abstract class BaseTest : IAsyncLifetime
+public abstract class BaseTest
 {
     protected BrowserManager BrowserManager { get; private set; } = null!;
     protected IBrowserContext Context { get; private set; } = null!;
@@ -16,10 +17,10 @@ public abstract class BaseTest : IAsyncLifetime
 
     private readonly DateTime _testStart = DateTime.UtcNow;
 
-    public virtual Task InitializeAsync()
+    [SetUp]
+    public void SetUp()
     {
         BrowserManager = new BrowserManager();
-        return Task.CompletedTask;
     }
 
     protected async Task SetupBrowserAsync(string testName)
@@ -60,7 +61,8 @@ public abstract class BaseTest : IAsyncLifetime
         });
     }
 
-    public virtual async Task DisposeAsync()
+    [TearDown]
+    public async Task TearDownAsync()
     {
         if (Context is not null)
         {

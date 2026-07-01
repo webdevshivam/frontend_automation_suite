@@ -8,7 +8,7 @@ namespace UITestAutomation.Tests.Setup;
 
 public sealed class BrowserSessionSetupTest : BaseTest
 {
-    [Fact]
+    [Test]
     public async Task Manual_LoginOnce_SaveSessionToProfile()
     {
         var settings = ConfigurationProvider.Current;
@@ -42,11 +42,11 @@ public sealed class BrowserSessionSetupTest : BaseTest
         var loginCompleted = await ManualLoginHelper.WaitForLoginAsync(
             Page,
             settings.Application.ManualLoginWaitMinutes);
-        Assert.True(loginCompleted,
+        Assert.That(loginCompleted, Is.True,
             $"Login was not completed within {settings.Application.ManualLoginWaitMinutes} minutes.");
 
         await SessionStorageHelper.SaveSessionAsync(Context);
-        Assert.True(SessionStorageHelper.SessionFileExists(), "Session file was not created.");
+        Assert.That(SessionStorageHelper.SessionFileExists(), Is.True, "Session file was not created.");
 
         TestLogger.Instance.Information("Login session file saved. Current URL: {Url}", Page.Url);
 
@@ -57,7 +57,7 @@ public sealed class BrowserSessionSetupTest : BaseTest
                 settings.Application.ManageExpensesUrl,
                 settings.Application.DefaultNavigationTimeoutMs);
 
-            Assert.Contains("myExpenses", Page.Url, StringComparison.OrdinalIgnoreCase);
+            Assert.That(Page.Url, Does.Contain("myExpenses").IgnoreCase);
             TestLogger.Instance.Information("Manage Expenses verified. Setup complete.");
         }
         catch (Exception ex)

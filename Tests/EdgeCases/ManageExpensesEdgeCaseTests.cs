@@ -2,21 +2,17 @@ using System.Text.RegularExpressions;
 using Microsoft.Playwright;
 using UITestAutomation.Locators;
 using UITestAutomation.Models;
+using UITestAutomation.Tests.Fixtures;
 
-namespace UITestAutomation.Tests.EdgeCases;
+namespace UITestAutomation.Tests.ManageExpenses.EdgeCases;
 
 /// <summary>
 /// Scenarios not covered by the full-page smoke validator (validation rules, disabled states, menu behavior).
 /// </summary>
-[Collection("ManageExpenses")]
-public sealed class ManageExpensesEdgeCaseTests : Fixtures.ManageExpensesTestBase
+[Category("ManageExpenses")]
+public sealed class ManageExpensesEdgeCaseTests : ManageExpensesTestBase
 {
-    public ManageExpensesEdgeCaseTests(Fixtures.SharedBrowserSession browserSession)
-        : base(browserSession)
-    {
-    }
-
-    [Fact]
+    [Test]
     public async Task ExpenseEditModal_AmountBelowMinimum_ShowsValidation()
     {
         await RunTestAsync(nameof(ExpenseEditModal_AmountBelowMinimum_ShowsValidation), async () =>
@@ -32,7 +28,7 @@ public sealed class ManageExpensesEdgeCaseTests : Fixtures.ManageExpensesTestBas
         });
     }
 
-    [Fact]
+    [Test]
     public async Task ExpenseEditModal_EmptyMerchant_AllowsSaveAttempt()
     {
         await RunTestAsync(nameof(ExpenseEditModal_EmptyMerchant_AllowsSaveAttempt), async () =>
@@ -47,11 +43,11 @@ public sealed class ManageExpensesEdgeCaseTests : Fixtures.ManageExpensesTestBas
                 Category = "Medical"
             });
 
-            Assert.True(await ExpenseEditModalPage.SaveExpenseButton.IsEnabledAsync());
+            Assert.That(await ExpenseEditModalPage.SaveExpenseButton.IsEnabledAsync(), Is.True);
         });
     }
 
-    [Fact]
+    [Test]
     public async Task ExpenseEditModal_SelectDentalCategory_UpdatesSelection()
     {
         await RunTestAsync(nameof(ExpenseEditModal_SelectDentalCategory_UpdatesSelection), async () =>
@@ -64,22 +60,22 @@ public sealed class ManageExpensesEdgeCaseTests : Fixtures.ManageExpensesTestBas
         });
     }
 
-    [Fact]
+    [Test]
     public async Task Pagination_OnSinglePage_AllNavigationDisabled()
     {
         await RunTestAsync(nameof(Pagination_OnSinglePage_AllNavigationDisabled), async () =>
         {
             await ManageExpensesPage.EnsurePaginationVisibleAsync();
 
-            Assert.False(await ManageExpensesPage.PaginationFirstButton.IsEnabledAsync());
-            Assert.False(await ManageExpensesPage.PaginationPrevButton.IsEnabledAsync());
-            Assert.False(await ManageExpensesPage.PaginationNextButton.IsEnabledAsync());
-            Assert.False(await ManageExpensesPage.PaginationLastButton.IsEnabledAsync());
-            Assert.False(await ManageExpensesPage.PageNumberInput.IsEnabledAsync());
+            Assert.That(await ManageExpensesPage.PaginationFirstButton.IsEnabledAsync(), Is.False);
+            Assert.That(await ManageExpensesPage.PaginationPrevButton.IsEnabledAsync(), Is.False);
+            Assert.That(await ManageExpensesPage.PaginationNextButton.IsEnabledAsync(), Is.False);
+            Assert.That(await ManageExpensesPage.PaginationLastButton.IsEnabledAsync(), Is.False);
+            Assert.That(await ManageExpensesPage.PageNumberInput.IsEnabledAsync(), Is.False);
         });
     }
 
-    [Fact]
+    [Test]
     public async Task MoreActionsMenu_ClosesAfterSelection()
     {
         await RunTestAsync(nameof(MoreActionsMenu_ClosesAfterSelection), async () =>
@@ -89,7 +85,7 @@ public sealed class ManageExpensesEdgeCaseTests : Fixtures.ManageExpensesTestBas
 
             await Task.Delay(500);
             var menuVisible = await ManageExpensesPage.ExportAllExpensesMenuItem.IsVisibleAsync();
-            Assert.False(menuVisible);
+            Assert.That(menuVisible, Is.False);
         });
     }
 }

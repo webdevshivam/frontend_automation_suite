@@ -1,20 +1,16 @@
 using UITestAutomation.Infrastructure.Logging;
+using UITestAutomation.Tests.Fixtures;
 using UITestAutomation.Validation;
 
-namespace UITestAutomation.Tests.Smoke;
+namespace UITestAutomation.Tests.ManageExpenses.Smoke;
 
 /// <summary>
 /// One test that validates desktop and mobile in a single browser session (faster than two separate tests).
 /// </summary>
-[Collection("ManageExpenses")]
-public sealed class ManageExpensesFullPageSmokeTests : Fixtures.ManageExpensesTestBase
+[Category("ManageExpenses")]
+public sealed class ManageExpensesFullPageSmokeTests : ManageExpensesTestBase
 {
-    public ManageExpensesFullPageSmokeTests(Fixtures.SharedBrowserSession browserSession)
-        : base(browserSession)
-    {
-    }
-
-    [Fact]
+    [Test]
     public async Task FullPage_AllViewports_AreFunctional()
     {
         await RunTestAsync(nameof(FullPage_AllViewports_AreFunctional), async () =>
@@ -24,12 +20,12 @@ public sealed class ManageExpensesFullPageSmokeTests : Fixtures.ManageExpensesTe
             await Page.SetViewportSizeAsync(1920, 1080);
             var desktopReport = await validator.ValidateFullPageAsync(includeMobileChecks: false, fastMode: true);
             LogValidationReport("Desktop", desktopReport);
-            Assert.True(desktopReport.AllPassed, desktopReport.GetFailureSummary());
+            Assert.That(desktopReport.AllPassed, Is.True, desktopReport.GetFailureSummary());
 
             await Page.SetViewportSizeAsync(375, 812);
             var mobileReport = await validator.ValidateFullPageAsync(includeMobileChecks: true, fastMode: true);
             LogValidationReport("Mobile", mobileReport);
-            Assert.True(mobileReport.AllPassed, mobileReport.GetFailureSummary());
+            Assert.That(mobileReport.AllPassed, Is.True, mobileReport.GetFailureSummary());
         });
     }
 

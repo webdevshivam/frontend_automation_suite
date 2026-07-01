@@ -5,17 +5,14 @@ using UITestAutomation.Infrastructure.Helpers;
 using UITestAutomation.Infrastructure.Logging;
 using UITestAutomation.PageObjects.ExpenseManagement;
 using UITestAutomation.PageObjects.Navigation;
+using UITestAutomation.Tests.ManageExpenses;
 
 namespace UITestAutomation.Tests.Fixtures;
 
+[NonParallelizable]
 public abstract class ManageExpensesTestBase
 {
-    private readonly SharedBrowserSession _browserSession;
-
-    protected ManageExpensesTestBase(SharedBrowserSession browserSession)
-    {
-        _browserSession = browserSession;
-    }
+    private readonly SharedBrowserSession _browserSession = ManageExpensesSetupFixture.BrowserSession;
 
     protected TestSettings Settings { get; private set; } = null!;
     protected IPage Page => _browserSession.Page ?? throw new InvalidOperationException("Browser session is not ready.");

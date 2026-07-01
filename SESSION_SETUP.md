@@ -44,7 +44,7 @@ In **Visual Studio 2022**:
 Or from terminal:
 
 ```powershell
-dotnet test --filter "FullyQualifiedName~BrowserSessionSetupTest.Manual_LoginOnce_SaveSessionToProfile"
+dotnet test --filter "FullyQualifiedName~Manual_LoginOnce_SaveSessionToProfile"
 ```
 
 ### Step 4 — Log in when Chrome opens
@@ -59,7 +59,13 @@ dotnet test --filter "FullyQualifiedName~BrowserSessionSetupTest.Manual_LoginOnc
 ### Step 5 — Run your normal tests
 
 ```powershell
-dotnet test
+dotnet test --filter "Category=ManageExpenses"
+```
+
+Or:
+
+```powershell
+dotnet test --filter "FullyQualifiedName~ManageExpenses"
 ```
 
 Tests go directly to:
