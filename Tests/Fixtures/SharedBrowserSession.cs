@@ -245,6 +245,8 @@ public sealed class SharedBrowserSession
 
         await SessionStorageHelper.SaveSessionAsync(context);
 
+        await OnboardingDismissHelper.DismissIfPresentAsync(page);
+
         await PageNavigationHelper.GotoManageExpensesAsync(
             page,
             settings.Application.ManageExpensesUrl,

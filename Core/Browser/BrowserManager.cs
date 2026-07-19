@@ -55,6 +55,7 @@ public sealed class BrowserManager : IAsyncDisposable
         ApplyContextDefaults(context);
 
         var page = await context.NewPageAsync();
+        await OnboardingDismissHelper.RegisterAutoDismissHandlersAsync(page);
         TestLogger.Instance.Information("Browser started with saved session: {Path}", storageStatePath);
         return (context, page);
     }
@@ -86,6 +87,7 @@ public sealed class BrowserManager : IAsyncDisposable
         ApplyContextDefaults(_persistentContext);
 
         var page = _persistentContext.Pages.FirstOrDefault() ?? await _persistentContext.NewPageAsync();
+        await OnboardingDismissHelper.RegisterAutoDismissHandlersAsync(page);
         return (_persistentContext, page);
     }
 
@@ -97,6 +99,7 @@ public sealed class BrowserManager : IAsyncDisposable
         ApplyContextDefaults(context);
 
         var page = await context.NewPageAsync();
+        await OnboardingDismissHelper.RegisterAutoDismissHandlersAsync(page);
         return (context, page);
     }
 

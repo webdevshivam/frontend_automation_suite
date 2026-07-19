@@ -45,6 +45,8 @@ public sealed class BrowserSessionSetupTest : BaseTest
         Assert.That(loginCompleted, Is.True,
             $"Login was not completed within {settings.Application.ManualLoginWaitMinutes} minutes.");
 
+        await OnboardingDismissHelper.DismissIfPresentAsync(Page);
+
         await SessionStorageHelper.SaveSessionAsync(Context);
         Assert.That(SessionStorageHelper.SessionFileExists(), Is.True, "Session file was not created.");
 

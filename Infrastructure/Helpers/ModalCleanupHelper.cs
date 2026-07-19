@@ -18,6 +18,7 @@ public static class ModalCleanupHelper
         }
 
         await CloseOpenDropdownsAsync(page);
+        await DismissOnboardingAsync(page, timeoutMs);
         await CloseDebitCardModalAsync(page, timeoutMs);
         await CloseExpenseEditModalAsync(page, timeoutMs);
         await CloseUploadReceiptModalAsync(page, timeoutMs);
@@ -47,6 +48,8 @@ public static class ModalCleanupHelper
 
         await CloseAllAsync(page, CleanupTimeoutMs);
 
+        await OnboardingDismissHelper.DismissIfPresentAsync(page, CleanupTimeoutMs);
+
         if (PageNavigationHelper.IsLoginPage(page.Url) ||
             !page.Url.Contains("myExpenses", StringComparison.OrdinalIgnoreCase))
         {
@@ -68,11 +71,25 @@ public static class ModalCleanupHelper
             Timeout = timeoutMs
         });
 
+        await OnboardingDismissHelper.DismissIfPresentAsync(page, CleanupTimeoutMs);
+
         await page.SetViewportSizeAsync(
             settings.Browser.ViewportWidth,
             settings.Browser.ViewportHeight);
 
         await ClearAllFiltersAsync(page);
+    }
+
+    private static async Task DismissOnboardingAsync(IPage page, int timeoutMs)
+    {
+        try
+        {
+            await OnboardingDismissHelper.DismissIfPresentAsync(page, timeoutMs);
+        }
+        catch (Exception ex)
+        {
+            TestLogger.Instance.Warning(ex, "Onboarding dismiss skipped.");
+        }
     }
 
     private static async Task CloseDebitCardModalAsync(IPage page, int timeoutMs)

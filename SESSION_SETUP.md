@@ -74,6 +74,8 @@ Tests go directly to:
 
 No login step required.
 
+**Onboarding popups:** If HSA Bank shows a personal-details or “Confirm your security details” screen after login, the framework auto-clicks **Remind me later** (or Skip/Close) so tests can reach Manage Expenses. This uses [Playwright’s recommended pattern](https://playwright.dev/docs/api/class-page#page-add-locator-handler) for HSA Bank.
+
 ---
 
 ## Daily usage checklist
